@@ -45,4 +45,10 @@ cp build/prism_cm.gbc build/prism_cm_nolegacy.gbc
 python3 -I tools/apply_legacy.py build/prism_cm.gbc build/prism_cm_test.gbc build/prism_cm_test_noegg.gbc \
   build/prism_cm_test_nomart.gbc build/prism_cm_test_nolv.gbc build/prism_cm_noextras.gbc build/prism_cm_nointro.gbc \
   build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc
+# Legacy TM/HM/tutor compat + egg moves (2026-11-29, tools/apply_compat.py): post-link after apply_legacy, same variants;
+# prism_cm_nocompat.gbc = the build without it (= the previous release c98c70d1, the check's control)
+cp build/prism_cm.gbc build/prism_cm_nocompat.gbc
+python3 -I tools/apply_compat.py build/prism_cm.gbc build/prism_cm_test.gbc build/prism_cm_test_noegg.gbc \
+  build/prism_cm_test_nomart.gbc build/prism_cm_test_nolv.gbc build/prism_cm_noextras.gbc build/prism_cm_nointro.gbc \
+  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc
 sha1sum build/prism_cm.gbc

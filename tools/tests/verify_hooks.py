@@ -142,6 +142,14 @@ def main():
         allowed.append((_al.STATS + _al.STRIDE * (_c["hack_id"] - 1) + 1 + _al.STAT_KEYS.index(_c["field"]), 1))
     allowed.append((_al.PTRS, _al.off(_al.DATA_END) - _al.PTRS))
     check(set(base[off(0x10, 0x7F87):off(0x10, 0x8000)]) == {0xFF}, "base bank $10 $7F87-$7FFF is $FF (Legacy room)")
+    # Legacy TM/HM/tutor compat + egg moves (2026-11-29, tools/apply_compat.py --check pins every bit and list): the TMHM
+    # bit table 0B:4A1E (13 B x 254), EggMovePointers 08:4100 (2 x 254), the old egg block 08:42FC-08:441D, bank 8's tail
+    import apply_compat as _ac
+    allowed.append((_ac.TMHM_TABLE, _ac.TMHM_SIZE * _ac.N_SPECIES))
+    allowed.append((_ac.eoff(_ac.EGG_PTRS), 2 * _ac.N_SPECIES))
+    allowed.append((_ac.eoff(_ac.OLD0), _ac.OLD_END - _ac.OLD0))
+    allowed.append((_ac.eoff(_ac.TAIL0), _ac.TAIL_END - _ac.TAIL0))
+    check(set(base[_ac.eoff(_ac.TAIL0):_ac.eoff(_ac.TAIL_END)]) == {0xFF}, "base bank 8 $7E6B-$7FFF is $FF (compat egg room)")
     # the START-menu / jp hook for home filler already covered; collect real diffs
     diffs = [i for i in range(len(base)) if base[i] != built[i]]
     out = []
