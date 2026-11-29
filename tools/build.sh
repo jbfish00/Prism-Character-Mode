@@ -39,4 +39,10 @@ cp build/prism_cm.gbc build/prism_cm_nomovebest.gbc
 python3 -I tools/apply_move_best.py build/prism_cm.gbc build/prism_cm_test.gbc build/prism_cm_test_noegg.gbc \
   build/prism_cm_test_nomart.gbc build/prism_cm_test_nolv.gbc build/prism_cm_noextras.gbc build/prism_cm_nointro.gbc \
   build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc
+# Pokemon Legacy (2026-11-28, tools/apply_legacy.py): post-link, stacked on the best-version move values, on every variant
+# but the best-version control; prism_cm_nolegacy.gbc = the build without it (= the previous release, the check's control)
+cp build/prism_cm.gbc build/prism_cm_nolegacy.gbc
+python3 -I tools/apply_legacy.py build/prism_cm.gbc build/prism_cm_test.gbc build/prism_cm_test_noegg.gbc \
+  build/prism_cm_test_nomart.gbc build/prism_cm_test_nolv.gbc build/prism_cm_noextras.gbc build/prism_cm_nointro.gbc \
+  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc
 sha1sum build/prism_cm.gbc

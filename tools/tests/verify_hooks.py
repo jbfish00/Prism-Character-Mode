@@ -131,6 +131,17 @@ def main():
     _t = off(*_cb.TAIL[:2])
     check(set(base[_t:_t + _cb.TAIL[2]]) == {0xFF}, "base bank $0D $7F80-$7FFF is $FF (behaviour card routines)")
     allowed.append((_t, _cb.TAIL[2]))
+    # Pokemon Legacy (2026-11-28, tools/apply_legacy.py --check pins every value): its move bytes, the stat bytes of its
+    # rows, and bank $10's EvosAttacks pointer table + data (10:5DEF-10:7FFF; 10:7F87.. was $FF)
+    import apply_legacy as _al
+    _ls = _j.load(open(_al.SLICE))
+    for _c in _ls["moves"]:
+        for _o in movepatch.touched_bytes("gbc7", 0x41263 - 7, _c["hack_move_id"], _c["field"], {}):
+            allowed.append((_o, 1))
+    for _c in _ls["stats"]:
+        allowed.append((_al.STATS + _al.STRIDE * (_c["hack_id"] - 1) + 1 + _al.STAT_KEYS.index(_c["field"]), 1))
+    allowed.append((_al.PTRS, _al.off(_al.DATA_END) - _al.PTRS))
+    check(set(base[off(0x10, 0x7F87):off(0x10, 0x8000)]) == {0xFF}, "base bank $10 $7F87-$7FFF is $FF (Legacy room)")
     # the START-menu / jp hook for home filler already covered; collect real diffs
     diffs = [i for i in range(len(base)) if base[i] != built[i]]
     out = []

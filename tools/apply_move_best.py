@@ -52,6 +52,8 @@ SL = json.loads((ROOT / "tools/character_mode/move_changes.json").read_text())
 
 if sys.argv[1] == "--check":
     built, base = (Path(p).read_bytes() for p in sys.argv[2:4])
+    import apply_legacy                    # 2026-11-28: the Legacy move rows stack on these; put their 'from' back first
+    built = apply_legacy.unstack(built)
     todo, deferred, _, _ = movepatch.plan(SL, "gbc7")
     bad = movepatch.verify(base, built, SL, TABLE, "gbc7", 255) + crit_bad(built)
     if base[CRIT_AT:CRIT_AT + 8] != CRIT_OLD:
