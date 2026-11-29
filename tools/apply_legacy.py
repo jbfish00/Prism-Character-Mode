@@ -25,8 +25,11 @@ release byte for byte).
     is EvoStoneEffect 03:68F2; King's Rock, Metal Coat, Up-Grade, Dubious Disc, Prism Scale answer 03:7665; Metal Coat twice): 6 written
     (4 level, Thunder Stone, Leaf Stone), 6 not.
   * 'earlier' rows (813): re-level one entry, stable re-sort. No growth.
-  * 'add' rows (852): 2 bytes each; there is room for ADDS_WRITTEN. Lowest levels first (then Prism species id, then
-    slice order), the rest left out and listed in tools/character_mode/legacy_left_out.json (the change doc reads it).
+  * 'add' rows (852): 2 bytes each; there is room for ADDS_WRITTEN. Order (user 2026-11-28, the re-pick): moves learnt
+    while levelling, Lv2-50, first (lowest level first, then Prism species id, then slice order), then Lv1 (the
+    evolve/reminder moves of newer games), then Lv51+. The first release (2026-11-28, e96737c) took the lowest levels
+    first, which was 51 Lv1 moves. The rest are left out and listed in tools/character_mode/legacy_left_out.json (the
+    change doc reads it).
 - Relearner: Moraga's builder lists the mon's and its pre-evolutions' level-up moves at $D003.. with room up to $D073:
   every species' union must stay under 112 (asserted).
 --check reads the built ROM back against the control: each row reads its `to` (or, left out, is absent), every list is
@@ -54,6 +57,7 @@ SHARES = {39: 40, 64: 65, 114: 116}
 EXPECT = dict(moves=84, stats=213, abilities=0, learn_adds=852, learn_earlier=813, evo=23)
 EXPECT_EVO = dict(lower=11, add=6, present=0, unusable_item=6)
 ADDS_WRITTEN = 51                  # pinned 2026-11-28 (103 bytes free after the evo adds)
+BAND = lambda lv: 0 if 2 <= lv <= 50 else (1 if lv <= 1 else 2)   # the re-pick order (user 2026-11-28)
 RELEARN_ROOM = 0x73 - 0x03         # $D003..$D072
 
 
@@ -185,14 +189,14 @@ def plan(control):
         hits[0][0] = to
     for o in lists:
         lists[o].sort(key=lambda e: e[0])           # stable
-    # adds: grouped per (list owner, move), the earlier level; lowest levels first
+    # adds: grouped per (list owner, move), the earlier level; Lv2-50 first, then Lv1, then Lv51+ (BAND)
     adds = {}
     for i, c in enumerate(sl["learn_adds"]):
         k = (owner(c["hack_id"]), c["move_id"])
         assert all(e[1] != c["move_id"] for e in lists[k[0]]), "add %s %s: already learnt" % (c["species"], c["move"])
         if k not in adds or c["level"] < adds[k][0]:
             adds[k] = (c["level"], k[0], i)
-    cand = sorted(adds.items(), key=lambda kv: kv[1])
+    cand = sorted(adds.items(), key=lambda kv: (BAND(kv[1][0]),) + kv[1])
 
     def size(L, E):
         n = 0
