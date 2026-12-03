@@ -14,13 +14,17 @@ for t in tools/tests/verify_hooks.py tools/unit_test_gate.py tools/unit_test_wil
   if $PY "$t" >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi
 done
 printf '%-45s ' "move best-version (2026-11-23)"
-if python3 -I tools/apply_move_best.py --check build/prism_cm.gbc build/prism_cm_nomovebest.gbc >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi
+if python3 -I tools/apply_move_best.py --check build/prism_cm_noeffects.gbc build/prism_cm_nomovebest.gbc >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi
 printf '%-45s ' "behaviour cards batch 1 (2026-11-25)"
 if python3 -I tools/tests/check_behaviour.py build/prism_cm.gbc --control build/prism_cm_nobeh.gbc >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi
 printf '%-45s ' "Pokemon Legacy (2026-11-28)"
 if python3 -I tools/apply_legacy.py --check build/prism_cm_nocompat.gbc build/prism_cm_nolegacy.gbc >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi
 printf '%-45s ' "Legacy TM/tutor compat + egg moves (2026-11-29)"
-if python3 -I tools/apply_compat.py --check build/prism_cm.gbc build/prism_cm_nocompat.gbc >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi
+if python3 -I tools/apply_compat.py --check build/prism_cm_noeffects.gbc build/prism_cm_nocompat.gbc >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi
+# Legacy move effects (2026-11-30): the older checks above read build/prism_cm_noeffects.gbc (= the shipping ROM minus the
+# effect rows); this pins that: control = the previous release, exactly the row bytes differ, every row read back
+printf '%-45s ' "Legacy move effects (2026-11-30)"
+if python3 -I tools/tests/check_legacy_effects.py >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi
 echo "--- negative controls (each must FAIL):"
 for t in tools/tests/verify_hooks.py tools/tests/test_select.py tools/tests/test_persist.py tools/tests/test_gift.py \
          tools/tests/test_withdraw.py tools/tests/test_trade.py tools/tests/test_catch_odds.py tools/tests/test_qol.py tools/tests/test_roster.py \
@@ -46,7 +50,9 @@ printf '%-45s ' "compat: the control build"
 if python3 -I tools/apply_compat.py --check build/prism_cm_nocompat.gbc build/prism_cm_nocompat.gbc >/dev/null 2>&1; then echo "UNEXPECTED PASS"; rc=1; else echo "fails as it should"; fi
 for k in tmbit oldbit extrabit eggptr eggmove otherptr; do
   printf '%-45s ' "compat --tamper $k"
-  if python3 -I tools/apply_compat.py --check build/prism_cm.gbc build/prism_cm_nocompat.gbc --tamper $k >/dev/null 2>&1; then echo "UNEXPECTED PASS"; rc=1; else echo "fails as it should"; fi
+  if python3 -I tools/apply_compat.py --check build/prism_cm_noeffects.gbc build/prism_cm_nocompat.gbc --tamper $k >/dev/null 2>&1; then echo "UNEXPECTED PASS"; rc=1; else echo "fails as it should"; fi
 done
+printf '%-45s ' "Legacy move effects --tamper"
+if python3 -I tools/tests/check_legacy_effects.py --tamper >/dev/null 2>&1; then echo "UNEXPECTED PASS"; rc=1; else echo "fails as it should"; fi
 rm -f /tmp/prism_test.$$
 exit $rc

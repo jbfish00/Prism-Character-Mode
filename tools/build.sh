@@ -51,4 +51,10 @@ cp build/prism_cm.gbc build/prism_cm_nocompat.gbc
 python3 -I tools/apply_compat.py build/prism_cm.gbc build/prism_cm_test.gbc build/prism_cm_test_noegg.gbc \
   build/prism_cm_test_nomart.gbc build/prism_cm_test_nolv.gbc build/prism_cm_noextras.gbc build/prism_cm_nointro.gbc \
   build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc
+# Legacy move effects (2026-11-30, tools/apply_legacy_effects.py, user ruling: the recommended verdicts): post-link after
+# apply_compat, same variants; prism_cm_noeffects.gbc = the build without it (= the previous release 596af8f0, the control)
+cp build/prism_cm.gbc build/prism_cm_noeffects.gbc
+python3 -I tools/apply_legacy_effects.py build/prism_cm.gbc build/prism_cm_test.gbc build/prism_cm_test_noegg.gbc \
+  build/prism_cm_test_nomart.gbc build/prism_cm_test_nolv.gbc build/prism_cm_noextras.gbc build/prism_cm_nointro.gbc \
+  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc
 sha1sum build/prism_cm.gbc

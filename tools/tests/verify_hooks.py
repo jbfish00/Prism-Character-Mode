@@ -150,6 +150,11 @@ def main():
     allowed.append((_ac.eoff(_ac.OLD0), _ac.OLD_END - _ac.OLD0))
     allowed.append((_ac.eoff(_ac.TAIL0), _ac.TAIL_END - _ac.TAIL0))
     check(set(base[_ac.eoff(_ac.TAIL0):_ac.eoff(_ac.TAIL_END)]) == {0xFF}, "base bank 8 $7E6B-$7FFF is $FF (compat egg room)")
+    # Legacy move effects (2026-11-30, tools/apply_legacy_effects.py; tools/tests/check_legacy_effects.py pins the values):
+    # one byte per row, the record's effect (+1) or chance (+6)
+    import apply_legacy_effects as _ae
+    for _c in _j.load(open(_ae.SLICE))["rows"]:
+        allowed.append((0x41263 + 7 * (_c["hack_move_id"] - 1) + _ae.FIELD[_c["field"]], 1))
     # the START-menu / jp hook for home filler already covered; collect real diffs
     diffs = [i for i in range(len(base)) if base[i] != built[i]]
     out = []
