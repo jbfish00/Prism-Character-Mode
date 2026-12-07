@@ -96,10 +96,11 @@ def main():
             bad.append((k, want, got))
     check(not bad, f"all {n} entries pick the right id (bad: {bad[:5]})")
 
-    # wrap up
+    # wrap up: the last row is now Solo Mode (src/solo.asm); A opens its number entry (wSoloNum = 1), no character is picked
     fresh(); tap("up"); tap("a")
     for _ in range(60): pb.tick()
-    check(pb.memory[WCHAR] == sel[-1][0] + 1, "Up from the top wraps to the last entry")
+    solo_open = (pb.memory[0xDC89] | pb.memory[0xDC8A] << 8) == 1
+    check((solo_open and pb.memory[WCHAR] == 0) != tamper, "Up from the top wraps to the last row, Solo Mode: A opens its number entry")
     # paging
     fresh(); tap("right"); tap("a")
     for _ in range(60): pb.tick()
@@ -108,7 +109,8 @@ def main():
     for _ in range(len(sel) // 12 + 2): tap("right")
     tap("a")
     for _ in range(60): pb.tick()
-    check(pb.memory[WCHAR] == sel[-1][0] + 1, "Right clamps at the last entry")
+    check((pb.memory[0xDC89] | pb.memory[0xDC8A] << 8) == 1 and pb.memory[WCHAR] == 0,
+          "Right clamps at the last row (Solo Mode)")
     # cannot be dismissed
     fresh()
     for b in ("b", "start", "select"): tap(b)

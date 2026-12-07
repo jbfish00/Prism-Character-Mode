@@ -24,6 +24,10 @@ SECTION "MartEvoHook", ROMX[$6E8A], BANK[$45]
 SECTION "CMMartEvo", ROMX[$5540], BANK[118]
 MartEvoAppend::
 IF !DEF(CM_NO_MART)
+IF !DEF(CM_NO_SOLO)
+	call CMS_MartCheck          ; Solo Mode: the family's items (carry = handled)
+	jr c, .done
+ENDC
 	call CM_GetChar
 	jr z, .done
 	dec a

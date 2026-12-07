@@ -16,7 +16,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 import apply_legacy_effects as A   # noqa: E402
 
-CFG = {"Prism-Character-Mode": dict(rom="build/prism_cm.gbc", ctl="build/prism_cm_noeffects.gbc", prev="596af8f0"),
+# prev (Prism, 2026-12-06): the Solo-on build minus the effect rows; the Solo-off chain = the release 95aa2b66 is pinned by check_solo.py
+CFG = {"Prism-Character-Mode": dict(rom="build/prism_cm.gbc", ctl="build/prism_cm_noeffects.gbc", prev="42fff705"),
        "CrystalInheritance-Character-Mode": dict(rom="build/ci_cm.gbc", ctl="build/ci_cm_noeffects.gbc", prev="9a095cc5")}[ROOT.name]
 EXPECT_CONTROLS = 4
 

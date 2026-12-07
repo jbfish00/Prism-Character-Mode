@@ -56,11 +56,21 @@ CMTestEnter::
 INCLUDE "tools/character_mode/select_data.asm"
 INCLUDE "tools/character_mode/portraits.asm"
 
+IF DEF(CM_NO_SOLO)
+DEF CS_N EQU CHARSEL_COUNT              ; list rows
+ELSE
+DEF CS_N EQU CHARSEL_COUNT + 1          ; + the Solo Mode row (Solo Mode, src/solo.asm)
+ENDC
+
 SECTION "CharSelectCode", ROMX[$5000], BANK[119]
 CharSelect::
 	call CS_SaveScreen
 	xor a
 	ld [wCharMode], a       ; New Game: off until a character is picked
+IF !DEF(CM_NO_SOLO)
+	ld [wSoloSpecies], a    ; ... and no Solo pick
+	ld [wSoloCheck], a
+ENDC
 	ld a, CM_CHECK_XOR
 	ld [wCharModeCheck], a
 	ld hl, TILEMAP
@@ -103,7 +113,7 @@ CharSelect::
 	ld a, d
 	and a
 	jr nz, .up_dec
-	ld a, CHARSEL_COUNT
+	ld a, CS_N
 .up_dec:
 	dec a
 	ld d, a
@@ -111,7 +121,7 @@ CharSelect::
 .down:
 	ld a, d
 	inc a
-	cp CHARSEL_COUNT
+	cp CS_N
 	jr c, .down_ok
 	xor a
 .down_ok:
@@ -128,9 +138,9 @@ CharSelect::
 .right:
 	ld a, d
 	add CS_ROWS
-	cp CHARSEL_COUNT
+	cp CS_N
 	jr c, .right_ok
-	ld a, CHARSEL_COUNT - 1
+	ld a, CS_N - 1
 .right_ok:
 	ld d, a
 .scroll:                    ; keep the cursor inside [top, top + CS_ROWS)
@@ -151,6 +161,21 @@ CharSelect::
 	ld a, d
 	and a
 	jr z, .store            ; entry 0 = Normal game -> mode off
+IF !DEF(CM_NO_SOLO)
+	cp CHARSEL_COUNT
+	jr nz, .character
+	push de                 ; the last row: Solo Mode (picker in bank 118, src/solo.asm)
+	rst $08
+	db BANK(CMS_Pick)
+	dw CMS_Pick
+	pop de
+	ld a, [wSoloSpecies]
+	and a
+	jp z, .redraw           ; cancelled: back to the list (the picker redrew its frame)
+	xor a                   ; Character Mode stays off in a Solo save
+	jr .store
+.character:
+ENDC
 	ld e, a
 	ld d, 0
 	ld hl, CharSelectIds - 1
@@ -178,6 +203,11 @@ CM_GiveKit::
 	ld [$D10C], a
 	ld hl, $D866
 	jp $12E5
+
+IF !DEF(CM_NO_SOLO)
+CS_SoloName:
+	db $92, $AE, $AB, $AE, $7F, $8C, $AE, $A3, $A4, $50    ; "Solo Mode"
+ENDC
 
 ; in: d = cursor entry, e = top visible entry
 CS_DrawList:
@@ -209,12 +239,25 @@ CS_DrawList:
 	pop hl
 	ld a, e
 	add b                   ; a = entry index for this row
-	cp CHARSEL_COUNT
+	cp CS_N
 	jr nc, .next_row        ; past the end: leave the row blank
 	cp d
 	jr nz, .no_cursor
 	ld [hl], TILE_CURSOR
 .no_cursor:
+IF !DEF(CM_NO_SOLO)
+	cp CHARSEL_COUNT
+	jr nz, .named
+	push de                 ; the Solo Mode row
+	push bc
+	inc hl
+	ld de, CS_SoloName
+	call ROM_PlaceString
+	pop bc
+	pop de
+	jr .next_row
+.named:
+ENDC
 	push de
 	push bc
 	push hl
@@ -289,6 +332,10 @@ CS_DrawPortrait:
 	ld a, d
 	and a
 	jr z, .none
+IF !DEF(CM_NO_SOLO)
+	cp CHARSEL_COUNT
+	jr z, .none             ; the Solo Mode row has no portrait
+ENDC
 	ld e, a
 	ld d, 0
 	ld hl, CharSelectIds - 1

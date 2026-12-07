@@ -88,6 +88,9 @@ INCLUDE "src/extras.asm"
 INCLUDE "src/intro_hint.asm"
 INCLUDE "src/ow_sprite.asm"
 INCLUDE "src/behaviour.asm"     ; move best-version behaviour cards (2026-11-25; -DCM_NO_BEHAVIOUR = control)
+IF !DEF(CM_NO_SOLO)
+INCLUDE "src/solo.asm"          ; Solo Mode (2026-12-06; -DCM_NO_SOLO = the previous release)
+ENDC
 
 IF DEF(CM_TEST)
 INCLUDE "src/test_drivers.asm"

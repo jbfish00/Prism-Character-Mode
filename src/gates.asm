@@ -95,6 +95,16 @@ CM_OnRoster::
 ;                                  engine's own "party full" path boxes the mon
 GiveGate::
 	ld [$CF5F], a
+IF !DEF(CM_NO_SOLO)
+	call CMS_GiftCheck          ; Solo Mode: 0 = not Solo, 1 = the pick swapped in (party empty), 2 = box it
+	and a
+	jr z, .notsolo
+	cp 2
+	jr nz, .normal
+	ld a, [wPartyCount]
+	jr .to_box
+.notsolo:
+ENDC
 	call CM_GetChar
 	jr z, .normal
 	dec a
@@ -266,6 +276,10 @@ SECTION "CMCatchBoost", ROMX[$5200], BANK[118]
 CatchBoost::
 	push bc
 	push de
+IF !DEF(CM_NO_SOLO)
+	call CMS_Get                ; Solo Mode: every throw is a guaranteed catch, any species
+	jr c, .sure
+ENDC
 	call CM_GetChar
 	jr z, .plain
 	dec a
@@ -273,6 +287,7 @@ CatchBoost::
 	ld a, [wEnemyMonSpecies]
 	call CM_OnRoster
 	jr nc, .off_roster
+.sure:
 	ld a, 1
 	ldh [hCatchX + 2], a        ; X >= 256: the engine's guaranteed-catch branch
 	ld a, $FF
@@ -381,7 +396,11 @@ CheckPartyMoveCM::
 	cp $0F                      ; Cut
 	jr nz, .vanilla
 .field:
+IF DEF(CM_NO_SOLO)
 	call CM_GetChar
+ELSE
+	call CMS_OnOrSolo           ; Character Mode or Solo Mode: any party Pokemon (ruling 12)
+ENDC
 	jr z, .vanilla
 	xor a
 	ld [wCurPartyMon], a
@@ -419,7 +438,11 @@ SECTION "MonSubmenuHook", ROMX[$4707], BANK[MONMENU_BANK]
 
 SECTION "CMMonSubmenu", ROMX[$5440], BANK[118]
 MonSubmenuCM::
+IF DEF(CM_NO_SOLO)
 	call CM_GetChar
+ELSE
+	call CMS_OnOrSolo
+ENDC
 	jr z, .stats
 	ld a, MMI_FLY
 	call .add_unique

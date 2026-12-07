@@ -6,6 +6,7 @@ set -e
 cd "$(dirname "$0")/.."
 python3 tools/character_mode/emit_select.py >/dev/null
 python3 tools/character_mode/emit_mart_evo.py >/dev/null
+python3 -I tools/solo_dex.py >/dev/null      # Solo Mode tables (src/solo_data.asm, docs/SOLO_DEX.md)
 BASE="rom/Pokemon Prism (v0.95 build 254 Hotfix 5).gbc"
 tools/bin/rgbasm -o build/character_mode.o src/character_mode.asm
 tools/bin/rgblink -O "$BASE" -o build/prism_cm.gbc \
@@ -34,27 +35,30 @@ tools/bin/rgblink -O "$BASE" -o build/prism_cm_nokit.gbc \
 tools/bin/rgbasm -DCM_NO_BEHAVIOUR=1 -o build/character_mode_nobeh.o src/character_mode.asm
 tools/bin/rgblink -O "$BASE" -o build/prism_cm_nobeh.gbc \
   -n build/prism_cm_nobeh.sym build/character_mode_nobeh.o     # control: no behaviour cards (= the previous release)
+tools/bin/rgbasm -DCM_NO_SOLO=1 -o build/character_mode_nosolo.o src/character_mode.asm
+tools/bin/rgblink -O "$BASE" -o build/prism_cm_nosolo.gbc \
+  -n build/prism_cm_nosolo.sym build/character_mode_nosolo.o     # control: no Solo Mode (= the previous release 95aa2b66 after every post-link step)
 # move best-version (2026-11-23): post-link data edits on every variant; prism_cm_nomovebest.gbc keeps the old table (control)
 cp build/prism_cm.gbc build/prism_cm_nomovebest.gbc
 python3 -I tools/apply_move_best.py build/prism_cm.gbc build/prism_cm_test.gbc build/prism_cm_test_noegg.gbc \
   build/prism_cm_test_nomart.gbc build/prism_cm_test_nolv.gbc build/prism_cm_noextras.gbc build/prism_cm_nointro.gbc \
-  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc
+  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc build/prism_cm_nosolo.gbc
 # Pokemon Legacy (2026-11-28, tools/apply_legacy.py): post-link, stacked on the best-version move values, on every variant
 # but the best-version control; prism_cm_nolegacy.gbc = the build without it (= the previous release, the check's control)
 cp build/prism_cm.gbc build/prism_cm_nolegacy.gbc
 python3 -I tools/apply_legacy.py build/prism_cm.gbc build/prism_cm_test.gbc build/prism_cm_test_noegg.gbc \
   build/prism_cm_test_nomart.gbc build/prism_cm_test_nolv.gbc build/prism_cm_noextras.gbc build/prism_cm_nointro.gbc \
-  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc
+  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc build/prism_cm_nosolo.gbc
 # Legacy TM/HM/tutor compat + egg moves (2026-11-29, tools/apply_compat.py): post-link after apply_legacy, same variants;
 # prism_cm_nocompat.gbc = the build without it (= the previous release c98c70d1, the check's control)
 cp build/prism_cm.gbc build/prism_cm_nocompat.gbc
 python3 -I tools/apply_compat.py build/prism_cm.gbc build/prism_cm_test.gbc build/prism_cm_test_noegg.gbc \
   build/prism_cm_test_nomart.gbc build/prism_cm_test_nolv.gbc build/prism_cm_noextras.gbc build/prism_cm_nointro.gbc \
-  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc
+  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc build/prism_cm_nosolo.gbc
 # Legacy move effects (2026-11-30, tools/apply_legacy_effects.py, user ruling: the recommended verdicts): post-link after
 # apply_compat, same variants; prism_cm_noeffects.gbc = the build without it (= the previous release 596af8f0, the control)
 cp build/prism_cm.gbc build/prism_cm_noeffects.gbc
 python3 -I tools/apply_legacy_effects.py build/prism_cm.gbc build/prism_cm_test.gbc build/prism_cm_test_noegg.gbc \
   build/prism_cm_test_nomart.gbc build/prism_cm_test_nolv.gbc build/prism_cm_noextras.gbc build/prism_cm_nointro.gbc \
-  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc
+  build/prism_cm_nokit.gbc build/prism_cm_nobeh.gbc build/prism_cm_nosolo.gbc
 sha1sum build/prism_cm.gbc
