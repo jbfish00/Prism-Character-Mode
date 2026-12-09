@@ -3,7 +3,8 @@
 
   1. the CM_NO_SOLO build (build/prism_cm_nosolo.gbc, every post-link step applied) is the previous release byte for byte
      (PREV_RELEASE, the sha1 of build/prism_cm.gbc before Solo Mode)
-  2. build/prism_cm.gbc differs from it ONLY in the two StartBattle hooks (0F:5A91, 0F:5A9D) and banks 118 / 119
+  2. build/prism_cm.gbc differs from it ONLY in the two StartBattle hooks (0F:5A91, 0F:5A9D), the Solo gifts hooks
+     (3F:40D9 NPCTrade, 30:7A97 Day-Care egg; 2026-12-08) and banks 118 / 119
   3. both hooks are `rst $08` into CMS_BeginHook / CMS_EndHook with the displaced bytes pinned from the BASE ROM
   4. CMS_NatTable and CMS_Family read back from the ROM equal the generator's tables, and the numbers are re-derived
      independently here from the ROM's own species names; every evolution edge of the ROM stays inside one family
@@ -23,7 +24,8 @@ BASE = ROOT / "rom/Pokemon Prism (v0.95 build 254 Hotfix 5).gbc"
 BUILT = ROOT / "build/prism_cm.gbc"
 CTL = ROOT / "build/prism_cm_nosolo.gbc"
 SYM = ROOT / "build/prism_cm.sym"
-HOOKS = [(0x0F, 0x5A91, "cd744c0e00", 5), (0x0F, 0x5A9D, "21bbcfcb86cdba6c", 8)]
+HOOKS = [(0x0F, 0x5A91, "cd744c0e00", 5), (0x0F, 0x5A9D, "21bbcfcb86cdba6c", 8),
+         (0x3F, 0x40D9, "cdbe053e03", 5), (0x30, 0x7A97, "cd8e7b21f5de", 6)]   # + Solo gifts tier (2026-12-08): NPCTrade, Day-Care egg
 fails = 0
 
 
@@ -79,7 +81,7 @@ def main():
         for k in range(n):
             ok[o + k] = True
     stray = [i for i in range(len(built)) if built[i] != ctl[i] and not ok[i]]
-    check(not stray, f"the Solo build differs from the control only at the two hooks + banks 118/119 (stray bytes: {[hex(i) for i in stray[:4]]})")
+    check(not stray, f"the Solo build differs from the control only at the hooks + banks 118/119 (stray bytes: {[hex(i) for i in stray[:4]]})")
     check(any(built[off(b, a):off(b, a) + n] != ctl[off(b, a):off(b, a) + n] for b, a, _, n in HOOKS), "...and the hooks really differ")
     # 3. hooks
     for (b, a, orig, n), tgt in zip(HOOKS, ("CMS_BeginHook", "CMS_EndHook")):

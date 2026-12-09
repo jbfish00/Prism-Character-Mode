@@ -586,5 +586,81 @@ CMS_DrawName:
 	jr nz, .copy
 	ret
 
+IF !DEF(CM_NO_SOLOGIFTS)
+; ---------------------------------------------------------------------------------------------- Solo gifts tier
+; User 2026-12-08 (game_plans/decisions_2026-12-08/RULINGS.md): in Solo Mode an NPC trade's Pokemon, a scripted egg and the
+; Day-Care egg go to the PC like every other gift. Each acquisition leaves the new mon in the LAST party slot; CMS_LastToPC
+; then runs the PC's own deposit on it. -DCM_NO_SOLOGIFTS = the previous release (Solo release cfc38b14) byte for byte.
+DEF wPartySpeciesS  EQU $DCD8     ; wPartyCount + 1
+DEF wDepositParam   EQU $D10B     ; wPokemonWithdrawDepositParameter (PC_DEPOSIT 1, REMOVE_PARTY 0)
+DEF MOVEMON_BANK    EQU $3C
+DEF SENDGETMON_ADDR EQU $425B     ; SendGetMonIntoFromBox (= the donor's 03:5B3F: ld a,[$D10B] / and a / jr z / cp 2 ...)
+DEF REMOVEMON_ADDR  EQU $46C7     ; RemoveMonFromPartyOrBox (= the donor's 03:6039: ld hl,$DCD7 / ld a,[$D10B] / and a ...)
+DEF RESTARTMAPMUSIC EQU $05BE     ; home: NPCTrade's `call RestartMapMusic`
+DEF DAYCARE_BANK    EQU $30
+DEF DAYCARE_GIVEEGG EQU $7B8E     ; DayCare_GiveEgg (DayCareManOutside's call, 30:7A97)
+DEF wDayCareMan     EQU $DEF5
+
+; NPCTrade (3F:4082), after the trade text: 3F:40D9 `call RestartMapMusic / ld a, TRADE_DIALOG_COMPLETE` (5 bytes)
+SECTION "SoloTradeHook", ROMX[$40D9], BANK[$3F]
+	rst $08
+	db BANK(CMS_TradeHook)
+	dw CMS_TradeHook
+	nop
+
+; DayCareManOutside's egg branch (30:7A90): 30:7A97 `call DayCare_GiveEgg / ld hl, wDayCareMan` (6 bytes)
+SECTION "SoloDayCareHook", ROMX[$7A97], BANK[DAYCARE_BANK]
+	rst $08
+	db BANK(CMS_DayCareEggHook)
+	dw CMS_DayCareEggHook
+	nop
+	nop
+
+SECTION "SoloGiftsCode", ROMX[$4C00], BANK[118]
+CMS_TradeHook::
+	call RESTARTMAPMUSIC
+	call CMS_LastToPC
+	ld a, 3                     ; TRADE_DIALOG_COMPLETE (the far call hands a back)
+	ret
+
+CMS_DayCareEggHook::
+	rst $08
+	db DAYCARE_BANK
+	dw DAYCARE_GIVEEGG
+	call CMS_LastToPC
+	ld hl, wDayCareMan          ; the far call hands hl back
+	ret
+
+; The last party mon -> the PC while another party mon remains (Solo Mode only). The PC's own deposit: SendGetMonIntoFromBox
+; (PC_DEPOSIT; it writes wCurPartySpecies into the box's species list, so that is set from the party list: an egg's entry
+; is EGG) then RemoveMonFromPartyOrBox (REMOVE_PARTY). Box full: carry, the mon stays in the party.
+CMS_LastToPC::
+	call CMS_Get
+	ret nc
+	ld a, [wPartyCount]
+	cp 2
+	ret c
+	dec a
+	ld [wCurPartyMon], a
+	ld e, a
+	ld d, 0
+	ld hl, wPartySpeciesS
+	add hl, de
+	ld a, [hl]
+	ld [wCurPartySpecies], a
+	ld a, 1                     ; PC_DEPOSIT
+	ld [wDepositParam], a
+	rst $08
+	db MOVEMON_BANK
+	dw SENDGETMON_ADDR
+	ret c                       ; box full: stays in the party
+	xor a                       ; REMOVE_PARTY
+	ld [wDepositParam], a
+	rst $08
+	db MOVEMON_BANK
+	dw REMOVEMON_ADDR
+	ret
+ENDC
+
 SECTION "SoloData", ROMX[$653C], BANK[118]
 INCLUDE "src/solo_data.asm"

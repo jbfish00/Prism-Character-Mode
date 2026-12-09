@@ -244,6 +244,81 @@ def units():
     cm.stop(); ctl.stop()
 
 
+# ------------------------------------------------------------------------------------------------ Solo gifts tier
+SGCTL, SGCTLSYM = "build/prism_cm_nosologifts.gbc", "build/prism_cm_nosologifts.sym"
+EGG = 0xFD
+
+
+def sologifts():
+    """Solo gifts tier (user 2026-12-08): an NPC trade's Pokemon, a scripted egg and the Day-Care egg go to the PC in Solo
+    Mode (CMS_LastToPC: the PC's own deposit on the last party slot). Each case enters the game at the REAL hook site
+    (3F:40D9 in NPCTrade, 25:658B in Script_giveegg, 30:7A97 in DayCareManOutside) and reads the party and SRAM box 1
+    (sBoxCount 1:AD10, species list after it); the control image is the CM_NO_SOLOGIFTS build (= the previous release)."""
+    cm = CM(); cm.load(STATE); base = cm.snapshot()
+    ctl = CM(SGCTL, SGCTLSYM); ctl.load(STATE); cbase = ctl.snapshot()
+
+    def box(c):
+        # SRAM bank 1 read with the latch held and no frame run in between (cmlib's sram() ticks a frame after the bank
+        # switch, and the game's own code can switch the RAM bank in it: the first version read box 1 as empty that way)
+        m = c.pb.memory
+        m[0x0000] = 0x0A; m[0x4000] = 1
+        n = m[0xAD10]
+        out = [m[0xAD11 + i] for i in range(n)] if n <= 20 else ["bad count %d" % n]
+        m[0x0000] = 0x00
+        return out
+
+    def setup(c, snap, party, pick):
+        c.restore(snap)
+        c.set_char(None)
+        set_solo(c, pick)
+        c.wb(0xDCD7, len(party))
+        for i, sp in enumerate(party):
+            c.wb(0xDCD8 + i, sp)
+        c.wb(0xDCD8 + len(party), 0xFF)
+        return box(c)
+
+    def trade(c, snap, party, pick=25):
+        b0 = setup(c, snap, party, pick)
+        c.call((0x3F, 0x40D9), buttons=("a",), frames=1500)      # hook site .. jp PrintTradeText (COMPLETE)
+        return c.party(), box(c)[len(b0):]
+
+    def egg(c, snap, party, pick=25):
+        b0 = setup(c, snap, party, pick)
+        c.wb(0xD108, 16); c.wb(0xD143, 5)                       # giveegg PIDGEY, 5
+        c.call((0x25, 0x658B), frames=600)                       # rst $08 GiveEggGate / sbc a / and 2 / ldh [$85] / ret
+        return c.party(), box(c)[len(b0):]
+
+    def daycare(c, snap, party, pick=25):
+        b0 = setup(c, snap, party, pick)
+        c.wb(0xDEF5, c.rb(0xDEF5) | 0x40)                        # wDayCareMan: has an egg
+        c.call((0x30, 0x7A97), buttons=("a",), frames=1500)      # hook site .. the egg texts and SFX
+        return c.party(), box(c)[len(b0):]
+
+    p, nb = trade(cm, base, (25, 16))
+    check(p == [25] and nb == ([16] if not TAMPER else []), f"NPC trade, Solo: the traded Pidgey goes to the PC (party {p}, new in box {nb})")
+    p, nb = trade(cm, base, (25, 16), pick=0)
+    check(p == [25, 16] and nb == [], f"NPC trade, no Solo: stays in the party ({p}, {nb})")
+    p, nb = trade(cm, base, (16,))
+    check(p == [16] and nb == [], f"NPC trade, Solo, only Pokemon: stays in the party ({p}, {nb})")
+    p, nb = trade(ctl, cbase, (25, 16))
+    check(p == [25, 16] and nb == [], f"control image: the trade stays in the party ({p}, {nb})")
+
+    p, nb = egg(cm, base, (25,))
+    check(p == [25] and nb == [EGG], f"scripted egg, Solo: the egg goes to the PC (party {p}, new in box {nb})")
+    p, nb = egg(cm, base, (25,), pick=0)
+    check(p == [25, EGG] and nb == [], f"scripted egg, no Solo: joins the party ({p}, {nb})")
+    p, nb = egg(ctl, cbase, (25,))
+    check(p == [25, EGG] and nb == [], f"control image: the scripted egg joins the party ({p}, {nb})")
+
+    p, nb = daycare(cm, base, (25,))
+    check(p == [25] and nb == [EGG], f"Day-Care egg, Solo: goes to the PC (party {p}, new in box {nb})")
+    p, nb = daycare(cm, base, (25,), pick=0)
+    check(p == [25, EGG] and nb == [], f"Day-Care egg, no Solo: joins the party ({p}, {nb})")
+    p, nb = daycare(ctl, cbase, (25,))
+    check(p == [25, EGG] and nb == [], f"control image: the Day-Care egg joins the party ({p}, {nb})")
+    cm.stop(); ctl.stop()
+
+
 # ------------------------------------------------------------------------------------------------ live battle
 def battle_menu(cm, pick, lead_first=True):
     cm.load(STATE)
@@ -380,7 +455,7 @@ def catch():
 
 
 if __name__ == "__main__":
-    which = [a for a in sys.argv[1:] if not a.startswith("--")] or ["picker", "units", "battle", "whiteout", "catch"]
+    which = [a for a in sys.argv[1:] if not a.startswith("--")] or ["picker", "units", "sologifts", "battle", "whiteout", "catch"]
     for w in which:
         print("==", w)
         globals()[w]()

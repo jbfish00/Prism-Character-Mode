@@ -515,7 +515,12 @@ GiveEggGate::
 	rst $08
 	db GIVEEGG_BANK
 	dw GIVEEGG_ADDR
-	ret                     ; carry (= added) comes straight back from GiveEgg
+IF !DEF(CM_NO_SOLO) && !DEF(CM_NO_SOLOGIFTS)
+	ret c                   ; not added (GiveEgg ends `and a / ret` on success: carry CLEAR = added; read 2026-12-08)
+	call CMS_LastToPC       ; Solo Mode (2026-12-08): the scripted egg goes to the PC
+	and a                   ; still "added" for the script (sbc a / and 2 -> 0)
+ENDC
+	ret                     ; GiveEgg's carry comes straight back (clear = added; the script stub turns it into 0 / 2)
 
 ; ---------------------------------------------------------------------------------------------
 ; Link-cable trades (Cable Club). LinkTrade's confirm menu (0A:4A96..4AA9) sends "cancel" when the

@@ -31,8 +31,8 @@ there is no form list. The choice is final for the save, like a character pick.
   requests), but in a battle they cannot be sent out or switched in, they get no EXP, and when every family member has fainted
   you black out.
 - **Catching:** every throw is a guaranteed catch, any species. A catch joins the party (or the box when full).
-- **Gifts** go straight to the PC once you have a Pokémon. Scripted eggs (and the Day-Care egg) are given to the party like
-  before (see Open).
+- **Gifts, scripted eggs, the Day-Care egg and in-game (NPC) trades** go straight to the PC once you have a Pokémon (a
+  full PC box leaves them in the party).
 - **Marts** also sell the Razor Claw / Razor Fang when your family needs it (no Mart sells them otherwise).
 - **HMs:** any party Pokémon can use Cut / Surf / Strength / Headbutt / Rock Smash, and Fly / Flash are in every party menu, as
   in Character Mode; the pick does not have to learn them.
@@ -65,6 +65,13 @@ there is no form list. The choice is final for the save, like a character pick.
   re-derived from the ROM's species names, 5 tampers), `tools/tests/test_solo.py` (picker through the real intro, gift, Mart,
   HM, a real battle, a real whiteout, a real ball; each against the `CM_NO_SOLO` image or a no-pick control; `--tamper`),
   `verify_hooks.py` pins the two StartBattle hooks.
-- **Open:** in-game NPC trades and scripted eggs go to the party (they do not pass the gift gate; a trade copy of a non-family
-  Pokémon just sits benched in battle); not seen: a trainer battle with a non-family lead (the same StartBattle path as the
-  wild battle tests), evolving after a Solo battle, a link battle.
+- **Solo gifts tier (2026-12-08, user ruling):** each of the three leaves the new mon in the LAST party slot, and
+  `CMS_LastToPC` (bank 118 $4C00) then runs the PC's own deposit on it: `SendGetMonIntoFromBox` (3C:425B, PC_DEPOSIT, with
+  wCurPartySpecies set from the party list so an egg is boxed as EGG) and `RemoveMonFromPartyOrBox` (3C:46C7). Hooks: NPCTrade
+  3F:40D9 (`call RestartMapMusic / ld a,3` -> `CMS_TradeHook`), DayCareManOutside 30:7A97 (`call DayCare_GiveEgg / ld hl,
+  wDayCareMan` -> `CMS_DayCareEggHook`), and `GiveEggGate` after GiveEgg (GiveEgg returns carry CLEAR when it added the egg).
+  `-DCM_NO_SOLOGIFTS` (`build/prism_cm_nosologifts.gbc`) = the Solo release `cfc38b14` byte for byte (run_tests pins it);
+  `test_solo.py sologifts` enters each REAL hook site in both images (10 checks; `--tamper` must fail).
+- **Open:** a traded mon holding Mail would be boxed without its letter text (whether any Prism NPC trade hands over Mail
+  is not checked: its trade-record layout differs from pokecrystal's); not seen: a trainer battle
+  with a non-family lead (the same StartBattle path as the wild battle tests), evolving after a Solo battle, a link battle.
