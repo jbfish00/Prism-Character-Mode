@@ -1,5 +1,14 @@
 # Character Mode — Pokémon Prism (work in progress)
 
+<!-- player-docs:start -->
+## Start here
+
+- **[Player guide](docs/PLAYER_GUIDE.md)**: install or update, turn each feature on, and where to find everything in the game
+- **[Everything that changed](docs/changes/README.md)** from the original hack: [moves](docs/changes/MOVES.md) · [abilities](docs/changes/ABILITIES.md) · [Pokémon](docs/changes/POKEMON.md) · [evolutions](docs/changes/EVOLUTIONS.md) · [TMs, tutors and egg moves](docs/changes/TMS_AND_EGG_MOVES.md)
+- **Current release:** `prism_cm.bps`; the patched ROM's sha1 is `d539e02368619b6f43ec6cc104d6a2471564b108`. Build lines further down this page are a history of older releases.
+
+<!-- player-docs:end -->
+
 A port of the "Character Mode" feature to [Pokémon Prism](https://www.pokecommunity.com/threads/pok%C3%A9mon-prism.365538/)
 (by Adam "Koolboyman" Vierra) — an opt-in mode where you play as an iconic
 character and are restricted to that character's documented Pokémon roster.
