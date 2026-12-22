@@ -39,7 +39,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TARGET = os.path.abspath(os.path.join(HERE, "..", ".."))
 
 GAME_TITLE = "Pokémon Prism (GBC)"
-WIP_NOTE = ("> ⚠️ **Work in progress** — availability in this specific game "
+WIP_NOTE = ("> **Note:** availability in this specific game "
             "may differ.")
 TOP_BAND = 100          # a family's last stage runs to level 100
 BITMAP_BYTES = 32       # 256 species ids, LSB-first within each byte

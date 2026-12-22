@@ -4,7 +4,7 @@ Every playable character and the **final evolutions** their complete roster reso
 
 Only species this ROM actually contains are listed — Prism's dex is Gen 1-2 plus its own additions, so canon roster members the binary does not have are omitted rather than promised. Prism-original species have no National Dex number and appear without a sprite.
 
-> ⚠️ **Work in progress** — availability in this specific game may differ.
+> **Note:** availability in this specific game may differ.
 
 **113 characters.** Sprite version: `ROSTERS_SPRITES.md`.
 

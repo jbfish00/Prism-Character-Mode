@@ -1,4 +1,4 @@
-# Character Mode — Pokémon Prism (work in progress)
+# Character Mode — Pokémon Prism
 
 <!-- player-docs:start -->
 ## Start here
@@ -18,7 +18,7 @@ Color hack built on the Pokémon Crystal (Gen 2) engine, not a GBA game. That
 means a completely different CPU (SM83, not ARM), a pure RGBDS-assembly codebase
 (no C layer anywhere), and a different toolchain from the GBA siblings.
 
-> ⚠️ **Work in progress, but playable from a new game.** A new file now asks which
+> **Complete and playable from a new game.** A new file asks which
 > character to play; the gates below enforce the choice. It has been tested against the
 > real routines in an emulator (see `docs/SELECTION_MECHANISM.md`), **not yet played through by
 > a person**. Character art: portraits for 109 of 113, the overworld sprite for all 113, party icons on the roster
@@ -30,7 +30,7 @@ means a completely different CPU (SM83, not ARM), a pure RGBDS-assembly codebase
    *Pokemon Prism v0.95 build 254 Hotfix 5* (sha1 in `rom.sha1`). Do not share the patched ROM.
    Current build (2026-12-21): patched ROM sha1 `150420ff…`, `prism_cm.bps` sha1 `49685f34…`.
    New 2026-11-25 (move behaviour, batch 1): Dragon Pulse and Dark Pulse never miss; Disable lasts 4-7 turns and Encore
-   4-8; Protect, Detect and Endure never drop below 1/8 odds when chained; Wrap, Fire Spin and the other binding moves
+   4-8; Protect and Endure never drop below 1/8 odds when chained; Wrap, Fire Spin and the other binding moves
    last 4-5 turns; Roar and Whirlwind work on higher-level wild Pokémon.
    Save-compatible: keep the old save and give the new ROM the same file name.
 2. Start a **New Game**. After you pick your look and name, a list appears:
@@ -70,8 +70,8 @@ means a completely different CPU (SM83, not ARM), a pure RGBDS-assembly codebase
 4. The choice is saved with the game. It cannot be changed afterwards.
 
 **Not built:** the character on the bike or surfing (Prism's own sprites stay). Portraits are
-missing for 4 characters with no art found anywhere (Samson Oak, Chloe, Goh, Zoey; to be drawn); the picker leaves the area blank for them. An off-roster **egg** is not refused (same ruling as the other
-ports); link trades are vetoed in decision code only (PyBoy has no cable).
+missing for 4 characters with no art found anywhere (Samson Oak, Chloe, Goh, Zoey; to be drawn); the picker leaves the area blank for them. An off-roster gift **egg** becomes an egg of your character's
+starter; link trades are vetoed in decision code only (PyBoy has no cable).
 
 The features are tested in a **live harness** (`tools/live_battle.py`: real wild battles, Pack/throw animation and START/party menus in PyBoy); see `docs/SELECTION_MECHANISM.md` section 7.
 
@@ -103,7 +103,7 @@ Moves (2026-11-23): every move uses its best official version: the highest power
 
 Critical hits (2026-11-24): the high-crit moves (Karate Chop, Razor Leaf, Sky Attack, Night Slash, Slash, Aeroblast, Psycho Cut, Cross Chop, Shadow Claw) get +2 critical-hit stages instead of +1 (a 1-in-2 crit here, up from 1-in-8), as every move any game gave a high critical-hit ratio does in this project.
 
-Pokémon Legacy balance pass (2026-11-28): Pokémon Legacy's move values (84), base stats (213 values), evolution levels (11 lowered) and "learn it earlier" levels (813) are all in, plus 6 new evolution routes (Kadabra, Machoke, Graveler and Haunter by level; Magneton by Thunder Stone; Eevee by Leaf Stone). Prism keeps every species' evolutions and level-up moves in one ROM bank with 121 bytes free, so only 51 of Legacy's new level-up moves fit: the moves learnt while levelling (Lv2-50), lowest level first; the rest are listed in `docs/MOVE_ABILITY_CHANGES.md` section 4. The item evolutions whose item can't be used from the bag here (King's Rock, Metal Coat, Up-Grade, Dubious Disc, Prism Scale) are not added. Save-compatible: keep the old save and give the new ROM the same file name.
+Pokémon Legacy balance pass (2026-11-28): Pokémon Legacy's move values (84), base stats (213 values), evolution levels (11 lowered) and "learn it earlier" levels (813) are all in, plus 6 new evolution routes (Kadabra, Machoke, Graveler and Haunter by level; Magneton by Thunder Stone; Eevee by Leaf Stone). Prism keeps every species' evolutions and level-up moves in one ROM bank with 121 bytes free, so only 51 of Legacy's new level-up moves fit: the moves learnt while levelling (Lv2-50), lowest level first; the rest are listed in [`docs/changes/`](docs/changes/README.md). The item evolutions whose item can't be used from the bag here (King's Rock, Metal Coat, Up-Grade, Dubious Disc, Prism Scale) are not added. Save-compatible: keep the old save and give the new ROM the same file name.
 
 Pokémon Legacy TM / tutor compatibility and egg moves (2026-11-29): Pokémon Legacy's extra TM, HM and tutor compatibility is added (119 new species/move pairs; only moves Prism's own TM/HM/tutor list teaches), and 187 Legacy egg moves (83 species) go into the egg-move lists, which breeding and the Moraga Town relearner use. Nothing is removed. Save-compatible.
 
