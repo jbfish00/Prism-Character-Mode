@@ -31,7 +31,7 @@ You need your own copy of the hack; this project only gives you a patch.
 | Your file | `Pokemon Prism (v0.95 build 254 Hotfix 5).gbc` |
 | Its sha1 | `752076692ae3387cf426ce5f51a98c6b60e8df6a` (crc32 `2e883c15`) |
 | Patch | `prism_cm.bps` |
-| Patched file's sha1 | `d539e02368619b6f43ec6cc104d6a2471564b108` |
+| Patched file's sha1 | `150420fffb99266ab19990449cc1197577666127` |
 
 1. Check that you have exactly this version of Prism. Other versions will not work.
 2. Apply the patch with a program that supports BPS files, such as Floating IPS or Rom Patcher JS.
@@ -130,7 +130,7 @@ Choose "Normal game", the first row. You catch and use what you like, and still 
 
 | What changed | Contents |
 |---|---|
-| [Moves](changes/MOVES.md) | 158 moves with new power, accuracy, PP, effect chance, priority or type; 15 that work differently; high-critical moves |
+| [Moves](changes/MOVES.md) | 158 moves with new power, accuracy, PP, effect chance, priority or type; 13 that work differently; high-critical moves |
 | [Abilities](changes/ABILITIES.md) | 0 abilities that work differently; no Pokémon's ability slots changed |
 | [Pokémon](changes/POKEMON.md) | everything new per Pokémon, in one entry each (241 Pokémon) |
 | [Evolutions](changes/EVOLUTIONS.md) | 6 new ways to evolve, 11 earlier evolution levels |

@@ -4,7 +4,7 @@ Compared with the hack as its author released it. All of it applies in every sav
 
 | What changed | Contents |
 |---|---|
-| [Moves](MOVES.md) | 158 moves with new power, accuracy, PP, effect chance, priority or type; 15 that work differently; high-critical moves |
+| [Moves](MOVES.md) | 158 moves with new power, accuracy, PP, effect chance, priority or type; 13 that work differently; high-critical moves |
 | [Abilities](ABILITIES.md) | 0 abilities that work differently; no Pokémon's ability slots changed |
 | [Pokémon](POKEMON.md) | everything new per Pokémon, in one entry each (241 Pokémon) |
 | [Evolutions](EVOLUTIONS.md) | 6 new ways to evolve, 11 earlier evolution levels |

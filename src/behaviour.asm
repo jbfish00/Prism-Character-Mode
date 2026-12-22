@@ -46,11 +46,8 @@ SECTION "BehRoarLevel", ROMX[$4C9B], BANK[$0D]
 	nop
 	nop
 
-; --- Flail / Reversal: Gen IV HP bands (64ths) ---
-SECTION "BehFlailMult", ROMX[$61E8], BANK[$0D]
-	db $40                        ; was: ld a,$30 (HP x48)
-SECTION "BehFlailTable", ROMX[$6221], BANK[$0D]
-	db  1, 200,  5, 150, 12, 100, 21,  80, 42,  40, 64,  20   ; was 1/4/9/16/32/48
+; --- Flail / Reversal: Prism's own HP bands (48ths), untouched. The Gen IV bands card was a slight nerf and was removed
+; 2026-12-21 (user ruling); check_behaviour.py pins the base bytes. ---
 
 ; --- routines, in bank $0D's unused tail (0D:7F6D-7FFF is $FF, nothing points into it) ---
 SECTION "BehBank0D", ROMX[$7F80], BANK[$0D]

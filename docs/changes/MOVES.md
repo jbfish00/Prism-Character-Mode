@@ -2,7 +2,7 @@
 
 # Pokémon Prism: move changes
 
-158 moves have new numbers and 15 work differently. These apply in every save, for you and for opponents, with or without Character Mode. Old values are what the hack had before this patch; **bold** is the value now.
+158 moves have new numbers and 13 work differently. These apply in every save, for you and for opponents, with or without Character Mode. Old values are what the hack had before this patch; **bold** is the value now.
 
 **On this page:** [Moves that work differently](#moves-that-work-differently) · [High critical-hit moves](#high-critical-hit-moves) · [Biggest power gains](#biggest-power-gains) · [Moves with a new type](#moves-with-a-new-type) · [Every changed number, A to Z](#every-changed-number-a-to-z)
 
@@ -18,11 +18,9 @@ Tip: use your browser's *Find in page* to jump to a move.
 | **Encore** | Lasts 4 to 8 turns. | Lasted 3 to 6 turns. |
 | **Endure** | Used several times in a row, its success chance never drops below 1 in 8. | The chance kept halving with every use in a row. |
 | **Fire Spin** | Traps the target for 4 to 5 turns. | Trapped for 2 to 5 turns. |
-| **Flail** | Still hits harder the less HP the user has, with new cut-offs: 200 power below about 3% HP, 150 below 9%, 100 below 20%, 80 below 34%, 40 below 67%, otherwise 20. | The cut-offs were about 4%, 10%, 21%, 35% and 69% HP. |
 | **Hyper Voice** | Has a 30% chance to confuse the target. | No extra effect. |
 | **Power Gem** | Has a 20% chance to lower the target's Sp. Def by 1 stage. | No extra effect. |
 | **Protect** | Used several times in a row, its success chance never drops below 1 in 8. | The chance kept halving with every use in a row. |
-| **Reversal** | Still hits harder the less HP the user has, with new cut-offs: 200 power below about 3% HP, 150 below 9%, 100 below 20%, 80 below 34%, 40 below 67%, otherwise 20. | The cut-offs were about 4%, 10%, 21%, 35% and 69% HP. |
 | **Roar** | Works on wild Pokemon of a higher level too. | Could fail against a higher-level wild Pokemon. |
 | **Sky Attack** | Hits on the turn it is used and keeps its 30% flinch chance. | Needed a charging turn. |
 | **Whirlwind** | Works on wild Pokemon of a higher level too. | Could fail against a higher-level wild Pokemon. |

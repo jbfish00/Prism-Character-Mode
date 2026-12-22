@@ -5,7 +5,7 @@ usage: python3 -I tools/tests/check_behaviour.py [build/prism_cm.gbc] [--control
 Every site is pinned twice: the control build (-DCM_NO_BEHAVIOUR, = the previous release byte for byte) must hold the
 release bytes, and the cards build the new ones. Call operands are resolved from the build's .sym, and the 4 routines in
 bank $0D's tail are pinned instruction by instruction. EXPECT_CHECKS checks; one tamper per check must fail exactly it;
-the control must fail every check (EXPECT_CHECKS). Design: ../game_plans/move_ability_best_2026-11-22/behaviour_all/PRISM.md
+the control must fail every check but the 2 base pins (EXPECT_CONTROL_FAILS). Design: ../game_plans/move_ability_best_2026-11-22/behaviour_all/PRISM.md
 verify_hooks.py imports SITES + TAIL from here (the bytes it allows)."""
 import re, sys
 from pathlib import Path
@@ -29,9 +29,12 @@ SITES = [
     ("protect", 0x0D, 0x6F01, "46cdce29", lambda S: call(S["CM_ProtectCap"]) + "00"),
     ("trap_turns", 0x0D, 0x5A79, "e603c603", lambda S: "e601c605"),
     ("roar_level", 0x0D, 0x4C9B, "cdcf4c", lambda S: "a70000"),
-    ("flail_mult", 0x0D, 0x61E7, "3e30", lambda S: "3e40"),
-    ("flail_table", 0x0D, 0x6221, "01c8049609641050202830 14".replace(" ", ""),
-     lambda S: bytes([1, 200, 5, 150, 12, 100, 21, 80, 42, 40, 64, 20]).hex()),
+]
+# Flail / Reversal keep Prism's own HP bands (48ths): the Gen IV bands card was removed 2026-12-21 (user ruling).
+# Same bytes in the base ROM, the control and the build, so these pass in the control too.
+BASE_PINS = [
+    ("flail_mult_base", 0x0D, 0x61E7, "3e30"),
+    ("flail_table_base", 0x0D, 0x6221, bytes([1, 200, 4, 150, 9, 100, 16, 80, 32, 40, 48, 20]).hex()),
 ]
 # routines: (sym, hex) -- CM_NeverMiss: call PerfectAcc / ret z / ld a,$0E / call GetBattleVar / cp 49 / ret z / cp 198 / ret
 ROUTINES = [
@@ -41,7 +44,8 @@ ROUTINES = [
     ("CM_ProtectCap", "7efe0438023e0447c3ce29"),
 ]
 TAIL = (0x0D, 0x7F80, 0x80)          # bank $0D $7F80-$7FFF: $FF in the base ROM, the routines live here
-EXPECT_CHECKS = len(SITES) + len(ROUTINES) + 1
+EXPECT_CHECKS = 13                    # 6 sites + 4 routines + 2 base pins + the tail
+EXPECT_CONTROL_FAILS = 11             # every check but the 2 base pins
 
 
 def sym(p):
@@ -62,6 +66,9 @@ def checks(rom, S):
             want = bytes.fromhex(new(S))
         except KeyError:
             out[name] = (False, o); continue
+        out[name] = (bytes(rom[o:o + len(want)]) == want, o + len(want) - 1)
+    for name, b, a, hx in BASE_PINS:
+        o, want = off(b, a), bytes.fromhex(hx)
         out[name] = (bytes(rom[o:o + len(want)]) == want, o + len(want) - 1)
     for name, hx in ROUTINES:
         a = S.get(name)
@@ -109,8 +116,8 @@ def main():
         c = bytearray(ctl.read_bytes())
         nf = sum(not ok for ok, _ in checks(c, sym(ctl.with_suffix(".sym"))).values())
         rb = release_ok(c)
-        print("control %s fails %d checks (want %d); release bytes at every site: %s" % (ctl.name, nf, EXPECT_CHECKS, rb or "yes"))
-        rc |= nf != EXPECT_CHECKS or bool(rb)
+        print("control %s fails %d checks (want %d); release bytes at every site: %s" % (ctl.name, nf, EXPECT_CONTROL_FAILS, rb or "yes"))
+        rc |= nf != EXPECT_CONTROL_FAILS or bool(rb)
         rb2 = release_ok(rom)
         print("cards build differs from the release at %d of %d sites + tail (want all)" % (len(rb2), len(SITES) + 1))
         rc |= len(rb2) != len(SITES) + 1
