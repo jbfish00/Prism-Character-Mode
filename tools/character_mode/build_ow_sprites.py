@@ -3,6 +3,8 @@
 
 Every sheet is native Game Boy Color art (16x96, 4 shades, Crystal's walking-sprite layout: down / up / side
 standing, then down / up / side walking). Sources, in order (credits: CREDITS.md):
+  0. sprites/donors/cm2026_ow/sheets.json (2026-12-23 sprite round): a better sheet per character, picked from the donors
+     below or made from them ("how"), with its palette,
   1. the character's own sprite in Polished Crystal (~/src-donors/gbc-art/polishedcrystal/gfx/sprites),
   2. ... in Crystal Inheritance's tree (~/src-donors/ci-cm-build/gfx/sprites),
   3. ... in pokecrystal (tools/pokecrystal_donor/gfx/sprites),
@@ -36,6 +38,7 @@ import gblz  # noqa: E402
 OUT = REPO / "art/overworld"
 ASM = HERE / "ow_sprites.asm"
 NUM_CHARS = 152
+MADE = REPO / "sprites/donors/cm2026_ow"
 TABLE_ADDR = 0x7400
 PACK = [(0x7F, 0x4000, 0x8000), (0x78, 0x5800, 0x8000)]     # (bank, first free, end)
 DONORS = [
@@ -155,9 +158,18 @@ def main():
     assert len(allrows) == NUM_CHARS, len(allrows)
     sel = [(int(r[0]), r[1]) for r in rows[1:] if r[h.index("selectable")] == "1"]
     idx = donor_index()
+    made = json.loads((MADE / "sheets.json").read_text())
+    assert set(made) <= {n for _, n in sel}, set(made) - {n for _, n in sel}
     OUT.mkdir(parents=True, exist_ok=True)
     man, missing = {}, []
     for cid, name in sel:
+        if name in made:
+            e = made[name]
+            raw, standing = sheet_2bpp(MADE / e["file"])
+            assert not standing, name
+            (OUT / f"{cid}.2bpp").write_bytes(raw)
+            man[cid] = {"name": name, "sprite": e["file"][:-4], "source": "cm2026 " + e["how"], "palette": e["palette"], "kind": "sprite round 2026-12-22"}
+            continue
         st = STAND_IN.get(name)
         own = ALIAS.get(name, key(name))
         hit = None if (name in STAND_IN and st is not None) else find(idx, own)
@@ -227,9 +239,9 @@ def main():
             sheet.paste(im, (8 + f * 18, r * 18))
     sheet.save(OUT / "contact.png")
     used = {b: sum(len(lz) for bb, _, _, lz in place if bb == b) for b, _, _ in PACK}
-    print("overworld %d / %d selectable (own %d, stand-in %d); %d unique sheets, bytes per bank %s; missing %s" % (
+    print("overworld %d / %d selectable (own %d, stand-in %d, sprite round %d); %d unique sheets, bytes per bank %s; missing %s" % (
         len(man), len(sel), sum(v["kind"].startswith("own") for v in man.values()),
-        sum(v["kind"].startswith("stand") for v in man.values()), len(blobs),
+        sum(v["kind"].startswith("stand") for v in man.values()), sum(v["kind"].startswith("sprite") for v in man.values()), len(blobs),
         {hex(b): n for b, n in used.items()}, missing))
 
 

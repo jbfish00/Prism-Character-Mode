@@ -11,14 +11,17 @@ PortraitPtrs::
 	db $79
 	dw $4310
 	db 0
+	db $00
+	dw $0000
+	db 0
 	db $79
 	dw $4620
 	db 0
-	db $79
-	dw $4930
-	db 0
 	db $00
 	dw $0000
+	db 0
+	db $79
+	dw $4930
 	db 0
 	db $79
 	dw $4C40
@@ -29,23 +32,32 @@ PortraitPtrs::
 	db $79
 	dw $5260
 	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
 	db $79
 	dw $5570
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
 	db 0
 	db $79
 	dw $5880
 	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
 	db $79
 	dw $5B90
+	db 0
+	db $00
+	dw $0000
 	db 0
 	db $00
 	dw $0000
@@ -62,17 +74,11 @@ PortraitPtrs::
 	db $00
 	dw $0000
 	db 0
-	db $00
-	dw $0000
-	db 0
 	db $79
 	dw $64C0
 	db 0
 	db $79
 	dw $67D0
-	db 0
-	db $00
-	dw $0000
 	db 0
 	db $79
 	dw $6AE0
@@ -89,29 +95,32 @@ PortraitPtrs::
 	db $79
 	dw $7720
 	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
 	db $79
 	dw $7A30
 	db 0
+	db $00
+	dw $0000
+	db 0
 	db $7A
 	dw $4000
 	db 0
 	db $00
 	dw $0000
 	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
 	db $7A
 	dw $4310
-	db 0
-	db $00
-	dw $0000
 	db 0
 	db $7A
 	dw $4620
@@ -122,17 +131,20 @@ PortraitPtrs::
 	db $7A
 	dw $4930
 	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
 	db $7A
 	dw $4C40
 	db 0
-	db $00
-	dw $0000
-	db 0
 	db $7A
 	dw $4F50
-	db 0
-	db $00
-	dw $0000
 	db 0
 	db $00
 	dw $0000
@@ -143,14 +155,38 @@ PortraitPtrs::
 	db $7A
 	dw $5570
 	db 0
+	db $00
+	dw $0000
+	db 0
 	db $7A
 	dw $5880
 	db 0
 	db $00
 	dw $0000
 	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
 	db $7A
 	dw $5B90
+	db 0
+	db $00
+	dw $0000
 	db 0
 	db $7A
 	dw $5EA0
@@ -161,29 +197,20 @@ PortraitPtrs::
 	db $7A
 	dw $61B0
 	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
 	db $7A
 	dw $64C0
 	db 0
+	db $00
+	dw $0000
+	db 0
 	db $7A
 	dw $67D0
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
 	db 0
 	db $00
 	dw $0000
@@ -197,20 +224,8 @@ PortraitPtrs::
 	db $7A
 	dw $6DF0
 	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
 	db $7A
 	dw $7100
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
 	db 0
 	db $00
 	dw $0000
@@ -218,17 +233,11 @@ PortraitPtrs::
 	db $7A
 	dw $7410
 	db 0
-	db $00
-	dw $0000
-	db 0
 	db $7A
 	dw $7720
 	db 0
 	db $7A
 	dw $7A30
-	db 0
-	db $00
-	dw $0000
 	db 0
 	db $7B
 	dw $4000
@@ -272,9 +281,6 @@ PortraitPtrs::
 	db $7B
 	dw $67D0
 	db 0
-	db $00
-	dw $0000
-	db 0
 	db $7B
 	dw $6AE0
 	db 0
@@ -307,9 +313,6 @@ PortraitPtrs::
 	db 0
 	db $7C
 	dw $4C40
-	db 0
-	db $00
-	dw $0000
 	db 0
 	db $7C
 	dw $4F50
@@ -454,18 +457,15 @@ PortraitPtrs::
 	db 0
 	db $7E
 	dw $64C0
-	db 0
-	db $00
-	dw $0000
 	db 0
 PortraitPals::
 	dw $7FFF, $3A5B, $34EC, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $3E7D, $45AA, $0000
-	dw $7FFF, $3E7D, $20D3, $0000
-	dw $7FFF, $5E71, $2D2A, $0842
 	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $631B, $252C, $0842
+	dw $7FFF, $3A7B, $6982, $0000
+	dw $7FFF, $0000, $0000, $0000
+	dw $7FFF, $639F, $1D0D, $0000
 	dw $7FFF, $3E5A, $24D3, $0000
 	dw $7FFF, $3ABD, $4D2C, $0000
 	dw $7FFF, $3A5E, $28EE, $0000
@@ -477,17 +477,17 @@ PortraitPals::
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $321B, $28CC, $0000
-	dw $7FFF, $325B, $4168, $0000
+	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $42BD, $45AA, $0000
 	dw $7FFF, $365F, $21E7, $0000
 	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $3EDC, $252D, $0842
+	dw $7FFF, $3259, $1536, $0000
 	dw $7FFF, $369F, $5940, $0000
-	dw $7FFF, $4658, $2D4C, $0842
+	dw $7FFF, $1A5C, $4990, $0000
 	dw $7FFF, $3A39, $148E, $0000
-	dw $7FFF, $5AB7, $290C, $0842
+	dw $7FFF, $3259, $5D89, $0000
 	dw $7FFF, $3E5E, $5D0F, $0000
 	dw $7FFF, $2A5A, $2550, $0000
 	dw $7FFF, $0000, $0000, $0000
@@ -498,15 +498,15 @@ PortraitPals::
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $3A5B, $34EC, $0000
 	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $46BA, $316B, $0842
-	dw $7FFF, $35D8, $290B, $0842
+	dw $7FFF, $3A3B, $5940, $0000
+	dw $7FFF, $3E7D, $20F6, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $3E7E, $2247, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $463B, $24F2, $0000
+	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $3A39, $29C9, $0000
-	dw $7FFF, $5EF9, $250E, $0842
+	dw $7FFF, $467C, $181A, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $42DF, $01BC, $0000
 	dw $7FFF, $323D, $58EC, $0000
@@ -518,103 +518,102 @@ PortraitPals::
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $325B, $45A5, $0000
+	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $465C, $20F6, $0000
 	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $46FB, $41CA, $0842
+	dw $7FFF, $32DC, $5E06, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $46DE, $24F8, $0000
+	dw $7FFF, $530C, $2171, $0842
+	dw $7FFF, $0000, $0000, $0000
+	dw $7FFF, $325D, $30BB, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $4257, $28CB, $0842
 	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $5F1C, $2D2A, $0842
+	dw $7FFF, $5B3F, $456B, $0000
 	dw $7FFF, $0000, $0000, $0000
 	dw $7FFF, $4ABF, $2D3A, $0000
 	dw $7FFF, $231F, $2476, $0000
 	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $5253, $2908, $0842
-	dw $7FFF, $56B5, $3948, $0842
+	dw $7FFF, $558E, $2529, $0000
+	dw $7FFF, $5B3F, $6143, $0000
 	dw $7FFF, $46BD, $6996, $0000
-	dw $7FFF, $4E32, $2D07, $0842
-	dw $7FFF, $56B9, $2D0B, $0842
-	dw $7FFF, $5AB6, $396A, $0842
-	dw $7FFF, $5AD7, $254B, $0842
-	dw $7FFF, $3294, $198B, $0842
-	dw $7FFF, $365A, $3D8A, $0842
-	dw $7FFF, $4ABA, $3549, $0842
-	dw $7FFF, $4E76, $254C, $0842
+	dw $7FFF, $635F, $3949, $0000
+	dw $7FFF, $6B7F, $49B4, $0000
+	dw $7FFF, $5B3F, $6606, $0000
+	dw $7FFF, $5B3F, $294A, $0000
+	dw $7FFF, $4AFE, $166C, $0000
+	dw $7FFF, $1E1E, $59C9, $0000
+	dw $7FFF, $4AFE, $1D1A, $0000
+	dw $7FFF, $4A34, $1D2C, $0000
 	dw $7FFF, $329E, $453C, $0000
-	dw $7FFF, $4633, $2908, $0842
-	dw $7FFF, $62F5, $358B, $0842
-	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $4EDC, $41CC, $0842
+	dw $7FFF, $2D95, $3D6A, $0000
+	dw $7FFF, $5B3F, $5E04, $0000
+	dw $7FFF, $42BC, $30EF, $0842
+	dw $7FFF, $5B3F, $6626, $0000
 	dw $7FFF, $4F1F, $2108, $0000
-	dw $7FFF, $5AD7, $2929, $0842
-	dw $7FFF, $3EF9, $3169, $0842
-	dw $7FFF, $62DA, $2D50, $0842
-	dw $7FFF, $5695, $2529, $0842
-	dw $7FFF, $5DF8, $350E, $0842
+	dw $7FFF, $5B3F, $3129, $0000
+	dw $7FFF, $2AFB, $69A7, $0000
+	dw $7FFF, $5B3F, $4D79, $0000
+	dw $7FFF, $635E, $39AB, $0000
+	dw $7FFF, $5B3F, $5536, $0000
 	dw $7FFF, $4AFF, $2119, $0000
-	dw $7FFF, $323B, $250A, $0842
-	dw $7FFF, $3679, $216B, $0842
-	dw $7FFF, $52F8, $210B, $0842
-	dw $7FFF, $0000, $0000, $0000
-	dw $7FFF, $4EF9, $418D, $0842
-	dw $7FFF, $2A37, $192A, $0842
-	dw $7FFF, $5673, $292A, $0842
-	dw $7FFF, $4EBC, $252E, $0842
-	dw $7FFF, $4A97, $2929, $0842
-	dw $7FFF, $4A53, $2508, $0842
-	dw $7FFF, $4EFA, $2D4C, $0842
-	dw $7FFF, $5EF9, $3D75, $0842
-	dw $7FFF, $62B5, $454B, $0842
-	dw $7FFF, $5658, $2D2B, $0842
-	dw $7FFF, $52D9, $252D, $0842
-	dw $7FFF, $2D90, $18C9, $0842
-	dw $7FFF, $4EF9, $254D, $0842
+	dw $7FFF, $26FD, $251A, $0000
+	dw $7FFF, $261B, $226F, $0000
+	dw $7FFF, $4EF9, $14D3, $0000
+	dw $7FFF, $427B, $3D6B, $0842
+	dw $7FFF, $2EFD, $59EF, $0000
+	dw $7FFF, $2E57, $0D09, $0000
+	dw $7FFF, $2156, $4989, $0000
+	dw $7FFF, $5B3F, $2091, $0000
+	dw $7FFF, $29B3, $4549, $0000
+	dw $7FFF, $3E14, $2D08, $0000
+	dw $7FFF, $27BF, $41F7, $0000
+	dw $7FFF, $369B, $389E, $0000
+	dw $7FFF, $635F, $6588, $0000
+	dw $7FFF, $5B3F, $557C, $0000
+	dw $7FFF, $3614, $0CB7, $0000
+	dw $7FFF, $195B, $294F, $0000
+	dw $7FFF, $471C, $1CD5, $0000
 	dw $7FFF, $3239, $21E7, $0000
-	dw $7FFF, $52B6, $3D87, $0842
-	dw $7FFF, $66B1, $2D4C, $0842
-	dw $7FFF, $4E37, $2D29, $0842
-	dw $7FFF, $5215, $24CE, $0842
-	dw $7FFF, $4A59, $250A, $0842
-	dw $7FFF, $531B, $31F2, $0842
-	dw $7FFF, $4A99, $210A, $0842
-	dw $7FFF, $4A58, $250B, $0842
-	dw $7FFF, $3199, $290B, $0842
-	dw $7FFF, $425A, $214A, $0842
+	dw $7FFF, $5B1D, $51A3, $0000
+	dw $7FFF, $5B3F, $626B, $0000
+	dw $7FFF, $4F1F, $20DB, $0000
+	dw $7FFF, $65EF, $30D7, $0000
+	dw $7FFF, $635F, $4D53, $0000
+	dw $7FFF, $2EBB, $4A11, $0000
+	dw $7FFF, $6B7E, $2558, $0000
+	dw $7FFF, $5B3F, $20FD, $0000
+	dw $7FFF, $635F, $1458, $0000
+	dw $7FFF, $1CFE, $31D4, $0000
 	dw $7FFF, $365E, $309B, $0000
-	dw $7FFF, $4ED7, $298B, $0842
-	dw $7FFF, $5ED9, $2D2D, $0842
-	dw $7FFF, $41D0, $2908, $0842
-	dw $7FFF, $4A74, $212B, $0842
-	dw $7FFF, $461B, $5188, $0842
-	dw $7FFF, $4E96, $252E, $0842
-	dw $7FFF, $4A1C, $3949, $0842
-	dw $7FFF, $5295, $2D29, $0842
-	dw $7FFF, $46B7, $212B, $0842
-	dw $7FFF, $3A3A, $210D, $0842
-	dw $7FFF, $4638, $252C, $0842
-	dw $7FFF, $3971, $20E7, $0842
-	dw $7FFF, $4B1A, $358D, $0842
+	dw $7FFF, $4F1E, $226A, $0000
+	dw $7FFF, $4AFE, $20FA, $0000
+	dw $7FFF, $4A7A, $350D, $0000
+	dw $7FFF, $31AE, $18B4, $0000
+	dw $7FFF, $3E9D, $71A5, $0000
+	dw $7FFF, $21DD, $2D4E, $0000
+	dw $7FFF, $395E, $59A8, $0000
+	dw $7FFF, $42BE, $418A, $0000
+	dw $7FFF, $4B3F, $210B, $0000
+	dw $7FFF, $3EDD, $1D18, $0000
+	dw $7FFF, $4D7B, $31F4, $0000
+	dw $7FFF, $2538, $450A, $0000
+	dw $7FFF, $32FC, $51AC, $0000
 	dw $7FFF, $42BD, $45AA, $0000
-	dw $7FFF, $66B1, $2D4C, $0842
+	dw $7FFF, $5B3F, $626B, $0000
 	dw $7FFF, $42DF, $4C9A, $0000
-	dw $7FFF, $42DA, $3969, $0842
-	dw $7FFF, $4EDA, $2DCD, $0842
-	dw $7FFF, $6A94, $496A, $0842
-	dw $7FFF, $4E95, $0E6A, $0842
-	dw $7FFF, $3AB9, $256D, $0842
-	dw $7FFF, $6297, $394A, $0842
-	dw $7FFF, $3E18, $2130, $0842
-	dw $7FFF, $0000, $0000, $0000
+	dw $7FFF, $32FD, $59E7, $0000
+	dw $7FFF, $5B9E, $290F, $0000
+	dw $7FFF, $635F, $5D88, $0000
+	dw $7FFF, $67BF, $02A8, $0000
+	dw $7FFF, $4F3F, $15D4, $0000
+	dw $7FFF, $635F, $4D67, $0000
+	dw $7FFF, $639F, $211B, $0000
+	dw $7FFF, $269F, $14F8, $0842
 SECTION "PortraitPics0", ROMX[$4000], BANK[$79]
 	INCBIN "art/portraits/0.2bpp" ; Agatha
 	INCBIN "art/portraits/2.2bpp" ; Archer
-	INCBIN "art/portraits/3.2bpp" ; Ariana
 	INCBIN "art/portraits/4.2bpp" ; Ash
 	INCBIN "art/portraits/6.2bpp" ; Birch
 	INCBIN "art/portraits/7.2bpp" ; Blaine
@@ -623,7 +622,6 @@ SECTION "PortraitPics0", ROMX[$4000], BANK[$79]
 	INCBIN "art/portraits/13.2bpp" ; Bruno
 	INCBIN "art/portraits/14.2bpp" ; Bugsy
 	INCBIN "art/portraits/17.2bpp" ; Chuck
-	INCBIN "art/portraits/18.2bpp" ; Clair
 	INCBIN "art/portraits/21.2bpp" ; Elm
 	INCBIN "art/portraits/22.2bpp" ; Erika
 	INCBIN "art/portraits/24.2bpp" ; Ethan
@@ -632,31 +630,30 @@ SECTION "PortraitPics0", ROMX[$4000], BANK[$79]
 	INCBIN "art/portraits/27.2bpp" ; Giovanni
 	INCBIN "art/portraits/28.2bpp" ; James
 	INCBIN "art/portraits/29.2bpp" ; Janine
-SECTION "PortraitPics1", ROMX[$4000], BANK[$7A]
 	INCBIN "art/portraits/30.2bpp" ; Jasmine
 	INCBIN "art/portraits/35.2bpp" ; Karen
+SECTION "PortraitPics1", ROMX[$4000], BANK[$7A]
 	INCBIN "art/portraits/37.2bpp" ; Koga
 	INCBIN "art/portraits/39.2bpp" ; Kris
 	INCBIN "art/portraits/40.2bpp" ; Lance
 	INCBIN "art/portraits/42.2bpp" ; Leaf
-	INCBIN "art/portraits/45.2bpp" ; Lorelei
 	INCBIN "art/portraits/46.2bpp" ; Lt. Surge
 	INCBIN "art/portraits/47.2bpp" ; Lyra
 	INCBIN "art/portraits/49.2bpp" ; Misty
 	INCBIN "art/portraits/50.2bpp" ; Morty
 	INCBIN "art/portraits/52.2bpp" ; Oak
-	INCBIN "art/portraits/59.2bpp" ; Pryce
 	INCBIN "art/portraits/60.2bpp" ; Red
 	INCBIN "art/portraits/62.2bpp" ; Ritchie
 	INCBIN "art/portraits/64.2bpp" ; Sabrina
+	INCBIN "art/portraits/65.2bpp" ; Samson Oak
 	INCBIN "art/portraits/67.2bpp" ; Silver
 	INCBIN "art/portraits/71.2bpp" ; Sycamore
 	INCBIN "art/portraits/73.2bpp" ; Whitney
 	INCBIN "art/portraits/74.2bpp" ; Will
-SECTION "PortraitPics2", ROMX[$4000], BANK[$7B]
 	INCBIN "art/portraits/76.2bpp" ; Acerola
 	INCBIN "art/portraits/77.2bpp" ; Adaman
 	INCBIN "art/portraits/78.2bpp" ; Anabel
+SECTION "PortraitPics2", ROMX[$4000], BANK[$7B]
 	INCBIN "art/portraits/79.2bpp" ; Archie
 	INCBIN "art/portraits/80.2bpp" ; Bede
 	INCBIN "art/portraits/81.2bpp" ; Beni
@@ -668,18 +665,20 @@ SECTION "PortraitPics2", ROMX[$4000], BANK[$7B]
 	INCBIN "art/portraits/87.2bpp" ; Caitlin
 	INCBIN "art/portraits/88.2bpp" ; Calem
 	INCBIN "art/portraits/89.2bpp" ; Candice
+	INCBIN "art/portraits/90.2bpp" ; Chloe
 	INCBIN "art/portraits/91.2bpp" ; Crasher Wake
 	INCBIN "art/portraits/92.2bpp" ; Cynthia
 	INCBIN "art/portraits/93.2bpp" ; Cyrus
 	INCBIN "art/portraits/94.2bpp" ; Dahlia
 	INCBIN "art/portraits/95.2bpp" ; Dawn
 	INCBIN "art/portraits/96.2bpp" ; Elio
-SECTION "PortraitPics3", ROMX[$4000], BANK[$7C]
 	INCBIN "art/portraits/97.2bpp" ; Fantina
 	INCBIN "art/portraits/98.2bpp" ; Flannery
+SECTION "PortraitPics3", ROMX[$4000], BANK[$7C]
 	INCBIN "art/portraits/99.2bpp" ; Flint
 	INCBIN "art/portraits/100.2bpp" ; Gardenia
 	INCBIN "art/portraits/101.2bpp" ; Gladion
+	INCBIN "art/portraits/102.2bpp" ; Goh
 	INCBIN "art/portraits/103.2bpp" ; Greta
 	INCBIN "art/portraits/104.2bpp" ; Hau
 	INCBIN "art/portraits/105.2bpp" ; Hilbert
@@ -695,8 +694,8 @@ SECTION "PortraitPics3", ROMX[$4000], BANK[$7C]
 	INCBIN "art/portraits/115.2bpp" ; Korrina
 	INCBIN "art/portraits/116.2bpp" ; Kukui
 	INCBIN "art/portraits/117.2bpp" ; Lana
-SECTION "PortraitPics4", ROMX[$4000], BANK[$7D]
 	INCBIN "art/portraits/118.2bpp" ; Liza
+SECTION "PortraitPics4", ROMX[$4000], BANK[$7D]
 	INCBIN "art/portraits/119.2bpp" ; Lucas
 	INCBIN "art/portraits/120.2bpp" ; Lucian
 	INCBIN "art/portraits/121.2bpp" ; Lucy
@@ -716,8 +715,8 @@ SECTION "PortraitPics4", ROMX[$4000], BANK[$7D]
 	INCBIN "art/portraits/135.2bpp" ; Saturn
 	INCBIN "art/portraits/136.2bpp" ; Selene
 	INCBIN "art/portraits/137.2bpp" ; Serena
-SECTION "PortraitPics5", ROMX[$4000], BANK[$7E]
 	INCBIN "art/portraits/138.2bpp" ; Shauna
+SECTION "PortraitPics5", ROMX[$4000], BANK[$7E]
 	INCBIN "art/portraits/139.2bpp" ; Shauntal
 	INCBIN "art/portraits/140.2bpp" ; Spenser
 	INCBIN "art/portraits/141.2bpp" ; Steven
@@ -730,3 +729,4 @@ SECTION "PortraitPics5", ROMX[$4000], BANK[$7E]
 	INCBIN "art/portraits/148.2bpp" ; Wattson
 	INCBIN "art/portraits/149.2bpp" ; Winona
 	INCBIN "art/portraits/150.2bpp" ; Zisu
+	INCBIN "art/portraits/151.2bpp" ; Zoey

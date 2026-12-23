@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / "tools")); sys.path.insert(0, str(ROOT / "tools/ch
 import solo_dex  # noqa: E402
 import emit_mart_evo as em  # noqa: E402
 
-PREV_RELEASE = "be974e5ca23d14842f44e72594b6eb78087e07c3"  # = release 95aa2b66 with the base Flail / Reversal bands (6 bytes, 2026-12-21)
+PREV_RELEASE = "68ee819332a01e81d35d0ed836339ebe6b75c291"  # 2026-12-23 art (was be974e5c) = release 95aa2b66 with the base Flail / Reversal bands (6 bytes, 2026-12-21)
 BASE = ROOT / "rom/Pokemon Prism (v0.95 build 254 Hotfix 5).gbc"
 BUILT = ROOT / "build/prism_cm.gbc"
 CTL = ROOT / "build/prism_cm_nosolo.gbc"

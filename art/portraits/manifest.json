@@ -7,17 +7,13 @@
   "name": "Archer",
   "source": "polishedcrystal:archer"
  },
- "3": {
-  "name": "Ariana",
-  "source": "polishedcrystal:ariana"
- },
  "4": {
   "name": "Ash",
-  "source": "platinum-cm:015_ash.png"
+  "source": "cm2026:ash"
  },
  "6": {
   "name": "Birch",
-  "source": "rowe:cm_donor_birch.png"
+  "source": "cm2026:birch"
  },
  "7": {
   "name": "Blaine",
@@ -43,10 +39,6 @@
   "name": "Chuck",
   "source": "polishedcrystal:chuck"
  },
- "18": {
-  "name": "Clair",
-  "source": "polishedcrystal:clair"
- },
  "21": {
   "name": "Elm",
   "source": "polishedcrystal:elm"
@@ -57,7 +49,7 @@
  },
  "24": {
   "name": "Ethan",
-  "source": "rowe:cm_ethan.png"
+  "source": "cm2026:ethan"
  },
  "25": {
   "name": "Falkner",
@@ -65,7 +57,7 @@
  },
  "26": {
   "name": "Gary",
-  "source": "rowe:cm_blue.png"
+  "source": "cm2026:gary"
  },
  "27": {
   "name": "Giovanni",
@@ -73,7 +65,7 @@
  },
  "28": {
   "name": "James",
-  "source": "rowe:cm_donor_james.png"
+  "source": "cm2026:james"
  },
  "29": {
   "name": "Janine",
@@ -93,19 +85,15 @@
  },
  "39": {
   "name": "Kris",
-  "source": "rowe:cm_kris.png"
+  "source": "cm2026:kris"
  },
  "40": {
   "name": "Lance",
-  "source": "rowe:cm_lance.png"
+  "source": "cm2026:lance"
  },
  "42": {
   "name": "Leaf",
   "source": "polishedcrystal:leaf"
- },
- "45": {
-  "name": "Lorelei",
-  "source": "polishedcrystal:lorelei"
  },
  "46": {
   "name": "Lt. Surge",
@@ -113,7 +101,7 @@
  },
  "47": {
   "name": "Lyra",
-  "source": "rowe:cm_donor_lyra.png"
+  "source": "cm2026:lyra"
  },
  "49": {
   "name": "Misty",
@@ -127,29 +115,29 @@
   "name": "Oak",
   "source": "polishedcrystal:oak"
  },
- "59": {
-  "name": "Pryce",
-  "source": "polishedcrystal:pryce"
- },
  "60": {
   "name": "Red",
   "source": "polishedcrystal:red"
  },
  "62": {
   "name": "Ritchie",
-  "source": "rowe:cm_donor_ritchie.png"
+  "source": "cm2026:ritchie"
  },
  "64": {
   "name": "Sabrina",
   "source": "polishedcrystal:sabrina"
  },
+ "65": {
+  "name": "Samson Oak",
+  "source": "cm2026:samson_oak"
+ },
  "67": {
   "name": "Silver",
-  "source": "rowe:cm_donor_silver.png"
+  "source": "cm2026:silver"
  },
  "71": {
   "name": "Sycamore",
-  "source": "rowe:cm_donor_sycamore.png"
+  "source": "cm2026:sycamore"
  },
  "73": {
   "name": "Whitney",
@@ -161,11 +149,11 @@
  },
  "76": {
   "name": "Acerola",
-  "source": "rowe:cm_donor_acerola.png"
+  "source": "cm2026:acerola"
  },
  "77": {
   "name": "Adaman",
-  "source": "platinum-cm:210_adaman.png"
+  "source": "cm2026:adaman"
  },
  "78": {
   "name": "Anabel",
@@ -173,35 +161,35 @@
  },
  "79": {
   "name": "Archie",
-  "source": "rowe:aqua_leader_archie_front_pic.png"
+  "source": "cm2026:archie"
  },
  "80": {
   "name": "Bede",
-  "source": "rowe:cm_donor_bede.png"
+  "source": "cm2026:bede"
  },
  "81": {
   "name": "Beni",
-  "source": "platinum-cm:214_beni.png"
+  "source": "cm2026:beni"
  },
  "82": {
   "name": "Bertha",
-  "source": "rowe:cm_bertha.png"
+  "source": "cm2026:bertha"
  },
  "83": {
   "name": "Brandon",
-  "source": "rowe:pyramid_king_brandon_front_pic.png"
+  "source": "cm2026:brandon"
  },
  "84": {
   "name": "Brawly",
-  "source": "rowe:leader_brawly_front_pic.png"
+  "source": "cm2026:brawly"
  },
  "85": {
   "name": "Brendan",
-  "source": "rowe:brendan_front_pic.png"
+  "source": "cm2026:brendan"
  },
  "86": {
   "name": "Byron",
-  "source": "rowe:cm_byron.png"
+  "source": "cm2026:byron"
  },
  "87": {
   "name": "Caitlin",
@@ -209,15 +197,19 @@
  },
  "88": {
   "name": "Calem",
-  "source": "rowe:cm_donor_calem.png"
+  "source": "cm2026:calem"
  },
  "89": {
   "name": "Candice",
-  "source": "rowe:cm_candice.png"
+  "source": "cm2026:candice"
+ },
+ "90": {
+  "name": "Chloe",
+  "source": "cm2026:chloe"
  },
  "91": {
   "name": "Crasher Wake",
-  "source": "rowe:cm_crasher_wake.png"
+  "source": "cm2026:crasher_wake"
  },
  "92": {
   "name": "Cynthia",
@@ -225,23 +217,23 @@
  },
  "93": {
   "name": "Cyrus",
-  "source": "rowe:cm_cyrus.png"
+  "source": "cm2026:cyrus"
  },
  "94": {
   "name": "Dahlia",
-  "source": "rowe:cm_donor_dahlia.png"
+  "source": "cm2026:dahlia"
  },
  "95": {
   "name": "Dawn",
-  "source": "rowe:cm_dawn.png"
+  "source": "cm2026:dawn"
  },
  "96": {
   "name": "Elio",
-  "source": "rowe:cm_donor_elio.png"
+  "source": "cm2026:elio"
  },
  "97": {
   "name": "Fantina",
-  "source": "rowe:cm_fantina.png"
+  "source": "cm2026:fantina"
  },
  "98": {
   "name": "Flannery",
@@ -249,67 +241,71 @@
  },
  "99": {
   "name": "Flint",
-  "source": "rowe:cm_donor_flint.png"
+  "source": "cm2026:flint"
  },
  "100": {
   "name": "Gardenia",
-  "source": "rowe:cm_gardenia.png"
+  "source": "cm2026:gardenia"
  },
  "101": {
   "name": "Gladion",
-  "source": "rowe:cm_donor_gladion.png"
+  "source": "cm2026:gladion"
+ },
+ "102": {
+  "name": "Goh",
+  "source": "cm2026:goh"
  },
  "103": {
   "name": "Greta",
-  "source": "rowe:arena_tycoon_greta_front_pic.png"
+  "source": "cm2026:greta"
  },
  "104": {
   "name": "Hau",
-  "source": "rowe:cm_donor_hau.png"
+  "source": "cm2026:hau"
  },
  "105": {
   "name": "Hilbert",
-  "source": "rowe:hilbert.png"
+  "source": "cm2026:hilbert"
  },
  "106": {
   "name": "Hilda",
-  "source": "rowe:front.png"
+  "source": "cm2026:hilda"
  },
  "107": {
   "name": "Hop",
-  "source": "rowe:cm_donor_hop.png"
+  "source": "cm2026:hop"
  },
  "108": {
   "name": "Ingo",
-  "source": "platinum-cm:222_ingo.png"
+  "source": "cm2026:ingo"
  },
  "109": {
   "name": "Iono",
-  "source": "rowe:cm_donor_iono.png"
+  "source": "cm2026:iono"
  },
  "110": {
   "name": "Irida",
-  "source": "platinum-cm:223_irida.png"
+  "source": "cm2026:irida"
  },
  "111": {
   "name": "Juan",
-  "source": "rowe:leader_juan_front_pic.png"
+  "source": "cm2026:juan"
  },
  "112": {
   "name": "Jupiter",
-  "source": "rowe:cm_jupiter.png"
+  "source": "cm2026:jupiter"
  },
  "113": {
   "name": "Kabu",
-  "source": "rowe:cm_donor_kabu.png"
+  "source": "cm2026:kabu"
  },
  "114": {
   "name": "Kiawe",
-  "source": "rowe:cm_donor_kiawe_anime.png"
+  "source": "cm2026:kiawe"
  },
  "115": {
   "name": "Korrina",
-  "source": "rowe:cm_donor_korrina.png"
+  "source": "cm2026:korrina"
  },
  "116": {
   "name": "Kukui",
@@ -317,43 +313,43 @@
  },
  "117": {
   "name": "Lana",
-  "source": "rowe:cm_donor_lana_anime.png"
+  "source": "cm2026:lana"
  },
  "118": {
   "name": "Liza",
-  "source": "rowe:leader_tate_and_liza_front_pic.png"
+  "source": "cm2026:liza"
  },
  "119": {
   "name": "Lucas",
-  "source": "rowe:cm_lucas.png"
+  "source": "cm2026:lucas"
  },
  "120": {
   "name": "Lucian",
-  "source": "rowe:cm_lucian.png"
+  "source": "cm2026:lucian"
  },
  "121": {
   "name": "Lucy",
-  "source": "rowe:pike_queen_lucy_front_pic.png"
+  "source": "cm2026:lucy"
  },
  "122": {
   "name": "Lusamine",
-  "source": "rowe:cm_donor_lusamine.png"
+  "source": "cm2026:lusamine"
  },
  "123": {
   "name": "Marnie",
-  "source": "rowe:cm_donor_marnie.png"
+  "source": "cm2026:marnie"
  },
  "124": {
   "name": "Mars",
-  "source": "rowe:cm_mars.png"
+  "source": "cm2026:mars"
  },
  "125": {
   "name": "Maxie",
-  "source": "rowe:magma_leader_maxie_front_pic.png"
+  "source": "cm2026:maxie"
  },
  "126": {
   "name": "May",
-  "source": "rowe:may_front_pic.png"
+  "source": "cm2026:may"
  },
  "127": {
   "name": "Maylene",
@@ -361,55 +357,55 @@
  },
  "128": {
   "name": "N",
-  "source": "rowe:cm_donor_n.png"
+  "source": "cm2026:n"
  },
  "129": {
   "name": "Noland",
-  "source": "rowe:factory_head_noland_front_pic.png"
+  "source": "cm2026:noland"
  },
  "130": {
   "name": "Paul",
-  "source": "platinum-cm:079_paul.png"
+  "source": "cm2026:paul"
  },
  "131": {
   "name": "Penny",
-  "source": "rowe:cm_donor_penny.png"
+  "source": "cm2026:penny"
  },
  "132": {
   "name": "Phoebe",
-  "source": "rowe:elite_four_phoebe_front_pic.png"
+  "source": "cm2026:phoebe"
  },
  "133": {
   "name": "Roark",
-  "source": "rowe:cm_roark.png"
+  "source": "cm2026:roark"
  },
  "134": {
   "name": "Roxanne",
-  "source": "rowe:leader_roxanne_front_pic.png"
+  "source": "cm2026:roxanne"
  },
  "135": {
   "name": "Saturn",
-  "source": "rowe:cm_saturn.png"
+  "source": "cm2026:saturn"
  },
  "136": {
   "name": "Selene",
-  "source": "rowe:cm_donor_selene.png"
+  "source": "cm2026:selene"
  },
  "137": {
   "name": "Serena",
-  "source": "rowe:cm_donor_serena.png"
+  "source": "cm2026:serena"
  },
  "138": {
   "name": "Shauna",
-  "source": "rowe:cm_donor_shauna.png"
+  "source": "cm2026:shauna"
  },
  "139": {
   "name": "Shauntal",
-  "source": "rowe:cm_donor_shauntal.png"
+  "source": "cm2026:shauntal"
  },
  "140": {
   "name": "Spenser",
-  "source": "rowe:palace_maven_spenser_front_pic.png"
+  "source": "cm2026:spenser"
  },
  "141": {
   "name": "Steven",
@@ -417,7 +413,7 @@
  },
  "142": {
   "name": "Tate",
-  "source": "rowe:leader_tate_and_liza_front_pic.png"
+  "source": "cm2026:tate"
  },
  "143": {
   "name": "Valerie",
@@ -425,30 +421,34 @@
  },
  "144": {
   "name": "Volkner",
-  "source": "rowe:cm_volkner.png"
+  "source": "cm2026:volkner"
  },
  "145": {
   "name": "Volo",
-  "source": "platinum-cm:197_volo.png"
+  "source": "cm2026:volo"
  },
  "146": {
   "name": "Wallace",
-  "source": "rowe:champion_wallace_front_pic.png"
+  "source": "cm2026:wallace"
  },
  "147": {
   "name": "Wally",
-  "source": "rowe:wally_front_pic.png"
+  "source": "cm2026:wally"
  },
  "148": {
   "name": "Wattson",
-  "source": "rowe:leader_wattson_front_pic.png"
+  "source": "cm2026:wattson"
  },
  "149": {
   "name": "Winona",
-  "source": "rowe:leader_winona_front_pic.png"
+  "source": "cm2026:winona"
  },
  "150": {
   "name": "Zisu",
-  "source": "platinum-cm:237_zisu.png"
+  "source": "cm2026:zisu"
+ },
+ "151": {
+  "name": "Zoey",
+  "source": "cm2026:zoey"
  }
 }

@@ -2,6 +2,8 @@
 """Picker portraits for Prism (2026-10-28): one 56x56, 4-colour GBC pic per selectable character.
 
 Sources, in order (credits: CREDITS.md):
+  0. sprites/donors/cm2026_gbc/<name>.png (2026-12-23 sprite round): a 56x56, 4-colour picture made for this hack (rows
+     left out instead of scaled, black line work kept); artists in that folder's sources.json. Used as is.
   1. Polished Crystal's own trainer pic (~/src-donors/gbc-art/polishedcrystal/gfx/trainers/<name>.png + .pal):
      native GBC art, used as is (4 shades -> white / pal light / pal dark / black).
   2. ROWE's front pic for the character (src/data/characters.h .trainerFrontPic -> front_pic_tables.h ->
@@ -35,6 +37,7 @@ PC = Path.home() / "src-donors/gbc-art/polishedcrystal/gfx/trainers"
 ROWE = Path("/home/jbfish00/Documents/Pokemon Rowe Alteration")
 SIZE = 56
 PLAT = Path.home() / "CharacterHacks-NDS/pokeplatinum-cm/res/graphics/character_mode"
+MADE = REPO / "sprites/donors/cm2026_gbc"
 PC_ALIAS = {"Lt. Surge": "lt_surge"}
 
 
@@ -89,6 +92,15 @@ def from_pc(name):
     idx = [lut[min(lut, key=lambda s: abs(s - v))] for v in im.getdata()]
     pal4 = [(31, 31, 31)] + cols + [(0, 0, 0)]               # Polished Crystal .pal is 0-31 per channel
     return idx, [r | (g << 5) | (b << 10) for r, g, b in pal4]
+
+
+def from_made(png):
+    """56x56, 4 colours: index 0 the background white, index 3 black; nothing is converted."""
+    im = Image.open(png)
+    assert im.mode == "P" and im.size == (SIZE, SIZE), png
+    idx, p = list(im.getdata()), im.getpalette()[:12]
+    assert max(idx) <= 3 and idx[0] == 0 and min(p[:3]) >= 240 and max(p[9:]) <= 16, png
+    return idx, [rgb555(p[i * 3:i * 3 + 3]) for i in range(4)]
 
 
 def from_gba(png, bg_from_corner=False):
@@ -190,9 +202,13 @@ def main():
     rowe = rowe_pngs()
     plat = plat_pngs()
     OUT.mkdir(parents=True, exist_ok=True)
+    used = set()
     man, sheet = {}, Image.new("RGB", (SIZE * 12, SIZE * ((len(sel) + 11) // 12)), (90, 90, 90))
     for n, (cid, name) in enumerate(sel):
-        if (PC / (key(name) + ".png")).is_file():
+        if (MADE / (key(name) + ".png")).is_file():
+            idx, pal, src = *from_made(MADE / (key(name) + ".png")), "cm2026:" + key(name)
+            used.add(key(name))
+        elif (PC / (key(name) + ".png")).is_file():
             idx, pal, src = *from_pc(name), "polishedcrystal:" + key(name)
         elif name in rowe:
             idx, pal, src = *from_gba(rowe[name]), "rowe:" + rowe[name].name
@@ -207,12 +223,13 @@ def main():
         im = Image.new("RGB", (SIZE, SIZE))
         im.putdata([cols[v] for v in idx])
         sheet.paste(im, ((n % 12) * SIZE, (n // 12) * SIZE))
+    assert used == {p.stem for p in MADE.glob("*.png")}, ("made portraits not used", {p.stem for p in MADE.glob("*.png")} - used)
     sheet.save(OUT / "contact.png")
     (OUT / "manifest.json").write_text(json.dumps(man, indent=1))
     emit_asm(man)
     missing = [name for cid, name in sel if cid not in man]
-    print("portraits %d / %d selectable (polishedcrystal %d, rowe %d, platinum-cm %d); missing: %s" % (
-        len(man), len(sel), sum(v["source"].startswith("polished") for v in man.values()),
+    print("portraits %d / %d selectable (cm2026 %d, polishedcrystal %d, rowe %d, platinum-cm %d); missing: %s" % (
+        len(man), len(sel), sum(v["source"].startswith("cm2026") for v in man.values()), sum(v["source"].startswith("polished") for v in man.values()),
         sum(v["source"].startswith("rowe") for v in man.values()),
         sum(v["source"].startswith("platinum") for v in man.values()), missing))
 

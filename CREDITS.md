@@ -1,5 +1,159 @@
 # Credits
 
+## Sprite round 2026-12-23 (portraits and walking sprites)
+
+80 of the 113 picker portraits were remade for 56x56 and 4 colours in `sprites/donors/cm2026_gbc/` (rows left out instead of
+scaled, black line work kept), and 58 walking sprites were replaced in `sprites/donors/cm2026_ow/`. They replace the matching rows of the
+older sections below, which stay as the record of the pictures they started from. The Pokemon Showdown artists ask for credit
+and for no edits without permission; used on the owner's decision of 2026-12-22, permission to be asked (see `PERMISSION_REQUESTS.md` in the workspace).
+
+| portrait | artist of the starting picture | starting picture |
+|---|---|---|
+| Acerola | original artist as credited for the base picture | `cm_donor_acerola.png` |
+| Adaman | Brumirage | https://play.pokemonshowdown.com/sprites/trainers/adaman.png |
+| Archie | original artist as credited for the base picture | `aqua_leader_archie_front_pic.png` |
+| Ash | Game Freak (no fan artist named in the Showdown index) | https://play.pokemonshowdown.com/sprites/trainers/ash.png |
+| Bede | original artist as credited for the base picture | `cm_donor_bede.png` |
+| Beni | kyledove | https://play.pokemonshowdown.com/sprites/trainers/beni.png |
+| Bertha | original artist as credited for the base picture | `cm_bertha.png` |
+| Birch | Game Freak | https://github.com/pret/pokeemerald |
+| Brandon | original artist as credited for the base picture | `pyramid_king_brandon_front_pic.png` |
+| Brawly | original artist as credited for the base picture | `leader_brawly_front_pic.png` |
+| Brendan | original artist as credited for the base picture | `brendan_front_pic.png` |
+| Byron | original artist as credited for the base picture | `cm_byron.png` |
+| Calem | original artist as credited for the base picture | `cm_donor_calem.png` |
+| Candice | original artist as credited for the base picture | `cm_candice.png` |
+| Chloe | made by us (Character Mode project) | `chloe.png` |
+| Crasher Wake | original artist as credited for the base picture | `cm_crasher_wake.png` |
+| Cyrus | original artist as credited for the base picture | `cm_cyrus.png` |
+| Dahlia | original artist as credited for the base picture | `cm_donor_dahlia.png` |
+| Dawn | original artist as credited for the base picture | `cm_dawn.png` |
+| Elio | original artist as credited for the base picture | `cm_donor_elio.png` |
+| Ethan | Game Freak / the project's contributors | https://github.com/pret/pokecrystal |
+| Fantina | original artist as credited for the base picture | `cm_fantina.png` |
+| Flint | original artist as credited for the base picture | `cm_donor_flint.png` |
+| Gardenia | original artist as credited for the base picture | `cm_gardenia.png` |
+| Gary | original artist as credited for the base picture | `cm_blue.png` |
+| Gladion | original artist as credited for the base picture | `cm_donor_gladion.png` |
+| Goh | made by us (Character Mode project) | `goh.png` |
+| Greta | original artist as credited for the base picture | `arena_tycoon_greta_front_pic.png` |
+| Hau | original artist as credited for the base picture | `cm_donor_hau.png` |
+| Hilbert | original artist as credited for the base picture | `hilbert.png` |
+| Hilda | original artist as credited for the base picture | `hilda_7dc50.png` |
+| Hop | original artist as credited for the base picture | `cm_donor_hop.png` |
+| Ingo | original artist as credited for the base picture | `ingo.png` |
+| Iono | original artist as credited for the base picture | `cm_donor_iono.png` |
+| Irida | Brumirage | https://play.pokemonshowdown.com/sprites/trainers/irida.png |
+| James | Game Freak / the project's contributors | https://github.com/PiaCarrot/pokeorange |
+| Juan | original artist as credited for the base picture | `leader_juan_front_pic.png` |
+| Jupiter | original artist as credited for the base picture | `cm_jupiter.png` |
+| Kabu | original artist as credited for the base picture | `cm_donor_kabu.png` |
+| Kiawe | original artist as credited for the base picture | `cm_donor_kiawe_anime.png` |
+| Korrina | original artist as credited for the base picture | `cm_donor_korrina.png` |
+| Kris | Game Freak / the project's contributors | https://github.com/pret/pokecrystal |
+| Lana | original artist as credited for the base picture | `cm_donor_lana_anime.png` |
+| Lance | Game Freak / the project's contributors | https://github.com/Rangi42/polishedcrystal |
+| Liza | Game Freak (no fan artist named in the Showdown index) | https://play.pokemonshowdown.com/sprites/trainers/liza.png |
+| Lucas | original artist as credited for the base picture | `cm_lucas.png` |
+| Lucian | original artist as credited for the base picture | `cm_lucian.png` |
+| Lucy | original artist as credited for the base picture | `pike_queen_lucy_front_pic.png` |
+| Lusamine | original artist as credited for the base picture | `cm_donor_lusamine.png` |
+| Lyra | Game Freak / the project's contributors | https://github.com/Rangi42/polishedcrystal |
+| Marnie | original artist as credited for the base picture | `cm_donor_marnie.png` |
+| Mars | original artist as credited for the base picture | `cm_mars.png` |
+| Maxie | original artist as credited for the base picture | `magma_leader_maxie_front_pic.png` |
+| May | Game Freak | https://github.com/pret/pokeemerald |
+| N | original artist as credited for the base picture | `cm_donor_n.png` |
+| Noland | original artist as credited for the base picture | `factory_head_noland_front_pic.png` |
+| Paul | original artist as credited for the base picture | `paul.png` |
+| Penny | original artist as credited for the base picture | `cm_donor_penny.png` |
+| Phoebe | original artist as credited for the base picture | `elite_four_phoebe_front_pic.png` |
+| Ritchie | original artist as credited for the base picture | `cm_donor_ritchie.png` |
+| Roark | original artist as credited for the base picture | `cm_roark.png` |
+| Roxanne | original artist as credited for the base picture | `leader_roxanne_front_pic.png` |
+| Samson Oak | Beliot419 (GBC edit by us) | https://play.pokemonshowdown.com/sprites/trainers/samsonoak.png |
+| Saturn | original artist as credited for the base picture | `cm_saturn.png` |
+| Selene | original artist as credited for the base picture | `cm_donor_selene.png` |
+| Serena | original artist as credited for the base picture | `cm_donor_serena.png` |
+| Shauna | original artist as credited for the base picture | `cm_donor_shauna.png` |
+| Shauntal | original artist as credited for the base picture | `cm_donor_shauntal.png` |
+| Silver | Game Freak / the project's contributors | https://github.com/Rangi42/polishedcrystal |
+| Spenser | original artist as credited for the base picture | `palace_maven_spenser_front_pic.png` |
+| Sycamore | kyledove | https://play.pokemonshowdown.com/sprites/trainers/sycamore.png |
+| Tate | Game Freak (no fan artist named in the Showdown index) | https://play.pokemonshowdown.com/sprites/trainers/tate.png |
+| Volkner | original artist as credited for the base picture | `cm_volkner.png` |
+| Volo | Brumirage | https://play.pokemonshowdown.com/sprites/trainers/volo.png |
+| Wallace | original artist as credited for the base picture | `champion_wallace_front_pic.png` |
+| Wally | original artist as credited for the base picture | `wally_front_pic.png` |
+| Wattson | original artist as credited for the base picture | `leader_wattson_front_pic.png` |
+| Winona | original artist as credited for the base picture | `leader_winona_front_pic.png` |
+| Zisu | Brumirage | https://play.pokemonshowdown.com/sprites/trainers/zisu.png |
+| Zoey | made by us (Character Mode project) | `zoey.png` |
+
+Walking sprites: every sheet is from Polished Crystal, Crystal Inheritance or pokecrystal (credits below), used as drawn ("pick") or
+edited by us from the named sheets ("made").
+
+| character | sheet | palette |
+|---|---|---|
+| Acerola | pick:mira | purple |
+| Adaman | pick:thorton | blue |
+| Archer | made:archer+lawrence | blue |
+| Bede | pick:rich_boy | purple |
+| Brandon | pick:hiker | green |
+| Brawly | pick:spark | blue |
+| Brendan | pick:safari_officer | red |
+| Byron | made:chuck+lance | brown |
+| Calem | pick:burglar | blue |
+| Candice | pick:beta | blue |
+| Chloe | pick:teacher | brown |
+| Crasher Wake | made:roughneck+black_belt | blue |
+| Cyrus | pick:lawrence | blue |
+| Dahlia | pick:sabrina | yellow |
+| Dawn | pick:leaf | blue |
+| Fantina | pick:mary | purple |
+| Flint | made:james+cool_dude | red |
+| Gardenia | pick:lanna | brown |
+| Gladion | pick:rocker | yellow |
+| Goh | pick:petrel | brown |
+| Greta | pick:misty | yellow |
+| Hau | pick:thorton | green |
+| Hilbert | pick:safari_officer | blue |
+| Hop | pick:petrel | purple |
+| Ingo | made:officer+gentleman | silver |
+| Iono | pick:caitlin | purple |
+| Irida | pick:buena | yellow |
+| Juan | made:tamer | blue |
+| Jupiter | pick:skyla | purple |
+| Karen | pick:sandra | blue |
+| Kiawe | made:mejimi+beach_guy | red |
+| Korrina | pick:battle_girl | yellow |
+| Kukui | made:kukui+beach_guy | green |
+| Lana | pick:lanna | blue |
+| Lucas | made:picnicker+schoolboy | red |
+| Lucian | made:rival | purple |
+| Lusamine | pick:jessie | yellow |
+| Marnie | pick:marley | red |
+| Mars | pick:buena | red |
+| Maxie | pick:elm | red |
+| May | pick:skier | red |
+| N | made:leaf+cool_dude | green |
+| Penny | pick:scientist_f | red |
+| Phoebe | pick:janine | blue |
+| Roark | pick:engineer | red |
+| Saturn | made:falkner+rocket | blue |
+| Selene | pick:artist | red |
+| Serena | pick:lady | yellow |
+| Shauna | pick:mary | brown |
+| Tate | pick:psychic | red |
+| Volkner | pick:spark | yellow |
+| Volo | pick:silver | yellow |
+| Wallace | made:steven+lance | blue |
+| Wally | pick:bill | green |
+| Will | made:will+steven | red |
+| Winona | pick:leaf | purple |
+| Zisu | pick:blanche | red |
+| Zoey | pick:lanna | red |
+
 ## Picker portraits (2026-10-28)
 
 Every portrait is a 56x56, 4-colour GBC pic built by `tools/character_mode/build_portraits.py`
@@ -28,7 +182,7 @@ background taken from the corner pixel. The original artists keep all credit.
 | Zisu | `237_zisu.png` |
 | Paul | `079_paul.png` (2026-11-06; drawn by **myrmidon-mage**, "Pokemon - Paul DPP sprite", https://www.deviantart.com/myrmidon-mage/art/Pokemon---Paul-DPP-sprite-167643201 -- "Feel free to use for projects as long as you credit my dA username") |
 
-Still without a portrait (no source found; to be drawn from researched appearance): Samson Oak, Chloe, Goh, Zoey.
+(Samson Oak, Chloe, Goh and Zoey got theirs on 2026-12-23, see the top.)
 
 ### R.O.W.E. Character Mode front pics, 68 pics, reduced to GBC format
 

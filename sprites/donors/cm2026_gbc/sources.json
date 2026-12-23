@@ -1,0 +1,482 @@
+{
+ "acerola.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_acerola.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "adaman.png": {
+  "artist": "Brumirage",
+  "base": "game_plans/sprites_2026-12-22/audit_front/out/nds/adaman.png",
+  "source_url": "https://play.pokemonshowdown.com/sprites/trainers/adaman.png",
+  "quality": "ok"
+ },
+ "archie.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/aqua_leader_archie_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "ash.png": {
+  "artist": "Game Freak (no fan artist named in the Showdown index)",
+  "base": "game_plans/sprites_2026-12-22/audit_front/out/nds/ash.png",
+  "source_url": "https://play.pokemonshowdown.com/sprites/trainers/ash.png",
+  "quality": "ok"
+ },
+ "bede.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_bede.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "beni.png": {
+  "artist": "kyledove",
+  "base": "game_plans/sprites_2026-12-22/audit_front/out/nds/beni.png",
+  "source_url": "https://play.pokemonshowdown.com/sprites/trainers/beni.png",
+  "quality": "ok"
+ },
+ "bertha.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_bertha.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "birch.png": {
+  "artist": "Game Freak",
+  "base": "game_plans/sprites_2026-12-22/audit_front/out/gba/birch.png",
+  "source_url": "https://github.com/pret/pokeemerald",
+  "quality": "ok"
+ },
+ "brandon.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/pyramid_king_brandon_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "brawly.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/leader_brawly_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "brendan.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/brendan_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "byron.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_byron.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "calem.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_calem.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "candice.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_candice.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "crasher_wake.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_crasher_wake.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "cyrus.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_cyrus.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "dahlia.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_dahlia.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "dawn.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_dawn.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "elio.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_elio.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "ethan.png": {
+  "artist": "Game Freak / the project's contributors",
+  "base": "pret/pokecrystal gfx/trainers (Chris), Polished Crystal cal.pal",
+  "source_url": "https://github.com/pret/pokecrystal",
+  "quality": "good"
+ },
+ "fantina.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_fantina.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "flint.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_flint.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "gardenia.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_gardenia.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "gary.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_blue.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "gladion.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_gladion.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "greta.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/arena_tycoon_greta_front_pic.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "hau.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_hau.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "hilbert.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/hilbert.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "hilda.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "game_plans/sprites_2026-12-22/audit_front/work/gba/hilda_7dc50.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "hop.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_hop.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "ingo.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "hgss-kit/data/portraits/ingo.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "iono.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_iono.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "irida.png": {
+  "artist": "Brumirage",
+  "base": "game_plans/sprites_2026-12-22/audit_front/out/nds/irida.png",
+  "source_url": "https://play.pokemonshowdown.com/sprites/trainers/irida.png",
+  "quality": "weak"
+ },
+ "james.png": {
+  "artist": "Game Freak / the project's contributors",
+  "base": "Pokemon Orange james.png",
+  "source_url": "https://github.com/PiaCarrot/pokeorange",
+  "quality": "good"
+ },
+ "juan.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/leader_juan_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "jupiter.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_jupiter.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "kabu.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_kabu.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "kiawe.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_kiawe_anime.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "korrina.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_korrina.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "kris.png": {
+  "artist": "Game Freak / the project's contributors",
+  "base": "pret/pokecrystal (Kris), Polished Crystal carrie.pal",
+  "source_url": "https://github.com/pret/pokecrystal",
+  "quality": "good"
+ },
+ "lana.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_lana_anime.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "lance.png": {
+  "artist": "Game Freak / the project's contributors",
+  "base": "Polished Crystal champion.png",
+  "source_url": "https://github.com/Rangi42/polishedcrystal",
+  "quality": "good"
+ },
+ "liza.png": {
+  "artist": "Game Freak (no fan artist named in the Showdown index)",
+  "base": "game_plans/sprites_2026-12-22/audit_front/out/gba/liza.png",
+  "source_url": "https://play.pokemonshowdown.com/sprites/trainers/liza.png",
+  "quality": "ok"
+ },
+ "lucas.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_lucas.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "lucian.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_lucian.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "lucy.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/pike_queen_lucy_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "lusamine.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_lusamine.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "lyra.png": {
+  "artist": "Game Freak / the project's contributors",
+  "base": "Polished Crystal lyra1.png",
+  "source_url": "https://github.com/Rangi42/polishedcrystal",
+  "quality": "good"
+ },
+ "marnie.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_marnie.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "mars.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_mars.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "maxie.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/magma_leader_maxie_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "may.png": {
+  "artist": "Game Freak",
+  "base": "game_plans/sprites_2026-12-22/audit_front/out/gba/may.png",
+  "source_url": "https://github.com/pret/pokeemerald",
+  "quality": "ok"
+ },
+ "n.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_n.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "noland.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/factory_head_noland_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "paul.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "hgss-kit/data/portraits/paul.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "penny.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_penny.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "phoebe.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/elite_four_phoebe_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "ritchie.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_ritchie.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "roark.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_roark.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "roxanne.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/leader_roxanne_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "saturn.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_saturn.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "selene.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_selene.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "serena.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_serena.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "shauna.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_shauna.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "shauntal.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_donor_shauntal.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "silver.png": {
+  "artist": "Game Freak / the project's contributors",
+  "base": "Polished Crystal rival1.png",
+  "source_url": "https://github.com/Rangi42/polishedcrystal",
+  "quality": "good"
+ },
+ "spenser.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/palace_maven_spenser_front_pic.png",
+  "source_url": null,
+  "quality": "weak"
+ },
+ "sycamore.png": {
+  "artist": "kyledove",
+  "base": "game_plans/sprites_2026-12-22/audit_front/out/gba/sycamore.png",
+  "source_url": "https://play.pokemonshowdown.com/sprites/trainers/sycamore.png",
+  "quality": "ok"
+ },
+ "tate.png": {
+  "artist": "Game Freak (no fan artist named in the Showdown index)",
+  "base": "Showdown tate.png",
+  "source_url": "https://play.pokemonshowdown.com/sprites/trainers/tate.png",
+  "quality": "ok"
+ },
+ "volkner.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/cm_volkner.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "volo.png": {
+  "artist": "Brumirage",
+  "base": "game_plans/sprites_2026-12-22/audit_front/out/nds/volo.png",
+  "source_url": "https://play.pokemonshowdown.com/sprites/trainers/volo.png",
+  "quality": "weak"
+ },
+ "wallace.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/champion_wallace_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "wally.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/wally_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "wattson.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/leader_wattson_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "winona.png": {
+  "artist": "original artist as credited for the base picture",
+  "base": "Documents/Pokemon Rowe Alteration/graphics/trainers/front_pics/leader_winona_front_pic.png",
+  "source_url": null,
+  "quality": "ok"
+ },
+ "zisu.png": {
+  "artist": "Brumirage",
+  "base": "game_plans/sprites_2026-12-22/audit_front/out/nds/zisu.png",
+  "source_url": "https://play.pokemonshowdown.com/sprites/trainers/zisu.png",
+  "quality": "ok"
+ },
+ "goh.png": {
+  "artist": "made by us (Character Mode project)",
+  "base": "out/gba_front/goh.png",
+  "source_url": "",
+  "quality": "good"
+ },
+ "zoey.png": {
+  "artist": "made by us (Character Mode project)",
+  "base": "out/gba_front/zoey.png",
+  "source_url": "",
+  "quality": "good"
+ },
+ "chloe.png": {
+  "artist": "made by us (Character Mode project)",
+  "base": "out/gba_front/chloe.png",
+  "source_url": "",
+  "quality": "ok"
+ },
+ "samson_oak.png": {
+  "artist": "Beliot419 (GBC edit by us)",
+  "base": "",
+  "source_url": "https://play.pokemonshowdown.com/sprites/trainers/samsonoak.png",
+  "quality": "ok"
+ }
+}

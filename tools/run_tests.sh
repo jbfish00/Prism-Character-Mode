@@ -30,7 +30,7 @@ printf '%-45s ' "Solo Mode (2026-12-06)"
 if python3 -I tools/tests/check_solo.py >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi
 # Solo gifts tier (2026-12-08): the CM_NO_SOLOGIFTS build is the previous release (cfc38b14 with the base Flail / Reversal bands since 2026-12-21, 6 bytes = c371395e) and the shipping build differs from it
 printf '%-45s ' "Solo gifts tier control (2026-12-08)"
-if [ "$(sha1sum < build/prism_cm_nosologifts.gbc | cut -c1-8)" = c371395e ] && ! cmp -s build/prism_cm.gbc build/prism_cm_nosologifts.gbc; then echo PASS; else echo FAIL; rc=1; fi
+if [ "$(sha1sum < build/prism_cm_nosologifts.gbc | cut -c1-8)" = 229e94ad ] && ! cmp -s build/prism_cm.gbc build/prism_cm_nosologifts.gbc; then echo PASS; else echo FAIL; rc=1; fi
 echo "--- negative controls (each must FAIL):"
 for t in tools/tests/verify_hooks.py tools/tests/test_select.py tools/tests/test_persist.py tools/tests/test_gift.py \
          tools/tests/test_withdraw.py tools/tests/test_trade.py tools/tests/test_catch_odds.py tools/tests/test_qol.py tools/tests/test_roster.py \

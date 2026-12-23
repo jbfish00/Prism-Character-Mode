@@ -9,16 +9,9 @@
  "2": {
   "name": "Archer",
   "sprite": "archer",
-  "source": "polishedcrystal",
+  "source": "cm2026 made:archer+lawrence",
   "palette": "blue",
-  "kind": "own (standing frames only)"
- },
- "3": {
-  "name": "Ariana",
-  "sprite": "ariana",
-  "source": "polishedcrystal",
-  "palette": "red",
-  "kind": "own"
+  "kind": "sprite round 2026-12-22"
  },
  "4": {
   "name": "Ash",
@@ -74,13 +67,6 @@
   "sprite": "chuck",
   "source": "polishedcrystal",
   "palette": "brown",
-  "kind": "own"
- },
- "18": {
-  "name": "Clair",
-  "sprite": "clair",
-  "source": "polishedcrystal",
-  "palette": "blue",
   "kind": "own"
  },
  "21": {
@@ -149,9 +135,9 @@
  "35": {
   "name": "Karen",
   "sprite": "karen",
-  "source": "polishedcrystal",
+  "source": "cm2026 pick:sandra",
   "palette": "blue",
-  "kind": "own (standing frames only)"
+  "kind": "sprite round 2026-12-22"
  },
  "37": {
   "name": "Koga",
@@ -179,13 +165,6 @@
   "sprite": "leaf",
   "source": "polishedcrystal",
   "palette": "green",
-  "kind": "own"
- },
- "45": {
-  "name": "Lorelei",
-  "sprite": "lorelei",
-  "source": "polishedcrystal",
-  "palette": "red",
   "kind": "own"
  },
  "46": {
@@ -219,13 +198,6 @@
  "52": {
   "name": "Oak",
   "sprite": "oak",
-  "source": "polishedcrystal",
-  "palette": "brown",
-  "kind": "own"
- },
- "59": {
-  "name": "Pryce",
-  "sprite": "pryce",
   "source": "polishedcrystal",
   "palette": "brown",
   "kind": "own"
@@ -282,23 +254,23 @@
  "74": {
   "name": "Will",
   "sprite": "will",
-  "source": "polishedcrystal",
+  "source": "cm2026 made:will+steven",
   "palette": "red",
-  "kind": "own (standing frames only)"
+  "kind": "sprite round 2026-12-22"
  },
  "76": {
   "name": "Acerola",
-  "sprite": "twin",
-  "source": "polishedcrystal",
+  "sprite": "acerola",
+  "source": "cm2026 pick:mira",
   "palette": "purple",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "77": {
   "name": "Adaman",
-  "sprite": "ace_trainer_m",
-  "source": "polishedcrystal",
+  "sprite": "adaman",
+  "source": "cm2026 pick:thorton",
   "palette": "blue",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "78": {
   "name": "Anabel",
@@ -316,10 +288,10 @@
  },
  "80": {
   "name": "Bede",
-  "sprite": "psychic",
-  "source": "polishedcrystal",
+  "sprite": "bede",
+  "source": "cm2026 pick:rich_boy",
   "palette": "purple",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "81": {
   "name": "Beni",
@@ -337,31 +309,31 @@
  },
  "83": {
   "name": "Brandon",
-  "sprite": "hiker",
-  "source": "polishedcrystal",
-  "palette": "brown",
-  "kind": "stand-in"
+  "sprite": "brandon",
+  "source": "cm2026 pick:hiker",
+  "palette": "green",
+  "kind": "sprite round 2026-12-22"
  },
  "84": {
   "name": "Brawly",
-  "sprite": "cool_dude",
-  "source": "polishedcrystal",
+  "sprite": "brawly",
+  "source": "cm2026 pick:spark",
   "palette": "blue",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "85": {
   "name": "Brendan",
-  "sprite": "youngster",
-  "source": "polishedcrystal",
+  "sprite": "brendan",
+  "source": "cm2026 pick:safari_officer",
   "palette": "red",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "86": {
   "name": "Byron",
-  "sprite": "hiker",
-  "source": "polishedcrystal",
+  "sprite": "byron",
+  "source": "cm2026 made:chuck+lance",
   "palette": "brown",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "87": {
   "name": "Caitlin",
@@ -372,31 +344,31 @@
  },
  "88": {
   "name": "Calem",
-  "sprite": "ace_trainer_m",
-  "source": "polishedcrystal",
-  "palette": "red",
-  "kind": "stand-in"
+  "sprite": "calem",
+  "source": "cm2026 pick:burglar",
+  "palette": "blue",
+  "kind": "sprite round 2026-12-22"
  },
  "89": {
   "name": "Candice",
-  "sprite": "skier",
-  "source": "polishedcrystal",
-  "palette": "green",
-  "kind": "stand-in"
+  "sprite": "candice",
+  "source": "cm2026 pick:beta",
+  "palette": "blue",
+  "kind": "sprite round 2026-12-22"
  },
  "90": {
   "name": "Chloe",
-  "sprite": "schoolgirl",
-  "source": "polishedcrystal",
+  "sprite": "chloe",
+  "source": "cm2026 pick:teacher",
   "palette": "brown",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "91": {
   "name": "Crasher Wake",
-  "sprite": "black_belt",
-  "source": "polishedcrystal",
+  "sprite": "crasher_wake",
+  "source": "cm2026 made:roughneck+black_belt",
   "palette": "blue",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "92": {
   "name": "Cynthia",
@@ -407,24 +379,24 @@
  },
  "93": {
   "name": "Cyrus",
-  "sprite": "gentleman",
-  "source": "polishedcrystal",
+  "sprite": "cyrus",
+  "source": "cm2026 pick:lawrence",
   "palette": "blue",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "94": {
   "name": "Dahlia",
-  "sprite": "beauty",
-  "source": "polishedcrystal",
-  "palette": "red",
-  "kind": "stand-in"
+  "sprite": "dahlia",
+  "source": "cm2026 pick:sabrina",
+  "palette": "yellow",
+  "kind": "sprite round 2026-12-22"
  },
  "95": {
   "name": "Dawn",
-  "sprite": "lass",
-  "source": "polishedcrystal",
-  "palette": "red",
-  "kind": "stand-in"
+  "sprite": "dawn",
+  "source": "cm2026 pick:leaf",
+  "palette": "blue",
+  "kind": "sprite round 2026-12-22"
  },
  "96": {
   "name": "Elio",
@@ -435,10 +407,10 @@
  },
  "97": {
   "name": "Fantina",
-  "sprite": "beauty",
-  "source": "polishedcrystal",
+  "sprite": "fantina",
+  "source": "cm2026 pick:mary",
   "palette": "purple",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "98": {
   "name": "Flannery",
@@ -449,52 +421,52 @@
  },
  "99": {
   "name": "Flint",
-  "sprite": "firebreather",
-  "source": "polishedcrystal",
+  "sprite": "flint",
+  "source": "cm2026 made:james+cool_dude",
   "palette": "red",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "100": {
   "name": "Gardenia",
-  "sprite": "picnicker",
-  "source": "polishedcrystal",
-  "palette": "green",
-  "kind": "stand-in"
+  "sprite": "gardenia",
+  "source": "cm2026 pick:lanna",
+  "palette": "brown",
+  "kind": "sprite round 2026-12-22"
  },
  "101": {
   "name": "Gladion",
-  "sprite": "rocker",
-  "source": "polishedcrystal",
-  "palette": "brown",
-  "kind": "stand-in"
+  "sprite": "gladion",
+  "source": "cm2026 pick:rocker",
+  "palette": "yellow",
+  "kind": "sprite round 2026-12-22"
  },
  "102": {
   "name": "Goh",
-  "sprite": "youngster",
-  "source": "polishedcrystal",
-  "palette": "blue",
-  "kind": "stand-in"
+  "sprite": "goh",
+  "source": "cm2026 pick:petrel",
+  "palette": "brown",
+  "kind": "sprite round 2026-12-22"
  },
  "103": {
   "name": "Greta",
-  "sprite": "battle_girl",
-  "source": "polishedcrystal",
-  "palette": "red",
-  "kind": "stand-in"
+  "sprite": "greta",
+  "source": "cm2026 pick:misty",
+  "palette": "yellow",
+  "kind": "sprite round 2026-12-22"
  },
  "104": {
   "name": "Hau",
-  "sprite": "camper",
-  "source": "polishedcrystal",
+  "sprite": "hau",
+  "source": "cm2026 pick:thorton",
   "palette": "green",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "105": {
   "name": "Hilbert",
-  "sprite": "schoolboy",
-  "source": "polishedcrystal",
+  "sprite": "hilbert",
+  "source": "cm2026 pick:safari_officer",
   "palette": "blue",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "106": {
   "name": "Hilda",
@@ -505,45 +477,45 @@
  },
  "107": {
   "name": "Hop",
-  "sprite": "youngster",
-  "source": "polishedcrystal",
+  "sprite": "hop",
+  "source": "cm2026 pick:petrel",
   "palette": "purple",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "108": {
   "name": "Ingo",
-  "sprite": "gentleman",
-  "source": "polishedcrystal",
+  "sprite": "ingo",
+  "source": "cm2026 made:officer+gentleman",
   "palette": "silver",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "109": {
   "name": "Iono",
-  "sprite": "cute_girl",
-  "source": "polishedcrystal",
+  "sprite": "iono",
+  "source": "cm2026 pick:caitlin",
   "palette": "purple",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "110": {
   "name": "Irida",
-  "sprite": "skier",
-  "source": "polishedcrystal",
-  "palette": "red",
-  "kind": "stand-in"
+  "sprite": "irida",
+  "source": "cm2026 pick:buena",
+  "palette": "yellow",
+  "kind": "sprite round 2026-12-22"
  },
  "111": {
   "name": "Juan",
-  "sprite": "gentleman",
-  "source": "polishedcrystal",
-  "palette": "purple",
-  "kind": "stand-in"
+  "sprite": "juan",
+  "source": "cm2026 made:tamer",
+  "palette": "blue",
+  "kind": "sprite round 2026-12-22"
  },
  "112": {
   "name": "Jupiter",
-  "sprite": "rocket_girl",
-  "source": "polishedcrystal",
+  "sprite": "jupiter",
+  "source": "cm2026 pick:skyla",
   "palette": "purple",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "113": {
   "name": "Kabu",
@@ -554,31 +526,31 @@
  },
  "114": {
   "name": "Kiawe",
-  "sprite": "beach_guy",
-  "source": "polishedcrystal",
+  "sprite": "kiawe",
+  "source": "cm2026 made:mejimi+beach_guy",
   "palette": "red",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "115": {
   "name": "Korrina",
-  "sprite": "battle_girl",
-  "source": "polishedcrystal",
-  "palette": "blue",
-  "kind": "stand-in"
+  "sprite": "korrina",
+  "source": "cm2026 pick:battle_girl",
+  "palette": "yellow",
+  "kind": "sprite round 2026-12-22"
  },
  "116": {
   "name": "Kukui",
   "sprite": "kukui",
-  "source": "polishedcrystal",
+  "source": "cm2026 made:kukui+beach_guy",
   "palette": "green",
-  "kind": "own (standing frames only)"
+  "kind": "sprite round 2026-12-22"
  },
  "117": {
   "name": "Lana",
-  "sprite": "lass",
-  "source": "polishedcrystal",
+  "sprite": "lana",
+  "source": "cm2026 pick:lanna",
   "palette": "blue",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "118": {
   "name": "Liza",
@@ -589,17 +561,17 @@
  },
  "119": {
   "name": "Lucas",
-  "sprite": "schoolboy",
-  "source": "polishedcrystal",
+  "sprite": "lucas",
+  "source": "cm2026 made:picnicker+schoolboy",
   "palette": "red",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "120": {
   "name": "Lucian",
-  "sprite": "gentleman",
-  "source": "polishedcrystal",
-  "palette": "red",
-  "kind": "stand-in"
+  "sprite": "lucian",
+  "source": "cm2026 made:rival",
+  "palette": "purple",
+  "kind": "sprite round 2026-12-22"
  },
  "121": {
   "name": "Lucy",
@@ -610,38 +582,38 @@
  },
  "122": {
   "name": "Lusamine",
-  "sprite": "lady",
-  "source": "polishedcrystal",
+  "sprite": "lusamine",
+  "source": "cm2026 pick:jessie",
   "palette": "yellow",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "123": {
   "name": "Marnie",
-  "sprite": "cute_girl",
-  "source": "polishedcrystal",
+  "sprite": "marnie",
+  "source": "cm2026 pick:marley",
   "palette": "red",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "124": {
   "name": "Mars",
-  "sprite": "rocket_girl",
-  "source": "polishedcrystal",
+  "sprite": "mars",
+  "source": "cm2026 pick:buena",
   "palette": "red",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "125": {
   "name": "Maxie",
-  "sprite": "gentleman",
-  "source": "polishedcrystal",
-  "palette": "brown",
-  "kind": "stand-in"
+  "sprite": "maxie",
+  "source": "cm2026 pick:elm",
+  "palette": "red",
+  "kind": "sprite round 2026-12-22"
  },
  "126": {
   "name": "May",
-  "sprite": "picnicker",
-  "source": "polishedcrystal",
+  "sprite": "may",
+  "source": "cm2026 pick:skier",
   "palette": "red",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "127": {
   "name": "Maylene",
@@ -652,10 +624,10 @@
  },
  "128": {
   "name": "N",
-  "sprite": "ace_trainer_m",
-  "source": "polishedcrystal",
+  "sprite": "n",
+  "source": "cm2026 made:leaf+cool_dude",
   "palette": "green",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "129": {
   "name": "Noland",
@@ -673,24 +645,24 @@
  },
  "131": {
   "name": "Penny",
-  "sprite": "schoolgirl",
-  "source": "polishedcrystal",
-  "palette": "yellow",
-  "kind": "stand-in"
+  "sprite": "penny",
+  "source": "cm2026 pick:scientist_f",
+  "palette": "red",
+  "kind": "sprite round 2026-12-22"
  },
  "132": {
   "name": "Phoebe",
-  "sprite": "picnicker",
-  "source": "polishedcrystal",
-  "palette": "purple",
-  "kind": "stand-in"
+  "sprite": "phoebe",
+  "source": "cm2026 pick:janine",
+  "palette": "blue",
+  "kind": "sprite round 2026-12-22"
  },
  "133": {
   "name": "Roark",
-  "sprite": "hiker",
-  "source": "polishedcrystal",
+  "sprite": "roark",
+  "source": "cm2026 pick:engineer",
   "palette": "red",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "134": {
   "name": "Roxanne",
@@ -701,31 +673,31 @@
  },
  "135": {
   "name": "Saturn",
-  "sprite": "rocket",
-  "source": "polishedcrystal",
+  "sprite": "saturn",
+  "source": "cm2026 made:falkner+rocket",
   "palette": "blue",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "136": {
   "name": "Selene",
-  "sprite": "lass",
-  "source": "polishedcrystal",
-  "palette": "green",
-  "kind": "stand-in"
+  "sprite": "selene",
+  "source": "cm2026 pick:artist",
+  "palette": "red",
+  "kind": "sprite round 2026-12-22"
  },
  "137": {
   "name": "Serena",
-  "sprite": "ace_trainer_f",
-  "source": "polishedcrystal",
-  "palette": "red",
-  "kind": "stand-in"
+  "sprite": "serena",
+  "source": "cm2026 pick:lady",
+  "palette": "yellow",
+  "kind": "sprite round 2026-12-22"
  },
  "138": {
   "name": "Shauna",
-  "sprite": "picnicker",
-  "source": "polishedcrystal",
-  "palette": "yellow",
-  "kind": "stand-in"
+  "sprite": "shauna",
+  "source": "cm2026 pick:mary",
+  "palette": "brown",
+  "kind": "sprite round 2026-12-22"
  },
  "139": {
   "name": "Shauntal",
@@ -750,10 +722,10 @@
  },
  "142": {
   "name": "Tate",
-  "sprite": "youngster",
-  "source": "polishedcrystal",
-  "palette": "brown",
-  "kind": "stand-in"
+  "sprite": "tate",
+  "source": "cm2026 pick:psychic",
+  "palette": "red",
+  "kind": "sprite round 2026-12-22"
  },
  "143": {
   "name": "Valerie",
@@ -764,31 +736,31 @@
  },
  "144": {
   "name": "Volkner",
-  "sprite": "cool_dude",
-  "source": "polishedcrystal",
+  "sprite": "volkner",
+  "source": "cm2026 pick:spark",
   "palette": "yellow",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "145": {
   "name": "Volo",
-  "sprite": "sage",
-  "source": "polishedcrystal",
+  "sprite": "volo",
+  "source": "cm2026 pick:silver",
   "palette": "yellow",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "146": {
   "name": "Wallace",
-  "sprite": "gentleman",
-  "source": "polishedcrystal",
+  "sprite": "wallace",
+  "source": "cm2026 made:steven+lance",
   "palette": "blue",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "147": {
   "name": "Wally",
-  "sprite": "youngster",
-  "source": "polishedcrystal",
+  "sprite": "wally",
+  "source": "cm2026 pick:bill",
   "palette": "green",
-  "kind": "stand-in"
+  "kind": "sprite round 2026-12-22"
  },
  "148": {
   "name": "Wattson",
@@ -799,23 +771,23 @@
  },
  "149": {
   "name": "Winona",
-  "sprite": "bird_keeper",
-  "source": "polishedcrystal",
-  "palette": "blue",
-  "kind": "stand-in"
+  "sprite": "winona",
+  "source": "cm2026 pick:leaf",
+  "palette": "purple",
+  "kind": "sprite round 2026-12-22"
  },
  "150": {
   "name": "Zisu",
-  "sprite": "battle_girl",
-  "source": "polishedcrystal",
-  "palette": "yellow",
-  "kind": "stand-in"
+  "sprite": "zisu",
+  "source": "cm2026 pick:blanche",
+  "palette": "red",
+  "kind": "sprite round 2026-12-22"
  },
  "151": {
   "name": "Zoey",
-  "sprite": "cute_girl",
-  "source": "polishedcrystal",
-  "palette": "brown",
-  "kind": "stand-in"
+  "sprite": "zoey",
+  "source": "cm2026 pick:lanna",
+  "palette": "red",
+  "kind": "sprite round 2026-12-22"
  }
 }

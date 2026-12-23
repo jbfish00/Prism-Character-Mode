@@ -5,9 +5,11 @@
 
 - **[Player guide](docs/PLAYER_GUIDE.md)**: install or update, turn each feature on, and where to find everything in the game
 - **[Everything that changed](docs/changes/README.md)** from the original hack: [moves](docs/changes/MOVES.md) · [abilities](docs/changes/ABILITIES.md) · [Pokémon](docs/changes/POKEMON.md) · [evolutions](docs/changes/EVOLUTIONS.md) · [TMs, tutors and egg moves](docs/changes/TMS_AND_EGG_MOVES.md)
-- **Current release:** `prism_cm.bps`; the patched ROM's sha1 is `150420fffb99266ab19990449cc1197577666127`. Build lines further down this page are a history of older releases.
+- **Current release:** `prism_cm.bps`; the patched ROM's sha1 is `da4cab5d310f1b26bdea73ae56592256fa9596c9`. Build lines further down this page are a history of older releases.
 
 <!-- player-docs:end -->
+
+- **2026-12-23, new and better character art:** every character you can pick now has a trainer picture and a walking sprite, and the weaker ones were redrawn or replaced (artists in `CREDITS.md`).
 
 A port of the "Character Mode" feature to [Pokémon Prism](https://www.pokecommunity.com/threads/pok%C3%A9mon-prism.365538/)
 (by Adam "Koolboyman" Vierra) — an opt-in mode where you play as an iconic
@@ -21,21 +23,21 @@ means a completely different CPU (SM83, not ARM), a pure RGBDS-assembly codebase
 > **Complete and playable from a new game.** A new file asks which
 > character to play; the gates below enforce the choice. It has been tested against the
 > real routines in an emulator (see `docs/SELECTION_MECHANISM.md`), **not yet played through by
-> a person**. Character art: portraits for 109 of 113, the overworld sprite for all 113, party icons on the roster
+> a person**. Character art: portraits for all 113, the overworld sprite for all 113, party icons on the roster
 > screen (2026-11-04).
 
 ## ▶️ How to turn Character Mode on
 
 1. Apply `build/prism_cm.bps` (made by `tools/make_patch.sh`) to your own copy of
    *Pokemon Prism v0.95 build 254 Hotfix 5* (sha1 in `rom.sha1`). Do not share the patched ROM.
-   Current build (2026-12-21): patched ROM sha1 `150420ff…`, `prism_cm.bps` sha1 `49685f34…`.
+   Current build (2026-12-23): patched ROM sha1 `da4cab5d…`, `prism_cm.bps` sha1 `dae3a9ca…`.
    New 2026-11-25 (move behaviour, batch 1): Dragon Pulse and Dark Pulse never miss; Disable lasts 4-7 turns and Encore
    4-8; Protect and Endure never drop below 1/8 odds when chained; Wrap, Fire Spin and the other binding moves
    last 4-5 turns; Roar and Whirlwind work on higher-level wild Pokémon.
    Save-compatible: keep the old save and give the new ROM the same file name.
 2. Start a **New Game**. After you pick your look and name, a list appears:
    *Normal game* plus the offered characters (113 of 152 slots; the 07-25 audit rosters without Stadium-only Pokémon, no Rijon; see `ROSTERS.md`). Up/Down move, Left/Right page, **A** confirms.
-   The highlighted character's portrait shows on the right (109 of the 113 have one; 2026-11-06, sources in `CREDITS.md`).
+   The highlighted character's portrait shows on the right (all 113 have one since 2026-12-23; sources in `CREDITS.md`).
 3. Pick *Normal game* and the hack is invisible. Pick a character and:
    * you can only catch that character's roster (and every on-roster wild Pokemon is caught
      100%); off-roster Pokemon cannot be caught, withdrawn from the PC, or received by an NPC trade;
@@ -64,13 +66,12 @@ means a completely different CPU (SM83, not ARM), a pure RGBDS-assembly codebase
      **Heal party** heals the whole party and **PC** opens the storage system anywhere, every save, no limit;
      with Character Mode on it also has **Roster**, listing the character's Pokemon, each with its own party icon in
      its colours (6 per page; icons 2026-11-04; it showed a blank white screen on Game Boy Color until 2026-10-28: fixed);
-   * you **walk as the character** (2026-11-04): all 113 have a Game Boy Color overworld sprite, 39 their own
-     (Polished Crystal's art) and 74 a stand-in (the nearest native GBC sprite in a matching colour; list in
-     `CREDITS.md`). Bike and surf keep Prism's own sprites.
+   * you **walk as the character** (2026-11-04): all 113 have a Game Boy Color overworld sprite: 35 their own
+     (Polished Crystal's art), 58 picked or edited to match the character (2026-12-23) and 20 a stand-in (the nearest
+     native GBC sprite in a matching colour); list in `CREDITS.md`. Bike and surf keep Prism's own sprites.
 4. The choice is saved with the game. It cannot be changed afterwards.
 
-**Not built:** the character on the bike or surfing (Prism's own sprites stay). Portraits are
-missing for 4 characters with no art found anywhere (Samson Oak, Chloe, Goh, Zoey; to be drawn); the picker leaves the area blank for them. An off-roster gift **egg** becomes an egg of your character's
+**Not built:** the character on the bike or surfing (Prism's own sprites stay). An off-roster gift **egg** becomes an egg of your character's
 starter; link trades are vetoed in decision code only (PyBoy has no cable).
 
 The features are tested in a **live harness** (`tools/live_battle.py`: real wild battles, Pack/throw animation and START/party menus in PyBoy); see `docs/SELECTION_MECHANISM.md` section 7.

@@ -1,0 +1,292 @@
+{
+ "Archer": {
+  "file": "archer.png",
+  "palette": "blue",
+  "how": "made:archer+lawrence"
+ },
+ "Karen": {
+  "file": "karen.png",
+  "palette": "blue",
+  "how": "pick:sandra"
+ },
+ "Will": {
+  "file": "will.png",
+  "palette": "red",
+  "how": "made:will+steven"
+ },
+ "Acerola": {
+  "file": "acerola.png",
+  "palette": "purple",
+  "how": "pick:mira"
+ },
+ "Adaman": {
+  "file": "adaman.png",
+  "palette": "blue",
+  "how": "pick:thorton"
+ },
+ "Bede": {
+  "file": "bede.png",
+  "palette": "purple",
+  "how": "pick:rich_boy"
+ },
+ "Brandon": {
+  "file": "brandon.png",
+  "palette": "green",
+  "how": "pick:hiker"
+ },
+ "Brawly": {
+  "file": "brawly.png",
+  "palette": "blue",
+  "how": "pick:spark"
+ },
+ "Brendan": {
+  "file": "brendan.png",
+  "palette": "red",
+  "how": "pick:safari_officer"
+ },
+ "Byron": {
+  "file": "byron.png",
+  "palette": "brown",
+  "how": "made:chuck+lance"
+ },
+ "Calem": {
+  "file": "calem.png",
+  "palette": "blue",
+  "how": "pick:burglar"
+ },
+ "Candice": {
+  "file": "candice.png",
+  "palette": "blue",
+  "how": "pick:beta"
+ },
+ "Chloe": {
+  "file": "chloe.png",
+  "palette": "brown",
+  "how": "pick:teacher"
+ },
+ "Crasher Wake": {
+  "file": "crasher_wake.png",
+  "palette": "blue",
+  "how": "made:roughneck+black_belt"
+ },
+ "Cyrus": {
+  "file": "cyrus.png",
+  "palette": "blue",
+  "how": "pick:lawrence"
+ },
+ "Dahlia": {
+  "file": "dahlia.png",
+  "palette": "yellow",
+  "how": "pick:sabrina"
+ },
+ "Dawn": {
+  "file": "dawn.png",
+  "palette": "blue",
+  "how": "pick:leaf"
+ },
+ "Fantina": {
+  "file": "fantina.png",
+  "palette": "purple",
+  "how": "pick:mary"
+ },
+ "Flint": {
+  "file": "flint.png",
+  "palette": "red",
+  "how": "made:james+cool_dude"
+ },
+ "Gardenia": {
+  "file": "gardenia.png",
+  "palette": "brown",
+  "how": "pick:lanna"
+ },
+ "Gladion": {
+  "file": "gladion.png",
+  "palette": "yellow",
+  "how": "pick:rocker"
+ },
+ "Goh": {
+  "file": "goh.png",
+  "palette": "brown",
+  "how": "pick:petrel"
+ },
+ "Greta": {
+  "file": "greta.png",
+  "palette": "yellow",
+  "how": "pick:misty"
+ },
+ "Hau": {
+  "file": "hau.png",
+  "palette": "green",
+  "how": "pick:thorton"
+ },
+ "Hilbert": {
+  "file": "hilbert.png",
+  "palette": "blue",
+  "how": "pick:safari_officer"
+ },
+ "Hop": {
+  "file": "hop.png",
+  "palette": "purple",
+  "how": "pick:petrel"
+ },
+ "Ingo": {
+  "file": "ingo.png",
+  "palette": "silver",
+  "how": "made:officer+gentleman"
+ },
+ "Iono": {
+  "file": "iono.png",
+  "palette": "purple",
+  "how": "pick:caitlin"
+ },
+ "Irida": {
+  "file": "irida.png",
+  "palette": "yellow",
+  "how": "pick:buena"
+ },
+ "Juan": {
+  "file": "juan.png",
+  "palette": "blue",
+  "how": "made:tamer"
+ },
+ "Jupiter": {
+  "file": "jupiter.png",
+  "palette": "purple",
+  "how": "pick:skyla"
+ },
+ "Kiawe": {
+  "file": "kiawe.png",
+  "palette": "red",
+  "how": "made:mejimi+beach_guy"
+ },
+ "Korrina": {
+  "file": "korrina.png",
+  "palette": "yellow",
+  "how": "pick:battle_girl"
+ },
+ "Kukui": {
+  "file": "kukui.png",
+  "palette": "green",
+  "how": "made:kukui+beach_guy"
+ },
+ "Lana": {
+  "file": "lana.png",
+  "palette": "blue",
+  "how": "pick:lanna"
+ },
+ "Lucas": {
+  "file": "lucas.png",
+  "palette": "red",
+  "how": "made:picnicker+schoolboy"
+ },
+ "Lucian": {
+  "file": "lucian.png",
+  "palette": "purple",
+  "how": "made:rival"
+ },
+ "Lusamine": {
+  "file": "lusamine.png",
+  "palette": "yellow",
+  "how": "pick:jessie"
+ },
+ "Marnie": {
+  "file": "marnie.png",
+  "palette": "red",
+  "how": "pick:marley"
+ },
+ "Mars": {
+  "file": "mars.png",
+  "palette": "red",
+  "how": "pick:buena"
+ },
+ "Maxie": {
+  "file": "maxie.png",
+  "palette": "red",
+  "how": "pick:elm"
+ },
+ "May": {
+  "file": "may.png",
+  "palette": "red",
+  "how": "pick:skier"
+ },
+ "N": {
+  "file": "n.png",
+  "palette": "green",
+  "how": "made:leaf+cool_dude"
+ },
+ "Penny": {
+  "file": "penny.png",
+  "palette": "red",
+  "how": "pick:scientist_f"
+ },
+ "Phoebe": {
+  "file": "phoebe.png",
+  "palette": "blue",
+  "how": "pick:janine"
+ },
+ "Roark": {
+  "file": "roark.png",
+  "palette": "red",
+  "how": "pick:engineer"
+ },
+ "Saturn": {
+  "file": "saturn.png",
+  "palette": "blue",
+  "how": "made:falkner+rocket"
+ },
+ "Selene": {
+  "file": "selene.png",
+  "palette": "red",
+  "how": "pick:artist"
+ },
+ "Serena": {
+  "file": "serena.png",
+  "palette": "yellow",
+  "how": "pick:lady"
+ },
+ "Shauna": {
+  "file": "shauna.png",
+  "palette": "brown",
+  "how": "pick:mary"
+ },
+ "Tate": {
+  "file": "tate.png",
+  "palette": "red",
+  "how": "pick:psychic"
+ },
+ "Volkner": {
+  "file": "volkner.png",
+  "palette": "yellow",
+  "how": "pick:spark"
+ },
+ "Volo": {
+  "file": "volo.png",
+  "palette": "yellow",
+  "how": "pick:silver"
+ },
+ "Wallace": {
+  "file": "wallace.png",
+  "palette": "blue",
+  "how": "made:steven+lance"
+ },
+ "Wally": {
+  "file": "wally.png",
+  "palette": "green",
+  "how": "pick:bill"
+ },
+ "Winona": {
+  "file": "winona.png",
+  "palette": "purple",
+  "how": "pick:leaf"
+ },
+ "Zisu": {
+  "file": "zisu.png",
+  "palette": "red",
+  "how": "pick:blanche"
+ },
+ "Zoey": {
+  "file": "zoey.png",
+  "palette": "red",
+  "how": "pick:lanna"
+ }
+}

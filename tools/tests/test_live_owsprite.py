@@ -42,7 +42,7 @@ def main():
     ids = sorted(man)
     own = next(c for c in ids if man[c]["kind"] == "own")
     stand = next(c for c in ids if man[c]["kind"] == "stand-in")
-    standing = next(c for c in ids if "standing" in man[c]["kind"])
+    standing = next(c for c in ids if man[c]["kind"].startswith("sprite round"))   # 2026-12-23; no standing-only sheet is left
     cm = CM()
     fails = []
 
