@@ -359,11 +359,19 @@ ENDC
 	ld b, a                     ; bank
 	ld a, [hl+]
 	ld h, [hl]
-	ld l, a                     ; hl = pic (49 tiles)
-	ld a, b
+	ld l, a                     ; hl = pic (49 tiles, LZ since 2026-12-26)
+	call $0D26                  ; b:hl -> WRAM bank 6 $D000
+	ldh a, [rSVBK]
+	push af
+	ld a, 6
+	ldh [rSVBK], a
+	ldh a, [$FF9D]              ; the source is WRAM: any ROM bank will do
+	ld hl, $D000
 	ld de, $9000
 	ld c, 49 - 1
 	call CMPortraitDMA          ; all 49 tiles at the top of one VBlank
+	pop af
+	ldh [rSVBK], a
 	pop hl                      ; character id -> its 4 colours (8 bytes) into BG palette 6
 	add hl, hl
 	add hl, hl
@@ -388,7 +396,7 @@ ENDC
 	ldh [hCGBPalUpdate], a
 	call ROM_DelayFrame         ; the palette upload takes this VBlank (the handler skips the BG map that frame),
 	call ROM_DelayFrame         ; so WaitBGMap2 starts its attribute thirds on clean frames (row 8 was dropped)
-	xor a                       ; tile ids 0..48 row-major
+	xor a                       ; tile ids 0..48, column-major (the order the engine's own picture calls use)
 	ld b, 6 | 8                 ; palette 6, VRAM bank 1
 .cells:
 	ld hl, PORTRAIT_TL
@@ -406,10 +414,14 @@ ENDC
 	pop af
 	cp TILE_BLANK
 	jr z, .same
-	inc a
+	add 7
 .same:
 	dec c
 	jr nz, .col
+	cp TILE_BLANK
+	jr z, .sameRow
+	sub 49 - 1
+.sameRow:
 	pop bc
 	push de
 	ld de, 20 - 7
@@ -960,7 +972,7 @@ RosterHintB:
 ; lives in bank 118, so it cannot switch the bank under itself). The engine's own helper ($004B) needs
 ; the interrupt machinery, which the CPU-level unit tests run without.
 ; in: a = bank, hl = address.  out: a = byte.  Preserves bc, de, hl.
-; GDMA from a ROM bank to VRAM bank 1 (picker portraits; home bank because it switches ROMX).
+; GDMA to VRAM bank 1 (picker portraits, from WRAM bank 6 since 2026-12-26; home bank because it switches ROMX).
 ; in: a = ROM bank, hl = source (16-aligned), de = VRAM destination, c = 16-byte blocks - 1 (<= 64).
 ; Interrupts off, wait for LY = 144, transfer (49 tiles take ~0.4 ms of the 1.1 ms VBlank), interrupts back on: a
 ; transfer started at an arbitrary point after DelayFrame dropped whole tile rows (seen on the first redraw).

@@ -9,52 +9,28 @@ PortraitPtrs::
 	dw $0000
 	db 0
 	db $79
-	dw $4310
+	dw $4164
 	db 0
 	db $00
 	dw $0000
 	db 0
 	db $79
-	dw $4620
+	dw $42A7
 	db 0
 	db $00
 	dw $0000
 	db 0
 	db $79
-	dw $4930
+	dw $4400
 	db 0
 	db $79
-	dw $4C40
+	dw $4599
 	db 0
 	db $79
-	dw $4F50
+	dw $4738
 	db 0
 	db $79
-	dw $5260
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $79
-	dw $5570
-	db 0
-	db $79
-	dw $5880
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $79
-	dw $5B90
+	dw $488F
 	db 0
 	db $00
 	dw $0000
@@ -66,37 +42,19 @@ PortraitPtrs::
 	dw $0000
 	db 0
 	db $79
-	dw $5EA0
+	dw $49BF
 	db 0
 	db $79
-	dw $61B0
+	dw $4BCF
+	db 0
+	db $00
+	dw $0000
 	db 0
 	db $00
 	dw $0000
 	db 0
 	db $79
-	dw $64C0
-	db 0
-	db $79
-	dw $67D0
-	db 0
-	db $79
-	dw $6AE0
-	db 0
-	db $79
-	dw $6DF0
-	db 0
-	db $79
-	dw $7100
-	db 0
-	db $79
-	dw $7410
-	db 0
-	db $79
-	dw $7720
-	db 0
-	db $00
-	dw $0000
+	dw $4D73
 	db 0
 	db $00
 	dw $0000
@@ -108,355 +66,397 @@ PortraitPtrs::
 	dw $0000
 	db 0
 	db $79
-	dw $7A30
+	dw $4F4F
+	db 0
+	db $79
+	dw $50B8
 	db 0
 	db $00
 	dw $0000
+	db 0
+	db $79
+	dw $5261
+	db 0
+	db $79
+	dw $53D2
+	db 0
+	db $79
+	dw $554F
+	db 0
+	db $79
+	dw $568A
+	db 0
+	db $79
+	dw $57E8
+	db 0
+	db $79
+	dw $5924
+	db 0
+	db $79
+	dw $5A74
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $5BCC
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $5D4F
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $5ED4
+	db 0
+	db $79
+	dw $601E
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $625A
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $63D4
+	db 0
+	db $79
+	dw $6553
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $66A0
+	db 0
+	db $79
+	dw $67E4
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $6936
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $6A9F
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $6BF3
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $6D11
+	db 0
+	db $79
+	dw $6EA6
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $700B
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $715B
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $72F8
+	db 0
+	db $79
+	dw $7459
+	db 0
+	db $00
+	dw $0000
+	db 0
+	db $79
+	dw $75D0
+	db 0
+	db $79
+	dw $7711
+	db 0
+	db $79
+	dw $7861
+	db 0
+	db $79
+	dw $79B3
+	db 0
+	db $79
+	dw $7B17
+	db 0
+	db $79
+	dw $7C56
+	db 0
+	db $79
+	dw $7DA1
 	db 0
 	db $7A
 	dw $4000
 	db 0
-	db $00
-	dw $0000
+	db $7A
+	dw $416A
 	db 0
 	db $7A
-	dw $4310
+	dw $4320
 	db 0
 	db $7A
-	dw $4620
-	db 0
-	db $00
-	dw $0000
+	dw $4446
 	db 0
 	db $7A
-	dw $4930
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
+	dw $45E6
 	db 0
 	db $7A
-	dw $4C40
+	dw $471F
 	db 0
 	db $7A
-	dw $4F50
-	db 0
-	db $00
-	dw $0000
+	dw $483A
 	db 0
 	db $7A
-	dw $5260
+	dw $49D4
 	db 0
 	db $7A
-	dw $5570
-	db 0
-	db $00
-	dw $0000
+	dw $4AE5
 	db 0
 	db $7A
-	dw $5880
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
+	dw $4CAE
 	db 0
 	db $7A
-	dw $5B90
-	db 0
-	db $00
-	dw $0000
+	dw $4E4A
 	db 0
 	db $7A
-	dw $5EA0
-	db 0
-	db $00
-	dw $0000
+	dw $4FE9
 	db 0
 	db $7A
-	dw $61B0
+	dw $519A
 	db 0
 	db $7A
-	dw $64C0
-	db 0
-	db $00
-	dw $0000
+	dw $52DD
 	db 0
 	db $7A
-	dw $67D0
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
-	db 0
-	db $00
-	dw $0000
+	dw $542A
 	db 0
 	db $7A
-	dw $6AE0
-	db 0
-	db $00
-	dw $0000
+	dw $55EB
 	db 0
 	db $7A
-	dw $6DF0
+	dw $577B
 	db 0
 	db $7A
-	dw $7100
+	dw $5891
 	db 0
-	db $00
-	dw $0000
-	db 0
-	db $7A
-	dw $7410
+	db $79
+	dw $7EF5
 	db 0
 	db $7A
-	dw $7720
+	dw $5A25
 	db 0
 	db $7A
-	dw $7A30
+	dw $5B38
+	db 0
+	db $7A
+	dw $5CAB
+	db 0
+	db $7A
+	dw $5DC5
+	db 0
+	db $7A
+	dw $5F1E
+	db 0
+	db $7A
+	dw $607B
+	db 0
+	db $7A
+	dw $6209
+	db 0
+	db $7A
+	dw $6408
+	db 0
+	db $7A
+	dw $6630
+	db 0
+	db $7A
+	dw $67F2
+	db 0
+	db $7A
+	dw $6973
+	db 0
+	db $7A
+	dw $6AA1
+	db 0
+	db $7A
+	dw $6BBE
+	db 0
+	db $7A
+	dw $6D16
+	db 0
+	db $7A
+	dw $6EC6
+	db 0
+	db $7A
+	dw $7002
+	db 0
+	db $7A
+	dw $7143
+	db 0
+	db $7A
+	dw $72C5
+	db 0
+	db $7A
+	dw $7406
+	db 0
+	db $7A
+	dw $7511
+	db 0
+	db $7A
+	dw $7643
+	db 0
+	db $7A
+	dw $77C6
+	db 0
+	db $7A
+	dw $78D1
+	db 0
+	db $7A
+	dw $7A04
+	db 0
+	db $7A
+	dw $7B24
+	db 0
+	db $7A
+	dw $7C67
+	db 0
+	db $7A
+	dw $7DEC
 	db 0
 	db $7B
 	dw $4000
 	db 0
 	db $7B
-	dw $4310
+	dw $4132
 	db 0
 	db $7B
-	dw $4620
+	dw $4251
 	db 0
 	db $7B
-	dw $4930
+	dw $43A2
 	db 0
 	db $7B
-	dw $4C40
+	dw $44E0
 	db 0
 	db $7B
-	dw $4F50
+	dw $468F
 	db 0
 	db $7B
-	dw $5260
+	dw $47CE
 	db 0
 	db $7B
-	dw $5570
+	dw $4931
 	db 0
 	db $7B
-	dw $5880
+	dw $4A84
 	db 0
 	db $7B
-	dw $5B90
+	dw $4BAF
 	db 0
 	db $7B
-	dw $5EA0
+	dw $4D2F
 	db 0
 	db $7B
-	dw $61B0
+	dw $4E43
 	db 0
 	db $7B
-	dw $64C0
+	dw $4FEC
 	db 0
 	db $7B
-	dw $67D0
+	dw $5155
 	db 0
 	db $7B
-	dw $6AE0
+	dw $52AD
 	db 0
 	db $7B
-	dw $6DF0
+	dw $54A1
 	db 0
 	db $7B
-	dw $7100
+	dw $560C
 	db 0
 	db $7B
-	dw $7410
+	dw $57BA
 	db 0
 	db $7B
-	dw $7720
+	dw $59C2
 	db 0
 	db $7B
-	dw $7A30
+	dw $5AE8
 	db 0
-	db $7C
-	dw $4000
+	db $7B
+	dw $5C5A
 	db 0
-	db $7C
-	dw $4310
+	db $7B
+	dw $5DDD
 	db 0
-	db $7C
-	dw $4620
-	db 0
-	db $7C
-	dw $4930
-	db 0
-	db $7C
-	dw $4C40
-	db 0
-	db $7C
-	dw $4F50
-	db 0
-	db $7C
-	dw $5260
-	db 0
-	db $7C
-	dw $5570
-	db 0
-	db $7C
-	dw $5880
-	db 0
-	db $7C
-	dw $5B90
-	db 0
-	db $7C
-	dw $5EA0
-	db 0
-	db $7C
-	dw $61B0
-	db 0
-	db $7C
-	dw $64C0
-	db 0
-	db $7C
-	dw $67D0
-	db 0
-	db $7C
-	dw $6AE0
-	db 0
-	db $7C
-	dw $6DF0
-	db 0
-	db $7C
-	dw $7100
-	db 0
-	db $7C
-	dw $7410
-	db 0
-	db $7C
-	dw $7720
-	db 0
-	db $7C
-	dw $7A30
-	db 0
-	db $7D
-	dw $4000
-	db 0
-	db $7D
-	dw $4310
-	db 0
-	db $7D
-	dw $4620
-	db 0
-	db $7D
-	dw $4930
-	db 0
-	db $7D
-	dw $4C40
-	db 0
-	db $7D
-	dw $4F50
-	db 0
-	db $7D
-	dw $5260
-	db 0
-	db $7D
-	dw $5570
-	db 0
-	db $7D
-	dw $5880
-	db 0
-	db $7D
-	dw $5B90
-	db 0
-	db $7D
-	dw $5EA0
-	db 0
-	db $7D
-	dw $61B0
-	db 0
-	db $7D
-	dw $64C0
-	db 0
-	db $7D
-	dw $67D0
-	db 0
-	db $7D
-	dw $6AE0
-	db 0
-	db $7D
-	dw $6DF0
-	db 0
-	db $7D
-	dw $7100
-	db 0
-	db $7D
-	dw $7410
-	db 0
-	db $7D
-	dw $7720
-	db 0
-	db $7D
-	dw $7A30
-	db 0
-	db $7E
-	dw $4000
-	db 0
-	db $7E
-	dw $4310
-	db 0
-	db $7E
-	dw $4620
-	db 0
-	db $7E
-	dw $4930
-	db 0
-	db $7E
-	dw $4C40
-	db 0
-	db $7E
-	dw $4F50
-	db 0
-	db $7E
-	dw $5260
-	db 0
-	db $7E
-	dw $5570
-	db 0
-	db $7E
-	dw $5880
-	db 0
-	db $7E
-	dw $5B90
-	db 0
-	db $7E
-	dw $5EA0
-	db 0
-	db $7E
-	dw $61B0
-	db 0
-	db $7E
-	dw $64C0
+	db $7B
+	dw $5F5E
 	db 0
 PortraitPals::
 	dw $7FFF, $3A5B, $34EC, $0000
@@ -611,122 +611,229 @@ PortraitPals::
 	dw $7FFF, $635F, $4D67, $0000
 	dw $7FFF, $639F, $211B, $0000
 	dw $7FFF, $269F, $14F8, $0842
-SECTION "PortraitPics0", ROMX[$4000], BANK[$79]
-	INCBIN "art/portraits/0.2bpp" ; Agatha
-	INCBIN "art/portraits/2.2bpp" ; Archer
-	INCBIN "art/portraits/4.2bpp" ; Ash
-	INCBIN "art/portraits/6.2bpp" ; Birch
-	INCBIN "art/portraits/7.2bpp" ; Blaine
-	INCBIN "art/portraits/8.2bpp" ; Blue
-	INCBIN "art/portraits/9.2bpp" ; Brock
-	INCBIN "art/portraits/13.2bpp" ; Bruno
-	INCBIN "art/portraits/14.2bpp" ; Bugsy
-	INCBIN "art/portraits/17.2bpp" ; Chuck
-	INCBIN "art/portraits/21.2bpp" ; Elm
-	INCBIN "art/portraits/22.2bpp" ; Erika
-	INCBIN "art/portraits/24.2bpp" ; Ethan
-	INCBIN "art/portraits/25.2bpp" ; Falkner
-	INCBIN "art/portraits/26.2bpp" ; Gary
-	INCBIN "art/portraits/27.2bpp" ; Giovanni
-	INCBIN "art/portraits/28.2bpp" ; James
-	INCBIN "art/portraits/29.2bpp" ; Janine
-	INCBIN "art/portraits/30.2bpp" ; Jasmine
-	INCBIN "art/portraits/35.2bpp" ; Karen
-SECTION "PortraitPics1", ROMX[$4000], BANK[$7A]
-	INCBIN "art/portraits/37.2bpp" ; Koga
-	INCBIN "art/portraits/39.2bpp" ; Kris
-	INCBIN "art/portraits/40.2bpp" ; Lance
-	INCBIN "art/portraits/42.2bpp" ; Leaf
-	INCBIN "art/portraits/46.2bpp" ; Lt. Surge
-	INCBIN "art/portraits/47.2bpp" ; Lyra
-	INCBIN "art/portraits/49.2bpp" ; Misty
-	INCBIN "art/portraits/50.2bpp" ; Morty
-	INCBIN "art/portraits/52.2bpp" ; Oak
-	INCBIN "art/portraits/60.2bpp" ; Red
-	INCBIN "art/portraits/62.2bpp" ; Ritchie
-	INCBIN "art/portraits/64.2bpp" ; Sabrina
-	INCBIN "art/portraits/65.2bpp" ; Samson Oak
-	INCBIN "art/portraits/67.2bpp" ; Silver
-	INCBIN "art/portraits/71.2bpp" ; Sycamore
-	INCBIN "art/portraits/73.2bpp" ; Whitney
-	INCBIN "art/portraits/74.2bpp" ; Will
-	INCBIN "art/portraits/76.2bpp" ; Acerola
-	INCBIN "art/portraits/77.2bpp" ; Adaman
-	INCBIN "art/portraits/78.2bpp" ; Anabel
-SECTION "PortraitPics2", ROMX[$4000], BANK[$7B]
-	INCBIN "art/portraits/79.2bpp" ; Archie
-	INCBIN "art/portraits/80.2bpp" ; Bede
-	INCBIN "art/portraits/81.2bpp" ; Beni
-	INCBIN "art/portraits/82.2bpp" ; Bertha
-	INCBIN "art/portraits/83.2bpp" ; Brandon
-	INCBIN "art/portraits/84.2bpp" ; Brawly
-	INCBIN "art/portraits/85.2bpp" ; Brendan
-	INCBIN "art/portraits/86.2bpp" ; Byron
-	INCBIN "art/portraits/87.2bpp" ; Caitlin
-	INCBIN "art/portraits/88.2bpp" ; Calem
-	INCBIN "art/portraits/89.2bpp" ; Candice
-	INCBIN "art/portraits/90.2bpp" ; Chloe
-	INCBIN "art/portraits/91.2bpp" ; Crasher Wake
-	INCBIN "art/portraits/92.2bpp" ; Cynthia
-	INCBIN "art/portraits/93.2bpp" ; Cyrus
-	INCBIN "art/portraits/94.2bpp" ; Dahlia
-	INCBIN "art/portraits/95.2bpp" ; Dawn
-	INCBIN "art/portraits/96.2bpp" ; Elio
-	INCBIN "art/portraits/97.2bpp" ; Fantina
-	INCBIN "art/portraits/98.2bpp" ; Flannery
-SECTION "PortraitPics3", ROMX[$4000], BANK[$7C]
-	INCBIN "art/portraits/99.2bpp" ; Flint
-	INCBIN "art/portraits/100.2bpp" ; Gardenia
-	INCBIN "art/portraits/101.2bpp" ; Gladion
-	INCBIN "art/portraits/102.2bpp" ; Goh
-	INCBIN "art/portraits/103.2bpp" ; Greta
-	INCBIN "art/portraits/104.2bpp" ; Hau
-	INCBIN "art/portraits/105.2bpp" ; Hilbert
-	INCBIN "art/portraits/106.2bpp" ; Hilda
-	INCBIN "art/portraits/107.2bpp" ; Hop
-	INCBIN "art/portraits/108.2bpp" ; Ingo
-	INCBIN "art/portraits/109.2bpp" ; Iono
-	INCBIN "art/portraits/110.2bpp" ; Irida
-	INCBIN "art/portraits/111.2bpp" ; Juan
-	INCBIN "art/portraits/112.2bpp" ; Jupiter
-	INCBIN "art/portraits/113.2bpp" ; Kabu
-	INCBIN "art/portraits/114.2bpp" ; Kiawe
-	INCBIN "art/portraits/115.2bpp" ; Korrina
-	INCBIN "art/portraits/116.2bpp" ; Kukui
-	INCBIN "art/portraits/117.2bpp" ; Lana
-	INCBIN "art/portraits/118.2bpp" ; Liza
-SECTION "PortraitPics4", ROMX[$4000], BANK[$7D]
-	INCBIN "art/portraits/119.2bpp" ; Lucas
-	INCBIN "art/portraits/120.2bpp" ; Lucian
-	INCBIN "art/portraits/121.2bpp" ; Lucy
-	INCBIN "art/portraits/122.2bpp" ; Lusamine
-	INCBIN "art/portraits/123.2bpp" ; Marnie
-	INCBIN "art/portraits/124.2bpp" ; Mars
-	INCBIN "art/portraits/125.2bpp" ; Maxie
-	INCBIN "art/portraits/126.2bpp" ; May
-	INCBIN "art/portraits/127.2bpp" ; Maylene
-	INCBIN "art/portraits/128.2bpp" ; N
-	INCBIN "art/portraits/129.2bpp" ; Noland
-	INCBIN "art/portraits/130.2bpp" ; Paul
-	INCBIN "art/portraits/131.2bpp" ; Penny
-	INCBIN "art/portraits/132.2bpp" ; Phoebe
-	INCBIN "art/portraits/133.2bpp" ; Roark
-	INCBIN "art/portraits/134.2bpp" ; Roxanne
-	INCBIN "art/portraits/135.2bpp" ; Saturn
-	INCBIN "art/portraits/136.2bpp" ; Selene
-	INCBIN "art/portraits/137.2bpp" ; Serena
-	INCBIN "art/portraits/138.2bpp" ; Shauna
-SECTION "PortraitPics5", ROMX[$4000], BANK[$7E]
-	INCBIN "art/portraits/139.2bpp" ; Shauntal
-	INCBIN "art/portraits/140.2bpp" ; Spenser
-	INCBIN "art/portraits/141.2bpp" ; Steven
-	INCBIN "art/portraits/142.2bpp" ; Tate
-	INCBIN "art/portraits/143.2bpp" ; Valerie
-	INCBIN "art/portraits/144.2bpp" ; Volkner
-	INCBIN "art/portraits/145.2bpp" ; Volo
-	INCBIN "art/portraits/146.2bpp" ; Wallace
-	INCBIN "art/portraits/147.2bpp" ; Wally
-	INCBIN "art/portraits/148.2bpp" ; Wattson
-	INCBIN "art/portraits/149.2bpp" ; Winona
-	INCBIN "art/portraits/150.2bpp" ; Zisu
-	INCBIN "art/portraits/151.2bpp" ; Zoey
+SECTION "Portrait0", ROMX[$4000], BANK[$79]
+	INCBIN "art/portraits/0.lz" ; Agatha
+SECTION "Portrait2", ROMX[$4164], BANK[$79]
+	INCBIN "art/portraits/2.lz" ; Archer
+SECTION "Portrait4", ROMX[$42A7], BANK[$79]
+	INCBIN "art/portraits/4.lz" ; Ash
+SECTION "Portrait6", ROMX[$4400], BANK[$79]
+	INCBIN "art/portraits/6.lz" ; Birch
+SECTION "Portrait7", ROMX[$4599], BANK[$79]
+	INCBIN "art/portraits/7.lz" ; Blaine
+SECTION "Portrait8", ROMX[$4738], BANK[$79]
+	INCBIN "art/portraits/8.lz" ; Blue
+SECTION "Portrait9", ROMX[$488F], BANK[$79]
+	INCBIN "art/portraits/9.lz" ; Brock
+SECTION "Portrait13", ROMX[$49BF], BANK[$79]
+	INCBIN "art/portraits/13.lz" ; Bruno
+SECTION "Portrait14", ROMX[$4BCF], BANK[$79]
+	INCBIN "art/portraits/14.lz" ; Bugsy
+SECTION "Portrait17", ROMX[$4D73], BANK[$79]
+	INCBIN "art/portraits/17.lz" ; Chuck
+SECTION "Portrait21", ROMX[$4F4F], BANK[$79]
+	INCBIN "art/portraits/21.lz" ; Elm
+SECTION "Portrait22", ROMX[$50B8], BANK[$79]
+	INCBIN "art/portraits/22.lz" ; Erika
+SECTION "Portrait24", ROMX[$5261], BANK[$79]
+	INCBIN "art/portraits/24.lz" ; Ethan
+SECTION "Portrait25", ROMX[$53D2], BANK[$79]
+	INCBIN "art/portraits/25.lz" ; Falkner
+SECTION "Portrait26", ROMX[$554F], BANK[$79]
+	INCBIN "art/portraits/26.lz" ; Gary
+SECTION "Portrait27", ROMX[$568A], BANK[$79]
+	INCBIN "art/portraits/27.lz" ; Giovanni
+SECTION "Portrait28", ROMX[$57E8], BANK[$79]
+	INCBIN "art/portraits/28.lz" ; James
+SECTION "Portrait29", ROMX[$5924], BANK[$79]
+	INCBIN "art/portraits/29.lz" ; Janine
+SECTION "Portrait30", ROMX[$5A74], BANK[$79]
+	INCBIN "art/portraits/30.lz" ; Jasmine
+SECTION "Portrait35", ROMX[$5BCC], BANK[$79]
+	INCBIN "art/portraits/35.lz" ; Karen
+SECTION "Portrait37", ROMX[$5D4F], BANK[$79]
+	INCBIN "art/portraits/37.lz" ; Koga
+SECTION "Portrait39", ROMX[$5ED4], BANK[$79]
+	INCBIN "art/portraits/39.lz" ; Kris
+SECTION "Portrait40", ROMX[$601E], BANK[$79]
+	INCBIN "art/portraits/40.lz" ; Lance
+SECTION "Portrait42", ROMX[$625A], BANK[$79]
+	INCBIN "art/portraits/42.lz" ; Leaf
+SECTION "Portrait46", ROMX[$63D4], BANK[$79]
+	INCBIN "art/portraits/46.lz" ; Lt. Surge
+SECTION "Portrait47", ROMX[$6553], BANK[$79]
+	INCBIN "art/portraits/47.lz" ; Lyra
+SECTION "Portrait49", ROMX[$66A0], BANK[$79]
+	INCBIN "art/portraits/49.lz" ; Misty
+SECTION "Portrait50", ROMX[$67E4], BANK[$79]
+	INCBIN "art/portraits/50.lz" ; Morty
+SECTION "Portrait52", ROMX[$6936], BANK[$79]
+	INCBIN "art/portraits/52.lz" ; Oak
+SECTION "Portrait60", ROMX[$6A9F], BANK[$79]
+	INCBIN "art/portraits/60.lz" ; Red
+SECTION "Portrait62", ROMX[$6BF3], BANK[$79]
+	INCBIN "art/portraits/62.lz" ; Ritchie
+SECTION "Portrait64", ROMX[$6D11], BANK[$79]
+	INCBIN "art/portraits/64.lz" ; Sabrina
+SECTION "Portrait65", ROMX[$6EA6], BANK[$79]
+	INCBIN "art/portraits/65.lz" ; Samson Oak
+SECTION "Portrait67", ROMX[$700B], BANK[$79]
+	INCBIN "art/portraits/67.lz" ; Silver
+SECTION "Portrait71", ROMX[$715B], BANK[$79]
+	INCBIN "art/portraits/71.lz" ; Sycamore
+SECTION "Portrait73", ROMX[$72F8], BANK[$79]
+	INCBIN "art/portraits/73.lz" ; Whitney
+SECTION "Portrait74", ROMX[$7459], BANK[$79]
+	INCBIN "art/portraits/74.lz" ; Will
+SECTION "Portrait76", ROMX[$75D0], BANK[$79]
+	INCBIN "art/portraits/76.lz" ; Acerola
+SECTION "Portrait77", ROMX[$7711], BANK[$79]
+	INCBIN "art/portraits/77.lz" ; Adaman
+SECTION "Portrait78", ROMX[$7861], BANK[$79]
+	INCBIN "art/portraits/78.lz" ; Anabel
+SECTION "Portrait79", ROMX[$79B3], BANK[$79]
+	INCBIN "art/portraits/79.lz" ; Archie
+SECTION "Portrait80", ROMX[$7B17], BANK[$79]
+	INCBIN "art/portraits/80.lz" ; Bede
+SECTION "Portrait81", ROMX[$7C56], BANK[$79]
+	INCBIN "art/portraits/81.lz" ; Beni
+SECTION "Portrait82", ROMX[$7DA1], BANK[$79]
+	INCBIN "art/portraits/82.lz" ; Bertha
+SECTION "Portrait83", ROMX[$4000], BANK[$7A]
+	INCBIN "art/portraits/83.lz" ; Brandon
+SECTION "Portrait84", ROMX[$416A], BANK[$7A]
+	INCBIN "art/portraits/84.lz" ; Brawly
+SECTION "Portrait85", ROMX[$4320], BANK[$7A]
+	INCBIN "art/portraits/85.lz" ; Brendan
+SECTION "Portrait86", ROMX[$4446], BANK[$7A]
+	INCBIN "art/portraits/86.lz" ; Byron
+SECTION "Portrait87", ROMX[$45E6], BANK[$7A]
+	INCBIN "art/portraits/87.lz" ; Caitlin
+SECTION "Portrait88", ROMX[$471F], BANK[$7A]
+	INCBIN "art/portraits/88.lz" ; Calem
+SECTION "Portrait89", ROMX[$483A], BANK[$7A]
+	INCBIN "art/portraits/89.lz" ; Candice
+SECTION "Portrait90", ROMX[$49D4], BANK[$7A]
+	INCBIN "art/portraits/90.lz" ; Chloe
+SECTION "Portrait91", ROMX[$4AE5], BANK[$7A]
+	INCBIN "art/portraits/91.lz" ; Crasher Wake
+SECTION "Portrait92", ROMX[$4CAE], BANK[$7A]
+	INCBIN "art/portraits/92.lz" ; Cynthia
+SECTION "Portrait93", ROMX[$4E4A], BANK[$7A]
+	INCBIN "art/portraits/93.lz" ; Cyrus
+SECTION "Portrait94", ROMX[$4FE9], BANK[$7A]
+	INCBIN "art/portraits/94.lz" ; Dahlia
+SECTION "Portrait95", ROMX[$519A], BANK[$7A]
+	INCBIN "art/portraits/95.lz" ; Dawn
+SECTION "Portrait96", ROMX[$52DD], BANK[$7A]
+	INCBIN "art/portraits/96.lz" ; Elio
+SECTION "Portrait97", ROMX[$542A], BANK[$7A]
+	INCBIN "art/portraits/97.lz" ; Fantina
+SECTION "Portrait98", ROMX[$55EB], BANK[$7A]
+	INCBIN "art/portraits/98.lz" ; Flannery
+SECTION "Portrait99", ROMX[$577B], BANK[$7A]
+	INCBIN "art/portraits/99.lz" ; Flint
+SECTION "Portrait100", ROMX[$5891], BANK[$7A]
+	INCBIN "art/portraits/100.lz" ; Gardenia
+SECTION "Portrait101", ROMX[$7EF5], BANK[$79]
+	INCBIN "art/portraits/101.lz" ; Gladion
+SECTION "Portrait102", ROMX[$5A25], BANK[$7A]
+	INCBIN "art/portraits/102.lz" ; Goh
+SECTION "Portrait103", ROMX[$5B38], BANK[$7A]
+	INCBIN "art/portraits/103.lz" ; Greta
+SECTION "Portrait104", ROMX[$5CAB], BANK[$7A]
+	INCBIN "art/portraits/104.lz" ; Hau
+SECTION "Portrait105", ROMX[$5DC5], BANK[$7A]
+	INCBIN "art/portraits/105.lz" ; Hilbert
+SECTION "Portrait106", ROMX[$5F1E], BANK[$7A]
+	INCBIN "art/portraits/106.lz" ; Hilda
+SECTION "Portrait107", ROMX[$607B], BANK[$7A]
+	INCBIN "art/portraits/107.lz" ; Hop
+SECTION "Portrait108", ROMX[$6209], BANK[$7A]
+	INCBIN "art/portraits/108.lz" ; Ingo
+SECTION "Portrait109", ROMX[$6408], BANK[$7A]
+	INCBIN "art/portraits/109.lz" ; Iono
+SECTION "Portrait110", ROMX[$6630], BANK[$7A]
+	INCBIN "art/portraits/110.lz" ; Irida
+SECTION "Portrait111", ROMX[$67F2], BANK[$7A]
+	INCBIN "art/portraits/111.lz" ; Juan
+SECTION "Portrait112", ROMX[$6973], BANK[$7A]
+	INCBIN "art/portraits/112.lz" ; Jupiter
+SECTION "Portrait113", ROMX[$6AA1], BANK[$7A]
+	INCBIN "art/portraits/113.lz" ; Kabu
+SECTION "Portrait114", ROMX[$6BBE], BANK[$7A]
+	INCBIN "art/portraits/114.lz" ; Kiawe
+SECTION "Portrait115", ROMX[$6D16], BANK[$7A]
+	INCBIN "art/portraits/115.lz" ; Korrina
+SECTION "Portrait116", ROMX[$6EC6], BANK[$7A]
+	INCBIN "art/portraits/116.lz" ; Kukui
+SECTION "Portrait117", ROMX[$7002], BANK[$7A]
+	INCBIN "art/portraits/117.lz" ; Lana
+SECTION "Portrait118", ROMX[$7143], BANK[$7A]
+	INCBIN "art/portraits/118.lz" ; Liza
+SECTION "Portrait119", ROMX[$72C5], BANK[$7A]
+	INCBIN "art/portraits/119.lz" ; Lucas
+SECTION "Portrait120", ROMX[$7406], BANK[$7A]
+	INCBIN "art/portraits/120.lz" ; Lucian
+SECTION "Portrait121", ROMX[$7511], BANK[$7A]
+	INCBIN "art/portraits/121.lz" ; Lucy
+SECTION "Portrait122", ROMX[$7643], BANK[$7A]
+	INCBIN "art/portraits/122.lz" ; Lusamine
+SECTION "Portrait123", ROMX[$77C6], BANK[$7A]
+	INCBIN "art/portraits/123.lz" ; Marnie
+SECTION "Portrait124", ROMX[$78D1], BANK[$7A]
+	INCBIN "art/portraits/124.lz" ; Mars
+SECTION "Portrait125", ROMX[$7A04], BANK[$7A]
+	INCBIN "art/portraits/125.lz" ; Maxie
+SECTION "Portrait126", ROMX[$7B24], BANK[$7A]
+	INCBIN "art/portraits/126.lz" ; May
+SECTION "Portrait127", ROMX[$7C67], BANK[$7A]
+	INCBIN "art/portraits/127.lz" ; Maylene
+SECTION "Portrait128", ROMX[$7DEC], BANK[$7A]
+	INCBIN "art/portraits/128.lz" ; N
+SECTION "Portrait129", ROMX[$4000], BANK[$7B]
+	INCBIN "art/portraits/129.lz" ; Noland
+SECTION "Portrait130", ROMX[$4132], BANK[$7B]
+	INCBIN "art/portraits/130.lz" ; Paul
+SECTION "Portrait131", ROMX[$4251], BANK[$7B]
+	INCBIN "art/portraits/131.lz" ; Penny
+SECTION "Portrait132", ROMX[$43A2], BANK[$7B]
+	INCBIN "art/portraits/132.lz" ; Phoebe
+SECTION "Portrait133", ROMX[$44E0], BANK[$7B]
+	INCBIN "art/portraits/133.lz" ; Roark
+SECTION "Portrait134", ROMX[$468F], BANK[$7B]
+	INCBIN "art/portraits/134.lz" ; Roxanne
+SECTION "Portrait135", ROMX[$47CE], BANK[$7B]
+	INCBIN "art/portraits/135.lz" ; Saturn
+SECTION "Portrait136", ROMX[$4931], BANK[$7B]
+	INCBIN "art/portraits/136.lz" ; Selene
+SECTION "Portrait137", ROMX[$4A84], BANK[$7B]
+	INCBIN "art/portraits/137.lz" ; Serena
+SECTION "Portrait138", ROMX[$4BAF], BANK[$7B]
+	INCBIN "art/portraits/138.lz" ; Shauna
+SECTION "Portrait139", ROMX[$4D2F], BANK[$7B]
+	INCBIN "art/portraits/139.lz" ; Shauntal
+SECTION "Portrait140", ROMX[$4E43], BANK[$7B]
+	INCBIN "art/portraits/140.lz" ; Spenser
+SECTION "Portrait141", ROMX[$4FEC], BANK[$7B]
+	INCBIN "art/portraits/141.lz" ; Steven
+SECTION "Portrait142", ROMX[$5155], BANK[$7B]
+	INCBIN "art/portraits/142.lz" ; Tate
+SECTION "Portrait143", ROMX[$52AD], BANK[$7B]
+	INCBIN "art/portraits/143.lz" ; Valerie
+SECTION "Portrait144", ROMX[$54A1], BANK[$7B]
+	INCBIN "art/portraits/144.lz" ; Volkner
+SECTION "Portrait145", ROMX[$560C], BANK[$7B]
+	INCBIN "art/portraits/145.lz" ; Volo
+SECTION "Portrait146", ROMX[$57BA], BANK[$7B]
+	INCBIN "art/portraits/146.lz" ; Wallace
+SECTION "Portrait147", ROMX[$59C2], BANK[$7B]
+	INCBIN "art/portraits/147.lz" ; Wally
+SECTION "Portrait148", ROMX[$5AE8], BANK[$7B]
+	INCBIN "art/portraits/148.lz" ; Wattson
+SECTION "Portrait149", ROMX[$5C5A], BANK[$7B]
+	INCBIN "art/portraits/149.lz" ; Winona
+SECTION "Portrait150", ROMX[$5DDD], BANK[$7B]
+	INCBIN "art/portraits/150.lz" ; Zisu
+SECTION "Portrait151", ROMX[$5F5E], BANK[$7B]
+	INCBIN "art/portraits/151.lz" ; Zoey

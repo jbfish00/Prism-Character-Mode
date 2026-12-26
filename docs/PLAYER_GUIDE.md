@@ -31,7 +31,7 @@ You need your own copy of the hack; this project only gives you a patch.
 | Your file | `Pokemon Prism (v0.95 build 254 Hotfix 5).gbc` |
 | Its sha1 | `752076692ae3387cf426ce5f51a98c6b60e8df6a` (crc32 `2e883c15`) |
 | Patch | `prism_cm.bps` |
-| Patched file's sha1 | `da4cab5d310f1b26bdea73ae56592256fa9596c9` |
+| Patched file's sha1 | `e49ebda9b8f686193a19cba1fbf5a24dd0acfd30` |
 
 1. Check that you have exactly this version of Prism. Other versions will not work.
 2. Apply the patch with a program that supports BPS files, such as Floating IPS or Rom Patcher JS.
@@ -88,8 +88,8 @@ Choose "Normal game", the first row. You catch and use what you like, and still 
 - **Trades and the PC:** people refuse to trade you a Pokemon that is not on your roster, and you cannot take one out of the PC.
 - **HMs:** any Pokemon can use Cut, Surf, Strength, Rock Smash and Headbutt. Fly and Flash appear in every Pokemon's menu.
 - **Marts** also sell a Razor Claw or Razor Fang (2,100 each) if your roster has Weavile or Gliscor.
-- **Your look:** you walk as your character. 93 characters have their own sprite and 20 use a close match in fitting colours. On the bike and
-  while surfing you see Prism's own sprites.
+- **Your look:** you are your character everywhere: walking, on the bike, surfing, fishing and using a field move, from behind when a battle
+  starts, on the trainer card, on the Town Map and in the Hall of Fame.
 
 ## Getting the most out of it
 

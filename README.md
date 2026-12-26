@@ -5,10 +5,11 @@
 
 - **[Player guide](docs/PLAYER_GUIDE.md)**: install or update, turn each feature on, and where to find everything in the game
 - **[Everything that changed](docs/changes/README.md)** from the original hack: [moves](docs/changes/MOVES.md) · [abilities](docs/changes/ABILITIES.md) · [Pokémon](docs/changes/POKEMON.md) · [evolutions](docs/changes/EVOLUTIONS.md) · [TMs, tutors and egg moves](docs/changes/TMS_AND_EGG_MOVES.md)
-- **Current release:** `prism_cm.bps`; the patched ROM's sha1 is `da4cab5d310f1b26bdea73ae56592256fa9596c9`. Build lines further down this page are a history of older releases.
+- **Current release:** `prism_cm.bps`; the patched ROM's sha1 is `e49ebda9b8f686193a19cba1fbf5a24dd0acfd30`. Build lines further down this page are a history of older releases.
 
 <!-- player-docs:end -->
 
+- **2026-12-26, your character on every screen:** you now also ride the bike, surf, fish and use field moves as your character, and it is your character who throws the ball from behind when a battle starts, on the trainer card, in the intro, on the Town Map and in the Hall of Fame. 64 walking sprites were redrawn, so all 113 characters walk as themselves.
 - **2026-12-23, new and better character art:** every character you can pick now has a trainer picture and a walking sprite, and the weaker ones were redrawn or replaced (artists in `CREDITS.md`).
 
 A port of the "Character Mode" feature to [Pokémon Prism](https://www.pokecommunity.com/threads/pok%C3%A9mon-prism.365538/)
@@ -30,7 +31,7 @@ means a completely different CPU (SM83, not ARM), a pure RGBDS-assembly codebase
 
 1. Apply `build/prism_cm.bps` (made by `tools/make_patch.sh`) to your own copy of
    *Pokemon Prism v0.95 build 254 Hotfix 5* (sha1 in `rom.sha1`). Do not share the patched ROM.
-   Current build (2026-12-23): patched ROM sha1 `da4cab5d…`, `prism_cm.bps` sha1 `dae3a9ca…`.
+   Current build (2026-12-26): patched ROM sha1 `e49ebda9…`, `prism_cm.bps` sha1 `2d73b7ae…`.
    New 2026-11-25 (move behaviour, batch 1): Dragon Pulse and Dark Pulse never miss; Disable lasts 4-7 turns and Encore
    4-8; Protect and Endure never drop below 1/8 odds when chained; Wrap, Fire Spin and the other binding moves
    last 4-5 turns; Roar and Whirlwind work on higher-level wild Pokémon.
@@ -66,12 +67,12 @@ means a completely different CPU (SM83, not ARM), a pure RGBDS-assembly codebase
      **Heal party** heals the whole party and **PC** opens the storage system anywhere, every save, no limit;
      with Character Mode on it also has **Roster**, listing the character's Pokemon, each with its own party icon in
      its colours (6 per page; icons 2026-11-04; it showed a blank white screen on Game Boy Color until 2026-10-28: fixed);
-   * you **walk as the character** (2026-11-04): all 113 have a Game Boy Color overworld sprite: 35 their own
-     (Polished Crystal's art), 58 picked or edited to match the character (2026-12-23) and 20 a stand-in (the nearest
-     native GBC sprite in a matching colour); list in `CREDITS.md`. Bike and surf keep Prism's own sprites.
+   * you **are the character everywhere**: walking (2026-11-04; since 2026-12-26 all 113 have a sprite of their own), on the
+     bike, surfing, fishing and using a field move (Prism's own frames with the character's head), from behind when a battle
+     starts, and as a portrait on the trainer card, in the intro and in the Hall of Fame (2026-12-26). Artists in `CREDITS.md`.
 4. The choice is saved with the game. It cannot be changed afterwards.
 
-**Not built:** the character on the bike or surfing (Prism's own sprites stay). An off-roster gift **egg** becomes an egg of your character's
+**Good to know:** an off-roster gift **egg** becomes an egg of your character's
 starter; link trades are vetoed in decision code only (PyBoy has no cable).
 
 The features are tested in a **live harness** (`tools/live_battle.py`: real wild battles, Pack/throw animation and START/party menus in PyBoy); see `docs/SELECTION_MECHANISM.md` section 7.

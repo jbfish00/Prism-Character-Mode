@@ -87,6 +87,7 @@ INCLUDE "src/exp_rate.asm"
 INCLUDE "src/extras.asm"
 INCLUDE "src/intro_hint.asm"
 INCLUDE "src/ow_sprite.asm"
+INCLUDE "src/player_art.asm"    ; bike, surf, fishing, field move, battle back, card, Hall of Fame (2026-12-26; -DCM_NO_PLAYERART = control)
 INCLUDE "src/behaviour.asm"     ; move best-version behaviour cards (2026-11-25; -DCM_NO_BEHAVIOUR = control)
 IF !DEF(CM_NO_SOLO)
 INCLUDE "src/solo.asm"          ; Solo Mode (2026-12-06; -DCM_NO_SOLO = the previous release)

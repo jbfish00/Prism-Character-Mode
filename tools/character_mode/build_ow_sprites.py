@@ -40,7 +40,7 @@ ASM = HERE / "ow_sprites.asm"
 NUM_CHARS = 152
 MADE = REPO / "sprites/donors/cm2026_ow"
 TABLE_ADDR = 0x7400
-PACK = [(0x7F, 0x4000, 0x8000), (0x78, 0x5800, 0x8000)]     # (bank, first free, end)
+PACK = [(0x7F, 0x4000, 0x8000), (0x78, 0x5800, 0x8000), (0x7E, 0x5A00, 0x7C00)]     # (bank, first free, end)
 DONORS = [
     ("polishedcrystal", Path.home() / "src-donors/gbc-art/polishedcrystal"),
     ("crystal-inheritance", Path.home() / "src-donors/ci-cm-build"),
@@ -168,7 +168,7 @@ def main():
             raw, standing = sheet_2bpp(MADE / e["file"])
             assert not standing, name
             (OUT / f"{cid}.2bpp").write_bytes(raw)
-            man[cid] = {"name": name, "sprite": e["file"][:-4], "source": "cm2026 " + e["how"], "palette": e["palette"], "kind": "sprite round 2026-12-22"}
+            man[cid] = {"name": name, "sprite": e["file"][:-4], "source": "cm2026 " + e["how"], "palette": e["palette"], "kind": "redraw 2026-12-26" if "2026-12-26" in e["how"] else "sprite round 2026-12-22"}
             continue
         st = STAND_IN.get(name)
         own = ALIAS.get(name, key(name))
@@ -189,7 +189,7 @@ def main():
             kind += " (standing frames only)"
         (OUT / f"{cid}.2bpp").write_bytes(raw)
         man[cid] = {"name": name, "sprite": png.stem, "source": dn, "palette": PNAME[pal], "kind": kind}
-    # pack: dedupe identical sheets, LZ each, fill bank $7F then bank $78's tail
+    # pack: dedupe identical sheets, LZ each, fill bank $7F, bank $78's tail, then $7E:$5A00-$7C00
     PACK[1] = (0x78, bank78_free_from(), 0x8000)
     blobs, where, place = {}, {}, []
     for cid in sorted(man):
@@ -239,9 +239,10 @@ def main():
             sheet.paste(im, (8 + f * 18, r * 18))
     sheet.save(OUT / "contact.png")
     used = {b: sum(len(lz) for bb, _, _, lz in place if bb == b) for b, _, _ in PACK}
-    print("overworld %d / %d selectable (own %d, stand-in %d, sprite round %d); %d unique sheets, bytes per bank %s; missing %s" % (
+    print("overworld %d / %d selectable (own %d, stand-in %d, sprite round %d, redraw %d); %d unique sheets, bytes per bank %s; missing %s" % (
         len(man), len(sel), sum(v["kind"].startswith("own") for v in man.values()),
-        sum(v["kind"].startswith("stand") for v in man.values()), sum(v["kind"].startswith("sprite") for v in man.values()), len(blobs),
+        sum(v["kind"].startswith("stand") for v in man.values()), sum(v["kind"].startswith("sprite") for v in man.values()),
+        sum(v["kind"].startswith("redraw") for v in man.values()), len(blobs),
         {hex(b): n for b, n in used.items()}, missing))
 
 

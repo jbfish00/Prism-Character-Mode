@@ -19,7 +19,7 @@ import apply_legacy_effects as A   # noqa: E402
 # prev (Prism, 2026-12-06): the Solo-on build minus the effect rows; the Solo-off chain = the release 95aa2b66 is pinned by check_solo.py
 # prev (Prism, 2026-12-08): + the Solo gifts tier code; the chain without it (= the release cfc38b14) is pinned by run_tests.sh
 # prev (Prism, 2026-12-21): Flail / Reversal back on the base HP bands (6 bytes; was b6c60a05)
-CFG = {"Prism-Character-Mode": dict(rom="build/prism_cm.gbc", ctl="build/prism_cm_noeffects.gbc", prev="3e8f3b9d"),
+CFG = {"Prism-Character-Mode": dict(rom="build/prism_cm.gbc", ctl="build/prism_cm_noeffects.gbc", prev="9b8c490a"),
        "CrystalInheritance-Character-Mode": dict(rom="build/ci_cm.gbc", ctl="build/ci_cm_noeffects.gbc", prev="9a095cc5")}[ROOT.name]
 EXPECT_CONTROLS = 4
 

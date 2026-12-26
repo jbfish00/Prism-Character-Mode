@@ -2,11 +2,12 @@
 """Player overworld sprite follows the character (2026-11-04), live: a real map load (warp) runs the shipped
 SpawnPlayer / GetPlayerSprite / GetSprite / sprite loader.
 
-  * CM on, a character with a sheet (one 'own' sheet, one stand-in, one standing-only): all 24 tiles of the
+  * CM on, a character with a sheet (one 'own' sheet, one redrawn, one of the sprite round): all 24 tiles of the
     character's sheet (art/overworld/<id>.2bpp) are in VRAM bank 1 ($8000: 12 tiles, $8800: 12 tiles), the
     player's OAM entries use the manifest's OBJ palette, the player's sprite id is 1
   * CM on with a Prism outfit set (wOutfit $DFD7 = 1): still sprite 1 and the character's tiles
-  * CM on, on the bike (wPlayerState 1): Prism's own bike sprite (outfit 1 -> $61), not the character
+  * CM on, on the bike (wPlayerState 1): sprite 2, the default outfit's bike sheet, which src/player_art.asm turns into
+    the character's (2026-12-26; test_player_art.py checks its tiles)
   * CM off (outfit 1): Prism's outfit sprite $60, OBJ palette 0, none of the sheets in VRAM
   * walking up, the player's OAM shows a walking frame (tiles $80-$8B, the sheet's second half)
 --tamper compares each character against the NEXT character's sheet and must FAIL.
@@ -41,7 +42,7 @@ def main():
     man = {int(k): v for k, v in json.load(open("art/overworld/manifest.json")).items()}
     ids = sorted(man)
     own = next(c for c in ids if man[c]["kind"] == "own")
-    stand = next(c for c in ids if man[c]["kind"] == "stand-in")
+    stand = next(c for c in ids if man[c]["kind"].startswith("redraw"))   # 2026-12-26; no stand-in is left
     standing = next(c for c in ids if man[c]["kind"].startswith("sprite round"))   # 2026-12-23; no standing-only sheet is left
     cm = CM()
     fails = []
@@ -74,7 +75,9 @@ def main():
     m, oam = setup(cm, own, outfit=1)
     check(cm.rb(0xD4D6) == 1 and vram_sheet(m) == sheets[own], "outfit 1 + CM on: sprite 1, the character's sheet")
     m, oam = setup(cm, own, outfit=1, state=1)
-    check(cm.rb(0xD4D6) == 0x61, "bike + CM on: Prism's outfit bike sprite $61 (got $%02X)" % cm.rb(0xD4D6))
+    check(cm.rb(0xD4D6) == 2, "bike + CM on, outfit 1: sprite 2, not the outfit's $61 (got $%02X)" % cm.rb(0xD4D6))
+    m, oam = setup(cm, None, outfit=1, state=1)
+    check(cm.rb(0xD4D6) == 0x61, "bike + CM off: Prism's outfit bike sprite $61 (got $%02X)" % cm.rb(0xD4D6))
     m, oam = setup(cm, None, outfit=1)
     v = vram_sheet(m)
     check(cm.rb(0xD4D6) == 0x60 and oam[3] & 7 == 0 and all(v != s for s in sheets.values()),

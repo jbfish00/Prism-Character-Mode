@@ -6,8 +6,9 @@
  },
  "Karen": {
   "file": "karen.png",
-  "palette": "blue",
-  "how": "pick:sandra"
+  "palette": "silver",
+  "how": "made:karen.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/karen.png of Radical Red Character Mode; sprite round 2026-12-22: Game Freak)",
+  "was": "pick:sandra"
  },
  "Will": {
   "file": "will.png",
@@ -17,32 +18,38 @@
  "Acerola": {
   "file": "acerola.png",
   "palette": "purple",
-  "how": "pick:mira"
+  "how": "made:acerola.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/acerola.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_acerola.4bpp)",
+  "was": "pick:mira"
  },
  "Adaman": {
   "file": "adaman.png",
   "palette": "blue",
-  "how": "pick:thorton"
+  "how": "made:gen_adaman.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_adaman.png of Radical Red Character Mode; sprite round 2026-12-22: Zender1752)",
+  "was": "pick:thorton"
  },
  "Bede": {
   "file": "bede.png",
   "palette": "purple",
-  "how": "pick:rich_boy"
+  "how": "made:bede.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/bede.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_bede.4bpp)",
+  "was": "pick:rich_boy"
  },
  "Brandon": {
   "file": "brandon.png",
-  "palette": "green",
-  "how": "pick:hiker"
+  "palette": "brown",
+  "how": "made:brandon.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/brandon.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_brandon.4bpp)",
+  "was": "pick:hiker"
  },
  "Brawly": {
   "file": "brawly.png",
   "palette": "blue",
-  "how": "pick:spark"
+  "how": "made:brawly.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/brawly.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_brawly.4bpp)",
+  "was": "pick:spark"
  },
  "Brendan": {
   "file": "brendan.png",
-  "palette": "red",
-  "how": "pick:safari_officer"
+  "palette": "green",
+  "how": "made:gen_brendan.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_brendan.png of Radical Red Character Mode; generated)",
+  "was": "pick:safari_officer"
  },
  "Byron": {
   "file": "byron.png",
@@ -51,18 +58,21 @@
  },
  "Calem": {
   "file": "calem.png",
-  "palette": "blue",
-  "how": "pick:burglar"
+  "palette": "red",
+  "how": "made:calem.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/calem.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_calem.4bpp)",
+  "was": "pick:burglar"
  },
  "Candice": {
   "file": "candice.png",
   "palette": "blue",
-  "how": "pick:beta"
+  "how": "made:candice.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/candice.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_candice.4bpp)",
+  "was": "pick:beta"
  },
  "Chloe": {
   "file": "chloe.png",
   "palette": "brown",
-  "how": "pick:teacher"
+  "how": "made:gen_chloe.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_chloe.png of Radical Red Character Mode; sprite round 2026-12-22: Zender1752)",
+  "was": "pick:teacher"
  },
  "Crasher Wake": {
   "file": "crasher_wake.png",
@@ -72,22 +82,26 @@
  "Cyrus": {
   "file": "cyrus.png",
   "palette": "blue",
-  "how": "pick:lawrence"
+  "how": "made:cyrus.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/cyrus.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_cyrus.4bpp)",
+  "was": "pick:lawrence"
  },
  "Dahlia": {
   "file": "dahlia.png",
   "palette": "yellow",
-  "how": "pick:sabrina"
+  "how": "made:gen_dahlia.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_dahlia.png of Radical Red Character Mode; sprite round 2026-12-22: Game Freak)",
+  "was": "pick:sabrina"
  },
  "Dawn": {
   "file": "dawn.png",
-  "palette": "blue",
-  "how": "pick:leaf"
+  "palette": "red",
+  "how": "made:dawn.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/dawn.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_dawn.4bpp)",
+  "was": "pick:leaf"
  },
  "Fantina": {
   "file": "fantina.png",
   "palette": "purple",
-  "how": "pick:mary"
+  "how": "made:fantina.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/fantina.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_fantina.4bpp)",
+  "was": "pick:mary"
  },
  "Flint": {
   "file": "flint.png",
@@ -97,37 +111,44 @@
  "Gardenia": {
   "file": "gardenia.png",
   "palette": "brown",
-  "how": "pick:lanna"
+  "how": "made:gardenia.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gardenia.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_gardenia.4bpp)",
+  "was": "pick:lanna"
  },
  "Gladion": {
   "file": "gladion.png",
   "palette": "yellow",
-  "how": "pick:rocker"
+  "how": "made:gladion.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gladion.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_gladion.4bpp)",
+  "was": "pick:rocker"
  },
  "Goh": {
   "file": "goh.png",
   "palette": "brown",
-  "how": "pick:petrel"
+  "how": "made:gen_goh.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_goh.png of Radical Red Character Mode; sprite round 2026-12-22: Zender1752)",
+  "was": "pick:petrel"
  },
  "Greta": {
   "file": "greta.png",
   "palette": "yellow",
-  "how": "pick:misty"
+  "how": "made:greta.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/greta.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_greta.4bpp)",
+  "was": "pick:misty"
  },
  "Hau": {
   "file": "hau.png",
   "palette": "green",
-  "how": "pick:thorton"
+  "how": "made:hau.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/hau.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_hau.4bpp)",
+  "was": "pick:thorton"
  },
  "Hilbert": {
   "file": "hilbert.png",
-  "palette": "blue",
-  "how": "pick:safari_officer"
+  "palette": "red",
+  "how": "made:gen_hilbert.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_hilbert.png of Radical Red Character Mode; sprite round 2026-12-22: Game Freak)",
+  "was": "pick:safari_officer"
  },
  "Hop": {
   "file": "hop.png",
   "palette": "purple",
-  "how": "pick:petrel"
+  "how": "made:hop.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/hop.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_hop.4bpp)",
+  "was": "pick:petrel"
  },
  "Ingo": {
   "file": "ingo.png",
@@ -137,12 +158,14 @@
  "Iono": {
   "file": "iono.png",
   "palette": "purple",
-  "how": "pick:caitlin"
+  "how": "made:iono.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/iono.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_iono.4bpp)",
+  "was": "pick:caitlin"
  },
  "Irida": {
   "file": "irida.png",
-  "palette": "yellow",
-  "how": "pick:buena"
+  "palette": "red",
+  "how": "made:gen_irida.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_irida.png of Radical Red Character Mode; generated)",
+  "was": "pick:buena"
  },
  "Juan": {
   "file": "juan.png",
@@ -152,7 +175,8 @@
  "Jupiter": {
   "file": "jupiter.png",
   "palette": "purple",
-  "how": "pick:skyla"
+  "how": "made:jupiter.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/jupiter.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_jupiter.4bpp)",
+  "was": "pick:skyla"
  },
  "Kiawe": {
   "file": "kiawe.png",
@@ -162,7 +186,8 @@
  "Korrina": {
   "file": "korrina.png",
   "palette": "yellow",
-  "how": "pick:battle_girl"
+  "how": "made:korrina.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/korrina.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_korrina.4bpp)",
+  "was": "pick:battle_girl"
  },
  "Kukui": {
   "file": "kukui.png",
@@ -172,7 +197,8 @@
  "Lana": {
   "file": "lana.png",
   "palette": "blue",
-  "how": "pick:lanna"
+  "how": "made:gen_lana_anime.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_lana_anime.png of Radical Red Character Mode; sprite round 2026-12-22: R.O.W.E. team)",
+  "was": "pick:lanna"
  },
  "Lucas": {
   "file": "lucas.png",
@@ -187,27 +213,32 @@
  "Lusamine": {
   "file": "lusamine.png",
   "palette": "yellow",
-  "how": "pick:jessie"
+  "how": "made:lusamine.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/lusamine.png of Radical Red Character Mode; sprite round 2026-12-22: Zender1752)",
+  "was": "pick:jessie"
  },
  "Marnie": {
   "file": "marnie.png",
   "palette": "red",
-  "how": "pick:marley"
+  "how": "made:marnie.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/marnie.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_marnie.4bpp)",
+  "was": "pick:marley"
  },
  "Mars": {
   "file": "mars.png",
   "palette": "red",
-  "how": "pick:buena"
+  "how": "made:mars.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/mars.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_mars.4bpp)",
+  "was": "pick:buena"
  },
  "Maxie": {
   "file": "maxie.png",
   "palette": "red",
-  "how": "pick:elm"
+  "how": "made:maxie.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/maxie.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_maxie.4bpp)",
+  "was": "pick:elm"
  },
  "May": {
   "file": "may.png",
-  "palette": "red",
-  "how": "pick:skier"
+  "palette": "green",
+  "how": "made:gen_may.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_may.png of Radical Red Character Mode; generated)",
+  "was": "pick:skier"
  },
  "N": {
   "file": "n.png",
@@ -217,17 +248,20 @@
  "Penny": {
   "file": "penny.png",
   "palette": "red",
-  "how": "pick:scientist_f"
+  "how": "made:penny.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/penny.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_penny.4bpp)",
+  "was": "pick:scientist_f"
  },
  "Phoebe": {
   "file": "phoebe.png",
-  "palette": "blue",
-  "how": "pick:janine"
+  "palette": "red",
+  "how": "made:phoebe.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/phoebe.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_phoebe.4bpp)",
+  "was": "pick:janine"
  },
  "Roark": {
   "file": "roark.png",
   "palette": "red",
-  "how": "pick:engineer"
+  "how": "made:roark.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/roark.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_roark.4bpp)",
+  "was": "pick:engineer"
  },
  "Saturn": {
   "file": "saturn.png",
@@ -237,32 +271,38 @@
  "Selene": {
   "file": "selene.png",
   "palette": "red",
-  "how": "pick:artist"
+  "how": "made:selene.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/selene.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_selene.4bpp)",
+  "was": "pick:artist"
  },
  "Serena": {
   "file": "serena.png",
-  "palette": "yellow",
-  "how": "pick:lady"
+  "palette": "red",
+  "how": "made:serena.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/serena.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_serena.4bpp)",
+  "was": "pick:lady"
  },
  "Shauna": {
   "file": "shauna.png",
   "palette": "brown",
-  "how": "pick:mary"
+  "how": "made:shauna.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/shauna.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_shauna.4bpp)",
+  "was": "pick:mary"
  },
  "Tate": {
   "file": "tate.png",
-  "palette": "red",
-  "how": "pick:psychic"
+  "palette": "blue",
+  "how": "made:tate.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/tate.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_tate.4bpp)",
+  "was": "pick:psychic"
  },
  "Volkner": {
   "file": "volkner.png",
   "palette": "yellow",
-  "how": "pick:spark"
+  "how": "made:volkner.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/volkner.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_volkner.4bpp)",
+  "was": "pick:spark"
  },
  "Volo": {
   "file": "volo.png",
   "palette": "yellow",
-  "how": "pick:silver"
+  "how": "made:gen_volo.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_volo.png of Radical Red Character Mode; sprite round 2026-12-22: Zender1752)",
+  "was": "pick:silver"
  },
  "Wallace": {
   "file": "wallace.png",
@@ -272,21 +312,145 @@
  "Wally": {
   "file": "wally.png",
   "palette": "green",
-  "how": "pick:bill"
+  "how": "made:wally.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/wally.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_wally.4bpp)",
+  "was": "pick:bill"
  },
  "Winona": {
   "file": "winona.png",
   "palette": "purple",
-  "how": "pick:leaf"
+  "how": "made:winona.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/winona.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_winona.4bpp)",
+  "was": "pick:leaf"
  },
  "Zisu": {
   "file": "zisu.png",
   "palette": "red",
-  "how": "pick:blanche"
+  "how": "made:gen_zisu.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_zisu.png of Radical Red Character Mode; generated)",
+  "was": "pick:blanche"
  },
  "Zoey": {
   "file": "zoey.png",
   "palette": "red",
-  "how": "pick:lanna"
+  "how": "made:gen_zoey.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_zoey.png of Radical Red Character Mode; generated)",
+  "was": "pick:lanna"
+ },
+ "Ash": {
+  "file": "ash.png",
+  "palette": "red",
+  "how": "made:ash.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/ash.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_ash.4bpp)",
+  "was": "stand-in:polishedcrystal red"
+ },
+ "Birch": {
+  "file": "birch.png",
+  "palette": "brown",
+  "how": "made:birch.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/birch.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_birch.4bpp)",
+  "was": "stand-in:polishedcrystal elm"
+ },
+ "Gary": {
+  "file": "gary.png",
+  "palette": "brown",
+  "how": "made:gary.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gary.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_blue.4bpp)",
+  "was": "stand-in:polishedcrystal blue"
+ },
+ "Ritchie": {
+  "file": "ritchie.png",
+  "palette": "blue",
+  "how": "made:gen_ritchie.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_ritchie.png of Radical Red Character Mode; generated)",
+  "was": "stand-in:polishedcrystal chris"
+ },
+ "Samson Oak": {
+  "file": "samson_oak.png",
+  "palette": "silver",
+  "how": "made:gen_samson_oak.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_samson_oak.png of Radical Red Character Mode; sprite round 2026-12-22: ours)",
+  "was": "stand-in:polishedcrystal oak"
+ },
+ "Sycamore": {
+  "file": "sycamore.png",
+  "palette": "blue",
+  "how": "made:gen_sycamore.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_sycamore.png of Radical Red Character Mode; sprite round 2026-12-22: Zender1752)",
+  "was": "stand-in:polishedcrystal elm"
+ },
+ "Archie": {
+  "file": "archie.png",
+  "palette": "blue",
+  "how": "made:archie.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/archie.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_archie.4bpp)",
+  "was": "stand-in:polishedcrystal sailor"
+ },
+ "Beni": {
+  "file": "beni.png",
+  "palette": "silver",
+  "how": "made:gen_beni.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_beni.png of Radical Red Character Mode; generated)",
+  "was": "stand-in:crystal-inheritance ninja"
+ },
+ "Bertha": {
+  "file": "bertha.png",
+  "palette": "silver",
+  "how": "made:bertha.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/bertha.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_bertha.4bpp)",
+  "was": "stand-in:polishedcrystal granny"
+ },
+ "Elio": {
+  "file": "elio.png",
+  "palette": "blue",
+  "how": "made:elio.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/elio.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_elio.4bpp)",
+  "was": "stand-in:polishedcrystal chris"
+ },
+ "Hilda": {
+  "file": "hilda.png",
+  "palette": "red",
+  "how": "made:hilda.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/hilda.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_hilda.4bpp)",
+  "was": "stand-in:polishedcrystal ace_trainer_f"
+ },
+ "Kabu": {
+  "file": "kabu.png",
+  "palette": "silver",
+  "how": "made:kabu.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/kabu.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_kabu.4bpp)",
+  "was": "stand-in:polishedcrystal veteran_m"
+ },
+ "Liza": {
+  "file": "liza.png",
+  "palette": "blue",
+  "how": "made:liza.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/liza.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_liza.4bpp)",
+  "was": "stand-in:polishedcrystal twin"
+ },
+ "Lucy": {
+  "file": "lucy.png",
+  "palette": "red",
+  "how": "made:lucy.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/lucy.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_lucy.4bpp)",
+  "was": "stand-in:polishedcrystal ace_trainer_f"
+ },
+ "Noland": {
+  "file": "noland.png",
+  "palette": "red",
+  "how": "made:noland.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/noland.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_noland.4bpp)",
+  "was": "stand-in:polishedcrystal cool_dude"
+ },
+ "Paul": {
+  "file": "paul.png",
+  "palette": "purple",
+  "how": "made:gen_paul.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_paul.png of Radical Red Character Mode; generated)",
+  "was": "stand-in:polishedcrystal rocker"
+ },
+ "Roxanne": {
+  "file": "roxanne.png",
+  "palette": "brown",
+  "how": "made:roxanne.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/roxanne.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_roxanne.4bpp)",
+  "was": "stand-in:polishedcrystal schoolgirl"
+ },
+ "Shauntal": {
+  "file": "shauntal.png",
+  "palette": "purple",
+  "how": "made:shauntal.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/shauntal.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_shauntal.4bpp)",
+  "was": "stand-in:polishedcrystal teacher"
+ },
+ "Spenser": {
+  "file": "spenser.png",
+  "palette": "green",
+  "how": "made:spenser.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/spenser.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_spenser.4bpp)",
+  "was": "stand-in:polishedcrystal gramps"
+ },
+ "Wattson": {
+  "file": "wattson.png",
+  "palette": "yellow",
+  "how": "made:wattson.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/wattson.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_wattson.4bpp)",
+  "was": "stand-in:polishedcrystal pokefan_m"
  }
 }

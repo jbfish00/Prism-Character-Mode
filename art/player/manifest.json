@@ -1,0 +1,567 @@
+{
+ "0": {
+  "name": "Agatha",
+  "back": "agatha.png",
+  "mask_set": 0
+ },
+ "2": {
+  "name": "Archer",
+  "back": "archer.png",
+  "mask_set": 1
+ },
+ "4": {
+  "name": "Ash",
+  "back": "ash.png",
+  "mask_set": 1
+ },
+ "6": {
+  "name": "Birch",
+  "back": "birch.png",
+  "mask_set": 1
+ },
+ "7": {
+  "name": "Blaine",
+  "back": "blaine.png",
+  "mask_set": 1
+ },
+ "8": {
+  "name": "Blue",
+  "back": "blue.png",
+  "mask_set": 1
+ },
+ "9": {
+  "name": "Brock",
+  "back": "brock.png",
+  "mask_set": 1
+ },
+ "13": {
+  "name": "Bruno",
+  "back": "bruno.png",
+  "mask_set": 1
+ },
+ "14": {
+  "name": "Bugsy",
+  "back": "bugsy.png",
+  "mask_set": 2
+ },
+ "17": {
+  "name": "Chuck",
+  "back": "chuck.png",
+  "mask_set": 1
+ },
+ "21": {
+  "name": "Elm",
+  "back": "elm.png",
+  "mask_set": 3
+ },
+ "22": {
+  "name": "Erika",
+  "back": "erika.png",
+  "mask_set": 1
+ },
+ "24": {
+  "name": "Ethan",
+  "back": "ethan.png",
+  "mask_set": 1
+ },
+ "25": {
+  "name": "Falkner",
+  "back": "falkner.png",
+  "mask_set": 2
+ },
+ "26": {
+  "name": "Gary",
+  "back": "gary.png",
+  "mask_set": 1
+ },
+ "27": {
+  "name": "Giovanni",
+  "back": "giovanni.png",
+  "mask_set": 1
+ },
+ "28": {
+  "name": "James",
+  "back": "james.png",
+  "mask_set": 4
+ },
+ "29": {
+  "name": "Janine",
+  "back": "janine.png",
+  "mask_set": 1
+ },
+ "30": {
+  "name": "Jasmine",
+  "back": "jasmine.png",
+  "mask_set": 5
+ },
+ "35": {
+  "name": "Karen",
+  "back": "karen.png",
+  "mask_set": 6
+ },
+ "37": {
+  "name": "Koga",
+  "back": "koga.png",
+  "mask_set": 1
+ },
+ "39": {
+  "name": "Kris",
+  "back": "kris.png",
+  "mask_set": 2
+ },
+ "40": {
+  "name": "Lance",
+  "back": "lance.png",
+  "mask_set": 1
+ },
+ "42": {
+  "name": "Leaf",
+  "back": "leaf.png",
+  "mask_set": 7
+ },
+ "46": {
+  "name": "Lt. Surge",
+  "back": "lt_surge.png",
+  "mask_set": 1
+ },
+ "47": {
+  "name": "Lyra",
+  "back": "lyra.png",
+  "mask_set": 2
+ },
+ "49": {
+  "name": "Misty",
+  "back": "misty.png",
+  "mask_set": 8
+ },
+ "50": {
+  "name": "Morty",
+  "back": "morty.png",
+  "mask_set": 9
+ },
+ "52": {
+  "name": "Oak",
+  "back": "oak.png",
+  "mask_set": 1
+ },
+ "60": {
+  "name": "Red",
+  "back": "red.png",
+  "mask_set": 1
+ },
+ "62": {
+  "name": "Ritchie",
+  "back": "ritchie.png",
+  "mask_set": 1
+ },
+ "64": {
+  "name": "Sabrina",
+  "back": "sabrina.png",
+  "mask_set": 1
+ },
+ "65": {
+  "name": "Samson Oak",
+  "back": "samson_oak.png",
+  "mask_set": 1
+ },
+ "67": {
+  "name": "Silver",
+  "back": "silver.png",
+  "mask_set": 10
+ },
+ "71": {
+  "name": "Sycamore",
+  "back": "sycamore.png",
+  "mask_set": 1
+ },
+ "73": {
+  "name": "Whitney",
+  "back": "whitney.png",
+  "mask_set": 11
+ },
+ "74": {
+  "name": "Will",
+  "back": "will.png",
+  "mask_set": 1
+ },
+ "76": {
+  "name": "Acerola",
+  "back": "acerola.png",
+  "mask_set": 9
+ },
+ "77": {
+  "name": "Adaman",
+  "back": "adaman.png",
+  "mask_set": 12
+ },
+ "78": {
+  "name": "Anabel",
+  "back": "anabel.png",
+  "mask_set": 1
+ },
+ "79": {
+  "name": "Archie",
+  "back": "archie.png",
+  "mask_set": 1
+ },
+ "80": {
+  "name": "Bede",
+  "back": "bede.png",
+  "mask_set": 13
+ },
+ "81": {
+  "name": "Beni",
+  "back": "beni.png",
+  "mask_set": 1
+ },
+ "82": {
+  "name": "Bertha",
+  "back": "bertha.png",
+  "mask_set": 14
+ },
+ "83": {
+  "name": "Brandon",
+  "back": "brandon.png",
+  "mask_set": 1
+ },
+ "84": {
+  "name": "Brawly",
+  "back": "brawly.png",
+  "mask_set": 15
+ },
+ "85": {
+  "name": "Brendan",
+  "back": "brendan.png",
+  "mask_set": 1
+ },
+ "86": {
+  "name": "Byron",
+  "back": "byron.png",
+  "mask_set": 1
+ },
+ "87": {
+  "name": "Caitlin",
+  "back": "caitlin.png",
+  "mask_set": 16
+ },
+ "88": {
+  "name": "Calem",
+  "back": "calem.png",
+  "mask_set": 1
+ },
+ "89": {
+  "name": "Candice",
+  "back": "candice.png",
+  "mask_set": 1
+ },
+ "90": {
+  "name": "Chloe",
+  "back": "chloe.png",
+  "mask_set": 17
+ },
+ "91": {
+  "name": "Crasher Wake",
+  "back": "crasher_wake.png",
+  "mask_set": 1
+ },
+ "92": {
+  "name": "Cynthia",
+  "back": "cynthia.png",
+  "mask_set": 1
+ },
+ "93": {
+  "name": "Cyrus",
+  "back": "cyrus.png",
+  "mask_set": 1
+ },
+ "94": {
+  "name": "Dahlia",
+  "back": "dahlia.png",
+  "mask_set": 1
+ },
+ "95": {
+  "name": "Dawn",
+  "back": "dawn.png",
+  "mask_set": 18
+ },
+ "96": {
+  "name": "Elio",
+  "back": "elio.png",
+  "mask_set": 1
+ },
+ "97": {
+  "name": "Fantina",
+  "back": "fantina.png",
+  "mask_set": 19
+ },
+ "98": {
+  "name": "Flannery",
+  "back": "flannery.png",
+  "mask_set": 1
+ },
+ "99": {
+  "name": "Flint",
+  "back": "flint.png",
+  "mask_set": 1
+ },
+ "100": {
+  "name": "Gardenia",
+  "back": "gardenia.png",
+  "mask_set": 20
+ },
+ "101": {
+  "name": "Gladion",
+  "back": "gladion.png",
+  "mask_set": 21
+ },
+ "102": {
+  "name": "Goh",
+  "back": "goh.png",
+  "mask_set": 1
+ },
+ "103": {
+  "name": "Greta",
+  "back": "greta.png",
+  "mask_set": 1
+ },
+ "104": {
+  "name": "Hau",
+  "back": "hau.png",
+  "mask_set": 1
+ },
+ "105": {
+  "name": "Hilbert",
+  "back": "hilbert.png",
+  "mask_set": 22
+ },
+ "106": {
+  "name": "Hilda",
+  "back": "hilda.png",
+  "mask_set": 1
+ },
+ "107": {
+  "name": "Hop",
+  "back": "hop.png",
+  "mask_set": 1
+ },
+ "108": {
+  "name": "Ingo",
+  "back": "ingo.png",
+  "mask_set": 1
+ },
+ "109": {
+  "name": "Iono",
+  "back": "iono.png",
+  "mask_set": 23
+ },
+ "110": {
+  "name": "Irida",
+  "back": "irida.png",
+  "mask_set": 24
+ },
+ "111": {
+  "name": "Juan",
+  "back": "juan.png",
+  "mask_set": 1
+ },
+ "112": {
+  "name": "Jupiter",
+  "back": "jupiter.png",
+  "mask_set": 25
+ },
+ "113": {
+  "name": "Kabu",
+  "back": "kabu.png",
+  "mask_set": 1
+ },
+ "114": {
+  "name": "Kiawe",
+  "back": "kiawe.png",
+  "mask_set": 1
+ },
+ "115": {
+  "name": "Korrina",
+  "back": "korrina.png",
+  "mask_set": 26
+ },
+ "116": {
+  "name": "Kukui",
+  "back": "kukui.png",
+  "mask_set": 1
+ },
+ "117": {
+  "name": "Lana",
+  "back": "lana.png",
+  "mask_set": 4
+ },
+ "118": {
+  "name": "Liza",
+  "back": "liza.png",
+  "mask_set": 1
+ },
+ "119": {
+  "name": "Lucas",
+  "back": "lucas.png",
+  "mask_set": 1
+ },
+ "120": {
+  "name": "Lucian",
+  "back": "lucian.png",
+  "mask_set": 10
+ },
+ "121": {
+  "name": "Lucy",
+  "back": "lucy.png",
+  "mask_set": 1
+ },
+ "122": {
+  "name": "Lusamine",
+  "back": "lusamine.png",
+  "mask_set": 27
+ },
+ "123": {
+  "name": "Marnie",
+  "back": "marnie.png",
+  "mask_set": 1
+ },
+ "124": {
+  "name": "Mars",
+  "back": "mars.png",
+  "mask_set": 28
+ },
+ "125": {
+  "name": "Maxie",
+  "back": "maxie.png",
+  "mask_set": 29
+ },
+ "126": {
+  "name": "May",
+  "back": "may.png",
+  "mask_set": 1
+ },
+ "127": {
+  "name": "Maylene",
+  "back": "maylene.png",
+  "mask_set": 1
+ },
+ "128": {
+  "name": "N",
+  "back": "n.png",
+  "mask_set": 30
+ },
+ "129": {
+  "name": "Noland",
+  "back": "noland.png",
+  "mask_set": 1
+ },
+ "130": {
+  "name": "Paul",
+  "back": "paul.png",
+  "mask_set": 31
+ },
+ "131": {
+  "name": "Penny",
+  "back": "penny.png",
+  "mask_set": 32
+ },
+ "132": {
+  "name": "Phoebe",
+  "back": "phoebe.png",
+  "mask_set": 2
+ },
+ "133": {
+  "name": "Roark",
+  "back": "roark.png",
+  "mask_set": 33
+ },
+ "134": {
+  "name": "Roxanne",
+  "back": "roxanne.png",
+  "mask_set": 34
+ },
+ "135": {
+  "name": "Saturn",
+  "back": "saturn.png",
+  "mask_set": 1
+ },
+ "136": {
+  "name": "Selene",
+  "back": "selene.png",
+  "mask_set": 1
+ },
+ "137": {
+  "name": "Serena",
+  "back": "serena.png",
+  "mask_set": 1
+ },
+ "138": {
+  "name": "Shauna",
+  "back": "shauna.png",
+  "mask_set": 1
+ },
+ "139": {
+  "name": "Shauntal",
+  "back": "shauntal.png",
+  "mask_set": 1
+ },
+ "140": {
+  "name": "Spenser",
+  "back": "spenser.png",
+  "mask_set": 1
+ },
+ "141": {
+  "name": "Steven",
+  "back": "steven.png",
+  "mask_set": 1
+ },
+ "142": {
+  "name": "Tate",
+  "back": "tate.png",
+  "mask_set": 1
+ },
+ "143": {
+  "name": "Valerie",
+  "back": "valerie.png",
+  "mask_set": 35
+ },
+ "144": {
+  "name": "Volkner",
+  "back": "volkner.png",
+  "mask_set": 1
+ },
+ "145": {
+  "name": "Volo",
+  "back": "volo.png",
+  "mask_set": 36
+ },
+ "146": {
+  "name": "Wallace",
+  "back": "wallace.png",
+  "mask_set": 1
+ },
+ "147": {
+  "name": "Wally",
+  "back": "wally.png",
+  "mask_set": 37
+ },
+ "148": {
+  "name": "Wattson",
+  "back": "wattson.png",
+  "mask_set": 1
+ },
+ "149": {
+  "name": "Winona",
+  "back": "winona.png",
+  "mask_set": 1
+ },
+ "150": {
+  "name": "Zisu",
+  "back": "zisu.png",
+  "mask_set": 38
+ },
+ "151": {
+  "name": "Zoey",
+  "back": "zoey.png",
+  "mask_set": 39
+ }
+}

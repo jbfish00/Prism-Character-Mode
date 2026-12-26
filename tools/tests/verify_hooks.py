@@ -54,7 +54,7 @@ RELEARNER_PATCHES = [
     (0x18, 0x4701, "cd4532", "cda03d", "Options label loop: call PlaceCompressed -> ExpRateLabelHome ($3DA0)"),
     # player overworld sprite (src/ow_sprite.asm, 2026-11-04)
     (5, 0x405D, "faa0d9", "cd007f", "GetPlayerSprite: ld a,[wPlayerState] -> call CM_PlayerSpriteHook (05:7F00)"),
-    (5, 0x4184, "21dc45", "cd127f", "GetSprite: ld hl,OverworldSprites -> call CM_GetSpriteHook (05:7F12)"),
+    (5, 0x4184, "21dc45", "cd157f", "GetSprite: ld hl,OverworldSprites -> call CM_GetSpriteHook (05:7F15)"),
     (0x0B, 0x6B72, "fa4cd8cb4f3e802814", "cd007f2818" + "00" * 4,
      "SpawnPlayer: ld a,[$D84C] / bit 1,a / ld a,$80 / jr z -> call CM_PlayerPalHook (0B:7F00) / jr z,$6B8F / 4 nops"),
 ]
@@ -135,6 +135,13 @@ def main():
     _t = off(*_cb.TAIL[:2])
     check(set(base[_t:_t + _cb.TAIL[2]]) == {0xFF}, "base bank $0D $7F80-$7FFF is $FF (behaviour card routines)")
     allowed.append((_t, _cb.TAIL[2]))
+    # the character in every picture of the player (2026-12-26, src/player_art.asm): the sites; check_player_art.py pins
+    # the new bytes, here the base bytes are pinned and the bytes allowed (its stubs sit in the tails allowed above)
+    import check_player_art as _pa
+    for _b, _a, _old, _new, _what in _pa.SITES:
+        _o = off(_b, _a)
+        check(base[_o:_o + len(_old) // 2] == bytes.fromhex(_old), f"base bytes at {_b:02X}:{_a:04X} are {_old} (player art: {_what})")
+        allowed.append((_o, len(_old) // 2))
     # Pokemon Legacy (2026-11-28, tools/apply_legacy.py --check pins every value): its move bytes, the stat bytes of its
     # rows, and bank $10's EvosAttacks pointer table + data (10:5DEF-10:7FFF; 10:7F87.. was $FF)
     import apply_legacy as _al

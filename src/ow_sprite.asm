@@ -7,7 +7,7 @@
 ; Three hooks, all inert with Character Mode off or for a character without a sheet:
 ;  1. GetPlayerSprite (05:405D `ld a,[wPlayerState]`): while walking (state 0) the outfit table is replaced by the
 ;     default one at 05:40B2, so the walking sprite is always id 1 (Prism's outfits use ids $60..$86).
-;     Bike, surf and the other states keep Prism's own sprites.
+;     Since 2026-12-26 bike and surf do the same (sprites 2 and $69, see src/player_art.asm).
 ;  2. GetSprite (05:4184 `ld hl,OverworldSprites`): id 1 returns the character's sheet (de = LZ, b = bank,
 ;     c = 12 tiles, l = type 1 walking, h = palette) and returns straight to GetSprite's caller. Every reader of
 ;     a sprite's data/palette goes through GetSprite (the home palette helper 00:20A4 farcalls 05:417F).
@@ -37,17 +37,22 @@ SECTION "OWHookSpawnPal", ROMX[$6B72], BANK[$0B]
 SECTION "OWBank5Stubs", ROMX[$7F00], BANK[5]
 CM_PlayerSpriteHook:
 	ld a, [wPlayerState]
+IF DEF(CM_NO_PLAYERART)
 	and a
 	ret nz                            ; not walking: Prism's outfit table as is
+ELSE
+	cp 8                              ; surfing Pikachu keeps its own sprite; bike (1) and surf (4) load the default
+	ret z                             ; outfit's sheet, which src/player_art.asm turns into the character's
+ENDC
 	push hl
 	rst $08
 	db BANK(CM_OWArt)
 	dw CM_OWArt
 	pop hl
 	jr nc, .done
-	ld hl, $40B2                      ; the default outfit: walking -> sprite 1
+	ld hl, $40B2                      ; the default outfit: walking -> sprite 1, bike -> 2, surf -> $69
 .done:
-	xor a                             ; a = wPlayerState (0)
+	ld a, [wPlayerState]
 	ret
 
 CM_GetSpriteHook:                     ; a = sprite id (1-based)

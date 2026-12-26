@@ -1,5 +1,200 @@
 # Credits
 
+## Battle backs, bike, surf, fishing and redrawn walking sprites (2026-12-26)
+
+The battle backs are Platinum Character Mode's 80x80 back pictures (its CREDITS.md) redrawn at 48x48 in white, two colours and black. The walking sprites
+are 16x16, 4-colour redraws of the 16x32 Game Boy Advance walking sheets of Radical Red Character Mode, colours and some pixels set by hand. Artists who gave no
+terms, or who ask not to be edited, were used on the owner's decision; see `PERMISSION_REQUESTS.md` in the workspace.
+These sheets replace the "pick" and stand-in rows of the sections below. The bike, surf, fishing and field-move frames are Pokemon Prism's own
+player frames (Koolboyman and the Prism team) with the character's head, put together while the game runs (`src/player_art.asm`).
+
+### Battle back pictures, 113
+
+| character | artist | picture it was made from |
+|---|---|---|
+| Agatha | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Archer | made for this project (Claude), on an authentic Gen 4 throw body | body trainer_riley/back.png; face profile character_mode_brock (mid117), eye redrawn |
+| Ash | robloxmaster376 (https://www.deviantart.com/robloxmaster376/art/857571918, "No credit needed") | Platinum Character Mode's picture (its CREDITS.md) |
+| Birch | made for this project (Claude), on an authentic Gen 4 throw body | body trainer_riley/back.png; face profile character_mode_brock (mid117), eye redrawn |
+| Blaine | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Blue | the R.O.W.E. Character Mode set (https://github.com/jbfish00/ROWE-Character-Mode, donors in its CREDITS_CHARACTER_MODE.md) | Platinum Character Mode's picture (its CREDITS.md) |
+| Brock | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Bruno | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Bugsy | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Chuck | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Elm | made for this project (Claude), on an authentic Gen 4 throw body | body trainer_riley/back.png; face profile character_mode_brock (mid117), eye redrawn |
+| Erika | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Ethan | Game Freak (HeartGold / SoulSilver), ripped by MufasaKong for The Spriters Resource ("No credits needed.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Falkner | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Gary | RadicalRaptr (https://www.deviantart.com/radicalraptr/art/355210125, no terms stated) | Platinum Character Mode's picture (its CREDITS.md) |
+| Giovanni | made by us; throw body: Game Freak (Platinum) | Platinum trainer_riley/back.png |
+| James | made by us; throw body: Game Freak (Platinum) | Platinum trainer_riley/back.png |
+| Janine | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Jasmine | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Karen | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Koga | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Kris | the R.O.W.E. Character Mode set (https://github.com/jbfish00/ROWE-Character-Mode, donors in its CREDITS_CHARACTER_MODE.md) | Platinum Character Mode's picture (its CREDITS.md) |
+| Lance | Game Freak (HeartGold / SoulSilver), ripped by MufasaKong for The Spriters Resource ("No credits needed.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Leaf | Game Freak / Nintendo / Creatures (GBA back sprites, via the R.O.W.E. Character Mode set) | Platinum Character Mode's picture (its CREDITS.md) |
+| Lt. Surge | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Lyra | Game Freak (HeartGold / SoulSilver), ripped by MufasaKong for The Spriters Resource ("No credits needed.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Misty | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Morty | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Oak | Boonzeet | Platinum Character Mode's picture (its CREDITS.md) |
+| Red | Game Freak / Nintendo / Creatures (GBA back sprites, via the R.O.W.E. Character Mode set) | Platinum Character Mode's picture (its CREDITS.md) |
+| Ritchie | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
+| Sabrina | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Samson Oak | head, hair and clothes drawn for Character Mode with Claude; throwing body: see base | Brock back by mid117 |
+| Silver | Game Freak (HeartGold / SoulSilver), ripped by MufasaKong for The Spriters Resource ("No credits needed.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Sycamore | made by us (hand-drawn head, hair, clothes) on the base named | Riley's Pokemon Platinum battle back (Nintendo / Game Freak); face from Morty's back by mid117 |
+| Whitney | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Will | made by us (hand-drawn head, hair, clothes) on the base named | Riley's Pokemon Platinum battle back (Nintendo / Game Freak); face from Morty's back by mid117 |
+| Acerola | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_whitney/back.png; face profile trainer_marley (vanilla) |
+| Adaman | made for this project (Claude), on an authentic Gen 4 throw body | body trainer_riley/back.png; face profile character_mode_brock (mid117), eye redrawn |
+| Anabel | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Archie | made for this project (Claude), on an authentic Gen 4 throw body | body trainer_riley/back.png; face profile character_mode_brock (mid117), eye redrawn |
+| Bede | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_silver/back.png; face profile trainer_buck (vanilla) |
+| Beni | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_silver/back.png; face profile trainer_buck (vanilla) |
+| Bertha | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_misty/back.png; face profile trainer_cheryl (vanilla) |
+| Brandon | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_brock/back.png; face profile character_mode_brock (mid117), eye redrawn |
+| Brawly | made for this project (Claude), on an authentic Gen 4 throw body | body trainer_buck/back.png; face profile trainer_buck (vanilla) |
+| Brendan | Game Freak / Nintendo / Creatures (GBA back sprites, via the R.O.W.E. Character Mode set) | Platinum Character Mode's picture (its CREDITS.md) |
+| Byron | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_lt_surge/back.png; face profile character_mode_brock (mid117), eye redrawn |
+| Caitlin | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_misty/back.png; face profile trainer_cheryl (vanilla) |
+| Calem | the R.O.W.E. Character Mode set (https://github.com/jbfish00/ROWE-Character-Mode, donors in its CREDITS_CHARACTER_MODE.md) | Platinum Character Mode's picture (its CREDITS.md) |
+| Candice | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_whitney/back.png; face profile trainer_marley (vanilla) |
+| Chloe | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_whitney/back.png; face profile trainer_marley (vanilla) |
+| Crasher Wake | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_chuck/back.png; face profile character_mode_lt_surge (mid117) |
+| Cynthia | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Cyrus | made for this project (Claude), on an authentic Gen 4 throw body | body trainer_riley/back.png; face profile character_mode_brock (mid117), eye redrawn |
+| Dahlia | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_sabrina/back.png; face profile trainer_marley (vanilla) |
+| Dawn | Game Freak / Nintendo / Creatures | Pokemon Platinum, player_female back sprite (pret/pokeplatinum) |
+| Elio | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_ethan/back.png; face profile trainer_buck (vanilla) |
+| Fantina | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_sabrina/back.png; face profile trainer_marley (vanilla) |
+| Flannery | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_whitney/back.png; face profile trainer_marley (vanilla) |
+| Flint | made for this project (Claude), on an authentic Gen 4 throw body | body character_mode_brock/back.png; face profile character_mode_brock (mid117), eye redrawn |
+| Gardenia | made by us; throw body: mid117, https://www.deviantart.com/mid117 (837695442), "Give Credit If Used." | mid117 Gen 4 Misty back |
+| Gladion | the R.O.W.E. Character Mode set (https://github.com/jbfish00/ROWE-Character-Mode, donors in its CREDITS_CHARACTER_MODE.md) | Platinum Character Mode's picture (its CREDITS.md) |
+| Goh | made by us; throw body: Game Freak (Platinum) | Platinum trainer_buck/back.png |
+| Greta | made by us; throw body: Game Freak (Platinum) | Platinum trainer_buck/back.png |
+| Hau | made by us; throw body: Game Freak (Platinum) | Platinum trainer_buck/back.png |
+| Hilbert | Game Freak / Nintendo / Creatures (GBA back sprites, via the R.O.W.E. Character Mode set) | Platinum Character Mode's picture (its CREDITS.md) |
+| Hilda | Pokabbie / pokeemerald-rogue (https://github.com/Pokabbie/pokeemerald-rogue) | Platinum Character Mode's picture (its CREDITS.md) |
+| Hop | made by us; throw body: Game Freak (Platinum) | Platinum trainer_buck/back.png |
+| Ingo | made by us; throw body: Game Freak (Platinum) | Platinum trainer_riley/back.png |
+| Iono | head, hair and clothes drawn for Character Mode with Claude; throwing body: see base | Erika back by mid117 |
+| Irida | made by us; throw body: mid117, https://www.deviantart.com/mid117 (837695442), "Give Credit If Used." | mid117 Gen 4 Misty back |
+| Juan | made by us; throw body: Game Freak (Platinum) | Platinum trainer_riley/back.png |
+| Jupiter | made by us; throw body: mid117, https://www.deviantart.com/mid117 (837695442), "Give Credit If Used." | mid117 Gen 4 Misty back |
+| Kabu | head, hair and clothes drawn for Character Mode with Claude; throwing body: see base | our finished back of Thorton (Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back) |
+| Kiawe | head, hair and clothes drawn for Character Mode with Claude; throwing body: see base | our finished back of Brawly (body trainer_buck/back.png; face profile trainer_buck (vanilla)) |
+| Korrina | made by us; throw body: Game Freak (Platinum) | Platinum trainer_buck/back.png |
+| Kukui | made by us; throw body: mid117, https://www.deviantart.com/mid117 (977732969), "Give Credit If Used." | mid117 Gen 4 Lt. Surge back |
+| Lana | made by us; throw body: Game Freak (Platinum) | Platinum trainer_buck/back.png |
+| Liza | made by us; throw body: Game Freak (Platinum) | Platinum trainer_buck/back.png |
+| Lucas | Game Freak / Nintendo / Creatures | Pokemon Platinum, player_male back sprite (pret/pokeplatinum) |
+| Lucian | made by us; throw body: Game Freak (Platinum) | Platinum trainer_riley/back.png |
+| Lucy | the R.O.W.E. Character Mode set (https://github.com/jbfish00/ROWE-Character-Mode, donors in its CREDITS_CHARACTER_MODE.md) | Platinum Character Mode's picture (its CREDITS.md) |
+| Lusamine | made by us; throw body: mid117, https://www.deviantart.com/mid117 (837695442), "Give Credit If Used." | mid117 Gen 4 Misty back |
+| Marnie | made by us; throw body: Game Freak (Platinum) | Platinum trainer_buck/back.png |
+| Mars | made by us; throw body: mid117, https://www.deviantart.com/mid117 (837695442), "Give Credit If Used." | mid117 Gen 4 Misty back |
+| Maxie | made by us; throw body: Game Freak (Platinum) | Platinum trainer_riley/back.png |
+| May | Game Freak / Nintendo / Creatures (GBA back sprites, via the R.O.W.E. Character Mode set) | Platinum Character Mode's picture (its CREDITS.md) |
+| Maylene | made by us; throw body: Game Freak (Platinum) | Platinum trainer_buck/back.png |
+| N | mid117 (https://www.deviantart.com/mid117, "Give Credit If Used.") | Platinum Character Mode's picture (its CREDITS.md) |
+| Noland | the R.O.W.E. Character Mode set (https://github.com/jbfish00/ROWE-Character-Mode, donors in its CREDITS_CHARACTER_MODE.md) | Platinum Character Mode's picture (its CREDITS.md) |
+| Paul | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
+| Penny | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
+| Phoebe | the R.O.W.E. Character Mode set (https://github.com/jbfish00/ROWE-Character-Mode, donors in its CREDITS_CHARACTER_MODE.md) | Platinum Character Mode's picture (its CREDITS.md) |
+| Roark | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
+| Roxanne | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
+| Saturn | made by us (hand-drawn head, hair, clothes) on the base named | Riley's Pokemon Platinum battle back (Nintendo / Game Freak); face from Morty's back by mid117 |
+| Selene | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
+| Serena | the R.O.W.E. Character Mode set (https://github.com/jbfish00/ROWE-Character-Mode, donors in its CREDITS_CHARACTER_MODE.md) | Platinum Character Mode's picture (its CREDITS.md) |
+| Shauna | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
+| Shauntal | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
+| Spenser | made by us (hand-drawn head, hair, clothes) on the base named | Riley's Pokemon Platinum battle back (Nintendo / Game Freak); face from Morty's back by mid117 |
+| Steven | Game Freak / Nintendo / Creatures (GBA back sprites, via the R.O.W.E. Character Mode set) | Platinum Character Mode's picture (its CREDITS.md) |
+| Tate | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
+| Valerie | made by us (hand-drawn head, hair, clothes) on the base named | Erika's back by mid117; Marley's Platinum face |
+| Volkner | art-56 (https://www.deviantart.com/art-56/art/267529646, no terms stated) | Platinum Character Mode's picture (its CREDITS.md) |
+| Volo | made by us (hand-drawn head, hair, clothes) on the base named | Riley's Pokemon Platinum battle back (Nintendo / Game Freak); face from Morty's back by mid117 |
+| Wallace | made by us (hand-drawn head, hair, clothes) on the base named | Lance's back by mid117 (body, face and pointing motion) |
+| Wally | Game Freak / Nintendo / Creatures (GBA back sprites, via the R.O.W.E. Character Mode set) | Platinum Character Mode's picture (its CREDITS.md) |
+| Wattson | made by us (hand-drawn head, hair, clothes) on the base named | Riley's Platinum back widened; Morty's face by mid117 |
+| Winona | made by us (hand-drawn head, hair, clothes) on the base named | Misty's back by mid117; face from Cheryl's Platinum back |
+| Zisu | made by us (hand-drawn head, hair, clothes) on the base named | Misty's back by mid117; face from Cheryl's Platinum back |
+| Zoey | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
+
+### Walking sprites redrawn, 64
+
+| character | from the sheet | artist of that sheet | palette |
+|---|---|---|---|
+| Acerola | `acerola` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_acerola.4bpp` | purple |
+| Adaman | `gen_adaman` | Zender1752 | blue |
+| Archie | `archie` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_archie.4bpp` | blue |
+| Ash | `ash` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_ash.4bpp` | red |
+| Bede | `bede` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_bede.4bpp` | purple |
+| Beni | `gen_beni` | made for this project on a Gen 3 walking sheet (Game Freak) | silver |
+| Bertha | `bertha` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_bertha.4bpp` | silver |
+| Birch | `birch` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_birch.4bpp` | brown |
+| Brandon | `brandon` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_brandon.4bpp` | brown |
+| Brawly | `brawly` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_brawly.4bpp` | blue |
+| Brendan | `gen_brendan` | made for this project on a Gen 3 walking sheet (Game Freak) | green |
+| Calem | `calem` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_calem.4bpp` | red |
+| Candice | `candice` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_candice.4bpp` | blue |
+| Chloe | `gen_chloe` | Zender1752 | brown |
+| Cyrus | `cyrus` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_cyrus.4bpp` | blue |
+| Dahlia | `gen_dahlia` | Game Freak | yellow |
+| Dawn | `dawn` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_dawn.4bpp` | red |
+| Elio | `elio` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_elio.4bpp` | blue |
+| Fantina | `fantina` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_fantina.4bpp` | purple |
+| Gardenia | `gardenia` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_gardenia.4bpp` | brown |
+| Gary | `gary` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_blue.4bpp` | brown |
+| Gladion | `gladion` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_gladion.4bpp` | yellow |
+| Goh | `gen_goh` | Zender1752 | brown |
+| Greta | `greta` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_greta.4bpp` | yellow |
+| Hau | `hau` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_hau.4bpp` | green |
+| Hilbert | `gen_hilbert` | Game Freak | red |
+| Hilda | `hilda` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_hilda.4bpp` | red |
+| Hop | `hop` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_hop.4bpp` | purple |
+| Iono | `iono` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_iono.4bpp` | purple |
+| Irida | `gen_irida` | made for this project on a Gen 3 walking sheet (Game Freak) | red |
+| Jupiter | `jupiter` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_jupiter.4bpp` | purple |
+| Kabu | `kabu` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_kabu.4bpp` | silver |
+| Karen | `karen` | Game Freak | silver |
+| Korrina | `korrina` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_korrina.4bpp` | yellow |
+| Lana | `gen_lana_anime` | R.O.W.E. team | blue |
+| Liza | `liza` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_liza.4bpp` | blue |
+| Lucy | `lucy` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_lucy.4bpp` | red |
+| Lusamine | `lusamine` | Zender1752 | yellow |
+| Marnie | `marnie` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_marnie.4bpp` | red |
+| Mars | `mars` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_mars.4bpp` | red |
+| Maxie | `maxie` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_maxie.4bpp` | red |
+| May | `gen_may` | made for this project on a Gen 3 walking sheet (Game Freak) | green |
+| Noland | `noland` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_noland.4bpp` | red |
+| Paul | `gen_paul` | made for this project on a Gen 3 walking sheet (Game Freak) | purple |
+| Penny | `penny` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_penny.4bpp` | red |
+| Phoebe | `phoebe` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_phoebe.4bpp` | red |
+| Ritchie | `gen_ritchie` | made for this project on a Gen 3 walking sheet (Game Freak) | blue |
+| Roark | `roark` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_roark.4bpp` | red |
+| Roxanne | `roxanne` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_roxanne.4bpp` | brown |
+| Samson Oak | `gen_samson_oak` | ours | silver |
+| Selene | `selene` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_selene.4bpp` | red |
+| Serena | `serena` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_serena.4bpp` | red |
+| Shauna | `shauna` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_shauna.4bpp` | brown |
+| Shauntal | `shauntal` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_shauntal.4bpp` | purple |
+| Spenser | `spenser` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_spenser.4bpp` | green |
+| Sycamore | `gen_sycamore` | Zender1752 | blue |
+| Tate | `tate` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_tate.4bpp` | blue |
+| Volkner | `volkner` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_volkner.4bpp` | yellow |
+| Volo | `gen_volo` | Zender1752 | yellow |
+| Wally | `wally` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_wally.4bpp` | green |
+| Wattson | `wattson` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_wattson.4bpp` | yellow |
+| Winona | `winona` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_winona.4bpp` | purple |
+| Zisu | `gen_zisu` | made for this project on a Gen 3 walking sheet (Game Freak) | red |
+| Zoey | `gen_zoey` | made for this project on a Gen 3 walking sheet (Game Freak) | red |
+
 ## Sprite round 2026-12-23 (portraits and walking sprites)
 
 80 of the 113 picker portraits were remade for 56x56 and 4 colours in `sprites/donors/cm2026_gbc/` (rows left out instead of
