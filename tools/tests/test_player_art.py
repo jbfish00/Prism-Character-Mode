@@ -42,7 +42,7 @@ def want(c, man):
     raw = rd(f"art/portraits/{c}.2bpp")
     pal = lambda f: list(struct.unpack("<4H", rd(f))[1:3])
     W.update(walk=w, back=rd(f"art/player/{c}_back.2bpp"), front=b"".join(raw[(y * 7 + x) * 16:][:16] for x in range(7) for y in range(7)),
-             back_col=pal(f"art/player/{c}_back.pal"), front_col=pal(f"art/portraits/{c}.pal"), icon_col=[P.SKIN, P.OBJ[man[c]["palette"]]])
+             back_col=pal(f"art/player/{c}_back.pal"), front_col=pal(f"art/portraits/{c}.pal"), icon_col=list(P.icon_colours(man[c])))
     return W
 
 

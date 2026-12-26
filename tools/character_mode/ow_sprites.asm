@@ -15,103 +15,103 @@ OWArtTable::
 	db 4 ; Ash
 	db 0, 0, 0, 0
 	db $7F
-	dw $4369
+	dw $4360
 	db 3 ; Birch
 	db $7F
-	dw $4497
+	dw $448E
 	db 3 ; Blaine
 	db $7F
-	dw $45C5
+	dw $45BC
 	db 1 ; Blue
 	db $7F
-	dw $46F4
+	dw $46EB
 	db 3 ; Brock
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db $7F
-	dw $480F
+	dw $4806
 	db 3 ; Bruno
 	db $7F
-	dw $4921
+	dw $4918
 	db 2 ; Bugsy
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db $7F
-	dw $4A3E
+	dw $4A35
 	db 3 ; Chuck
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db $7F
-	dw $4B54
+	dw $4B4B
 	db 3 ; Elm
 	db $7F
-	dw $4C89
+	dw $4C80
 	db 2 ; Erika
 	db 0, 0, 0, 0
 	db $7F
-	dw $4D7B
+	dw $4D72
 	db 4 ; Ethan
 	db $7F
-	dw $4EAD
+	dw $4EA4
 	db 1 ; Falkner
 	db $7F
-	dw $4FD5
+	dw $4FCC
 	db 3 ; Gary
 	db $7F
-	dw $50FF
+	dw $50F6
 	db 3 ; Giovanni
 	db $7F
-	dw $520C
+	dw $5203
 	db 1 ; James
 	db $7F
-	dw $5309
+	dw $5300
 	db 7 ; Janine
 	db $7F
-	dw $541E
+	dw $5415
 	db 4 ; Jasmine
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db $7F
-	dw $5546
-	db 5 ; Karen
+	dw $553D
+	db 0 ; Karen
 	db 0, 0, 0, 0
 	db $7F
-	dw $567F
+	dw $5676
 	db 7 ; Koga
 	db 0, 0, 0, 0
 	db $7F
-	dw $5788
+	dw $577F
 	db 1 ; Kris
 	db $7F
-	dw $58C6
+	dw $58BD
 	db 4 ; Lance
 	db 0, 0, 0, 0
 	db $7F
-	dw $59F9
+	dw $59F0
 	db 2 ; Leaf
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db $7F
-	dw $5B25
-	db 3 ; Lt. Surge
+	dw $5B1C
+	db 6 ; Lt. Surge
 	db $7F
-	dw $5C40
+	dw $5C41
 	db 4 ; Lyra
 	db 0, 0, 0, 0
 	db $7F
-	dw $5D65
+	dw $5D66
 	db 4 ; Misty
 	db $7F
-	dw $5E73
+	dw $5E74
 	db 3 ; Morty
 	db 0, 0, 0, 0
 	db $7F
-	dw $5F91
+	dw $5F92
 	db 3 ; Oak
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
@@ -121,90 +121,90 @@ OWArtTable::
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db $7F
-	dw $60CA
+	dw $60CB
 	db 4 ; Red
 	db 0, 0, 0, 0
 	db $7F
-	dw $61F0
+	dw $61F1
 	db 1 ; Ritchie
 	db 0, 0, 0, 0
 	db $7F
-	dw $6313
+	dw $6314
 	db 4 ; Sabrina
 	db $7F
-	dw $640C
-	db 5 ; Samson Oak
+	dw $640D
+	db 0 ; Samson Oak
 	db 0, 0, 0, 0
 	db $7F
-	dw $6567
+	dw $6568
 	db 4 ; Silver
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db 0, 0, 0, 0
 	db $7F
-	dw $6698
+	dw $6699
 	db 1 ; Sycamore
 	db 0, 0, 0, 0
 	db $7F
-	dw $67D2
+	dw $67D3
 	db 4 ; Whitney
 	db $7F
-	dw $68F7
+	dw $68F8
 	db 4 ; Will
 	db 0, 0, 0, 0
 	db $7F
-	dw $6A19
+	dw $6A1A
 	db 7 ; Acerola
 	db $7F
-	dw $6B45
+	dw $6B46
 	db 1 ; Adaman
 	db $7F
-	dw $6C6B
+	dw $6C6C
 	db 7 ; Anabel
 	db $7F
-	dw $6D9B
+	dw $6D9C
 	db 1 ; Archie
 	db $7F
-	dw $6ECC
+	dw $6ECD
 	db 7 ; Bede
 	db $7F
-	dw $6FE8
-	db 5 ; Beni
+	dw $6FE9
+	db 0 ; Beni
 	db $7F
-	dw $70F1
-	db 5 ; Bertha
+	dw $70F2
+	db 0 ; Bertha
 	db $7F
-	dw $7224
+	dw $7225
 	db 3 ; Brandon
 	db $7F
-	dw $7361
+	dw $7362
 	db 1 ; Brawly
 	db $7F
-	dw $7471
+	dw $7472
 	db 2 ; Brendan
 	db $7F
-	dw $75A2
+	dw $75A3
 	db 3 ; Byron
 	db $7F
-	dw $76C2
+	dw $76C3
 	db 4 ; Caitlin
 	db $7F
-	dw $77DA
+	dw $77DB
 	db 4 ; Calem
 	db $7F
-	dw $78EB
+	dw $78EC
 	db 1 ; Candice
 	db $7F
-	dw $7A16
+	dw $7A17
 	db 3 ; Chloe
 	db $7F
-	dw $7B5B
+	dw $7B5C
 	db 1 ; Crasher Wake
 	db $7F
-	dw $7CA3
+	dw $7CA4
 	db 3 ; Cynthia
 	db $7F
-	dw $7DC8
+	dw $7DC9
 	db 1 ; Cyrus
 	db $78
 	dw $5800
@@ -238,7 +238,7 @@ OWArtTable::
 	db 6 ; Greta
 	db $78
 	dw $63E2
-	db 2 ; Hau
+	db 0 ; Hau
 	db $78
 	dw $651F
 	db 4 ; Hilbert
@@ -247,15 +247,15 @@ OWArtTable::
 	db 4 ; Hilda
 	db $78
 	dw $6783
-	db 7 ; Hop
+	db 0 ; Hop
 	db $78
 	dw $68A9
-	db 5 ; Ingo
+	db 0 ; Ingo
 	db $78
 	dw $69C8
 	db 7 ; Iono
 	db $7F
-	dw $7EF5
+	dw $7EF6
 	db 4 ; Irida
 	db $78
 	dw $6AEB
@@ -265,16 +265,16 @@ OWArtTable::
 	db 7 ; Jupiter
 	db $78
 	dw $6D38
-	db 5 ; Kabu
+	db 0 ; Kabu
 	db $78
 	dw $6E66
-	db 4 ; Kiawe
+	db 0 ; Kiawe
 	db $78
 	dw $6F7B
 	db 6 ; Korrina
 	db $78
 	dw $70AE
-	db 2 ; Kukui
+	db 0 ; Kukui
 	db $78
 	dw $71C6
 	db 1 ; Lana
@@ -340,7 +340,7 @@ OWArtTable::
 	db 4 ; Serena
 	db $7E
 	dw $6405
-	db 3 ; Shauna
+	db 0 ; Shauna
 	db $7E
 	dw $653E
 	db 7 ; Shauntal
@@ -349,36 +349,36 @@ OWArtTable::
 	db 2 ; Spenser
 	db $7E
 	dw $676F
-	db 7 ; Steven
+	db 0 ; Steven
 	db $7E
-	dw $68AA
+	dw $6898
 	db 1 ; Tate
 	db $7E
-	dw $69D5
+	dw $69C3
 	db 4 ; Valerie
 	db $7E
-	dw $6AF3
+	dw $6AE1
 	db 6 ; Volkner
 	db $7E
-	dw $6C1B
+	dw $6C09
 	db 6 ; Volo
 	db $7E
-	dw $6D7D
+	dw $6D6B
 	db 1 ; Wallace
 	db $7E
-	dw $6EC1
+	dw $6EAF
 	db 2 ; Wally
 	db $7E
-	dw $6FE9
+	dw $6FD7
 	db 6 ; Wattson
 	db $7E
-	dw $70F2
+	dw $70E0
 	db 7 ; Winona
 	db $7E
-	dw $7215
+	dw $7203
 	db 4 ; Zisu
 	db $7E
-	dw $731E
+	dw $730C
 	db 4 ; Zoey
 SECTION "OWSheet0", ROMX[$4000], BANK[$7F]
 	INCBIN "art/overworld/sheet_0.lz" ; agatha
@@ -386,109 +386,109 @@ SECTION "OWSheet1", ROMX[$4115], BANK[$7F]
 	INCBIN "art/overworld/sheet_2.lz" ; archer
 SECTION "OWSheet2", ROMX[$4237], BANK[$7F]
 	INCBIN "art/overworld/sheet_4.lz" ; ash
-SECTION "OWSheet3", ROMX[$4369], BANK[$7F]
+SECTION "OWSheet3", ROMX[$4360], BANK[$7F]
 	INCBIN "art/overworld/sheet_6.lz" ; birch
-SECTION "OWSheet4", ROMX[$4497], BANK[$7F]
+SECTION "OWSheet4", ROMX[$448E], BANK[$7F]
 	INCBIN "art/overworld/sheet_7.lz" ; blaine
-SECTION "OWSheet5", ROMX[$45C5], BANK[$7F]
+SECTION "OWSheet5", ROMX[$45BC], BANK[$7F]
 	INCBIN "art/overworld/sheet_8.lz" ; blue
-SECTION "OWSheet6", ROMX[$46F4], BANK[$7F]
+SECTION "OWSheet6", ROMX[$46EB], BANK[$7F]
 	INCBIN "art/overworld/sheet_9.lz" ; brock
-SECTION "OWSheet7", ROMX[$480F], BANK[$7F]
+SECTION "OWSheet7", ROMX[$4806], BANK[$7F]
 	INCBIN "art/overworld/sheet_13.lz" ; bruno
-SECTION "OWSheet8", ROMX[$4921], BANK[$7F]
+SECTION "OWSheet8", ROMX[$4918], BANK[$7F]
 	INCBIN "art/overworld/sheet_14.lz" ; bugsy
-SECTION "OWSheet9", ROMX[$4A3E], BANK[$7F]
+SECTION "OWSheet9", ROMX[$4A35], BANK[$7F]
 	INCBIN "art/overworld/sheet_17.lz" ; chuck
-SECTION "OWSheet10", ROMX[$4B54], BANK[$7F]
+SECTION "OWSheet10", ROMX[$4B4B], BANK[$7F]
 	INCBIN "art/overworld/sheet_21.lz" ; elm
-SECTION "OWSheet11", ROMX[$4C89], BANK[$7F]
+SECTION "OWSheet11", ROMX[$4C80], BANK[$7F]
 	INCBIN "art/overworld/sheet_22.lz" ; erika
-SECTION "OWSheet12", ROMX[$4D7B], BANK[$7F]
+SECTION "OWSheet12", ROMX[$4D72], BANK[$7F]
 	INCBIN "art/overworld/sheet_24.lz" ; chris
-SECTION "OWSheet13", ROMX[$4EAD], BANK[$7F]
+SECTION "OWSheet13", ROMX[$4EA4], BANK[$7F]
 	INCBIN "art/overworld/sheet_25.lz" ; falkner
-SECTION "OWSheet14", ROMX[$4FD5], BANK[$7F]
+SECTION "OWSheet14", ROMX[$4FCC], BANK[$7F]
 	INCBIN "art/overworld/sheet_26.lz" ; gary
-SECTION "OWSheet15", ROMX[$50FF], BANK[$7F]
+SECTION "OWSheet15", ROMX[$50F6], BANK[$7F]
 	INCBIN "art/overworld/sheet_27.lz" ; giovanni
-SECTION "OWSheet16", ROMX[$520C], BANK[$7F]
+SECTION "OWSheet16", ROMX[$5203], BANK[$7F]
 	INCBIN "art/overworld/sheet_28.lz" ; james
-SECTION "OWSheet17", ROMX[$5309], BANK[$7F]
+SECTION "OWSheet17", ROMX[$5300], BANK[$7F]
 	INCBIN "art/overworld/sheet_29.lz" ; janine
-SECTION "OWSheet18", ROMX[$541E], BANK[$7F]
+SECTION "OWSheet18", ROMX[$5415], BANK[$7F]
 	INCBIN "art/overworld/sheet_30.lz" ; jasmine
-SECTION "OWSheet19", ROMX[$5546], BANK[$7F]
+SECTION "OWSheet19", ROMX[$553D], BANK[$7F]
 	INCBIN "art/overworld/sheet_35.lz" ; karen
-SECTION "OWSheet20", ROMX[$567F], BANK[$7F]
+SECTION "OWSheet20", ROMX[$5676], BANK[$7F]
 	INCBIN "art/overworld/sheet_37.lz" ; koga
-SECTION "OWSheet21", ROMX[$5788], BANK[$7F]
+SECTION "OWSheet21", ROMX[$577F], BANK[$7F]
 	INCBIN "art/overworld/sheet_39.lz" ; kris
-SECTION "OWSheet22", ROMX[$58C6], BANK[$7F]
+SECTION "OWSheet22", ROMX[$58BD], BANK[$7F]
 	INCBIN "art/overworld/sheet_40.lz" ; lance
-SECTION "OWSheet23", ROMX[$59F9], BANK[$7F]
+SECTION "OWSheet23", ROMX[$59F0], BANK[$7F]
 	INCBIN "art/overworld/sheet_42.lz" ; leaf
-SECTION "OWSheet24", ROMX[$5B25], BANK[$7F]
-	INCBIN "art/overworld/sheet_46.lz" ; surge
-SECTION "OWSheet25", ROMX[$5C40], BANK[$7F]
+SECTION "OWSheet24", ROMX[$5B1C], BANK[$7F]
+	INCBIN "art/overworld/sheet_46.lz" ; lt_surge
+SECTION "OWSheet25", ROMX[$5C41], BANK[$7F]
 	INCBIN "art/overworld/sheet_47.lz" ; lyra
-SECTION "OWSheet26", ROMX[$5D65], BANK[$7F]
+SECTION "OWSheet26", ROMX[$5D66], BANK[$7F]
 	INCBIN "art/overworld/sheet_49.lz" ; misty
-SECTION "OWSheet27", ROMX[$5E73], BANK[$7F]
+SECTION "OWSheet27", ROMX[$5E74], BANK[$7F]
 	INCBIN "art/overworld/sheet_50.lz" ; morty
-SECTION "OWSheet28", ROMX[$5F91], BANK[$7F]
+SECTION "OWSheet28", ROMX[$5F92], BANK[$7F]
 	INCBIN "art/overworld/sheet_52.lz" ; oak
-SECTION "OWSheet29", ROMX[$60CA], BANK[$7F]
+SECTION "OWSheet29", ROMX[$60CB], BANK[$7F]
 	INCBIN "art/overworld/sheet_60.lz" ; red
-SECTION "OWSheet30", ROMX[$61F0], BANK[$7F]
+SECTION "OWSheet30", ROMX[$61F1], BANK[$7F]
 	INCBIN "art/overworld/sheet_62.lz" ; ritchie
-SECTION "OWSheet31", ROMX[$6313], BANK[$7F]
+SECTION "OWSheet31", ROMX[$6314], BANK[$7F]
 	INCBIN "art/overworld/sheet_64.lz" ; sabrina
-SECTION "OWSheet32", ROMX[$640C], BANK[$7F]
+SECTION "OWSheet32", ROMX[$640D], BANK[$7F]
 	INCBIN "art/overworld/sheet_65.lz" ; samson_oak
-SECTION "OWSheet33", ROMX[$6567], BANK[$7F]
+SECTION "OWSheet33", ROMX[$6568], BANK[$7F]
 	INCBIN "art/overworld/sheet_67.lz" ; rival
-SECTION "OWSheet34", ROMX[$6698], BANK[$7F]
+SECTION "OWSheet34", ROMX[$6699], BANK[$7F]
 	INCBIN "art/overworld/sheet_71.lz" ; sycamore
-SECTION "OWSheet35", ROMX[$67D2], BANK[$7F]
+SECTION "OWSheet35", ROMX[$67D3], BANK[$7F]
 	INCBIN "art/overworld/sheet_73.lz" ; whitney
-SECTION "OWSheet36", ROMX[$68F7], BANK[$7F]
+SECTION "OWSheet36", ROMX[$68F8], BANK[$7F]
 	INCBIN "art/overworld/sheet_74.lz" ; will
-SECTION "OWSheet37", ROMX[$6A19], BANK[$7F]
+SECTION "OWSheet37", ROMX[$6A1A], BANK[$7F]
 	INCBIN "art/overworld/sheet_76.lz" ; acerola
-SECTION "OWSheet38", ROMX[$6B45], BANK[$7F]
+SECTION "OWSheet38", ROMX[$6B46], BANK[$7F]
 	INCBIN "art/overworld/sheet_77.lz" ; adaman
-SECTION "OWSheet39", ROMX[$6C6B], BANK[$7F]
+SECTION "OWSheet39", ROMX[$6C6C], BANK[$7F]
 	INCBIN "art/overworld/sheet_78.lz" ; anabel
-SECTION "OWSheet40", ROMX[$6D9B], BANK[$7F]
+SECTION "OWSheet40", ROMX[$6D9C], BANK[$7F]
 	INCBIN "art/overworld/sheet_79.lz" ; archie
-SECTION "OWSheet41", ROMX[$6ECC], BANK[$7F]
+SECTION "OWSheet41", ROMX[$6ECD], BANK[$7F]
 	INCBIN "art/overworld/sheet_80.lz" ; bede
-SECTION "OWSheet42", ROMX[$6FE8], BANK[$7F]
+SECTION "OWSheet42", ROMX[$6FE9], BANK[$7F]
 	INCBIN "art/overworld/sheet_81.lz" ; beni
-SECTION "OWSheet43", ROMX[$70F1], BANK[$7F]
+SECTION "OWSheet43", ROMX[$70F2], BANK[$7F]
 	INCBIN "art/overworld/sheet_82.lz" ; bertha
-SECTION "OWSheet44", ROMX[$7224], BANK[$7F]
+SECTION "OWSheet44", ROMX[$7225], BANK[$7F]
 	INCBIN "art/overworld/sheet_83.lz" ; brandon
-SECTION "OWSheet45", ROMX[$7361], BANK[$7F]
+SECTION "OWSheet45", ROMX[$7362], BANK[$7F]
 	INCBIN "art/overworld/sheet_84.lz" ; brawly
-SECTION "OWSheet46", ROMX[$7471], BANK[$7F]
+SECTION "OWSheet46", ROMX[$7472], BANK[$7F]
 	INCBIN "art/overworld/sheet_85.lz" ; brendan
-SECTION "OWSheet47", ROMX[$75A2], BANK[$7F]
+SECTION "OWSheet47", ROMX[$75A3], BANK[$7F]
 	INCBIN "art/overworld/sheet_86.lz" ; byron
-SECTION "OWSheet48", ROMX[$76C2], BANK[$7F]
+SECTION "OWSheet48", ROMX[$76C3], BANK[$7F]
 	INCBIN "art/overworld/sheet_87.lz" ; caitlin
-SECTION "OWSheet49", ROMX[$77DA], BANK[$7F]
+SECTION "OWSheet49", ROMX[$77DB], BANK[$7F]
 	INCBIN "art/overworld/sheet_88.lz" ; calem
-SECTION "OWSheet50", ROMX[$78EB], BANK[$7F]
+SECTION "OWSheet50", ROMX[$78EC], BANK[$7F]
 	INCBIN "art/overworld/sheet_89.lz" ; candice
-SECTION "OWSheet51", ROMX[$7A16], BANK[$7F]
+SECTION "OWSheet51", ROMX[$7A17], BANK[$7F]
 	INCBIN "art/overworld/sheet_90.lz" ; chloe
-SECTION "OWSheet52", ROMX[$7B5B], BANK[$7F]
+SECTION "OWSheet52", ROMX[$7B5C], BANK[$7F]
 	INCBIN "art/overworld/sheet_91.lz" ; crasher_wake
-SECTION "OWSheet53", ROMX[$7CA3], BANK[$7F]
+SECTION "OWSheet53", ROMX[$7CA4], BANK[$7F]
 	INCBIN "art/overworld/sheet_92.lz" ; cynthia
-SECTION "OWSheet54", ROMX[$7DC8], BANK[$7F]
+SECTION "OWSheet54", ROMX[$7DC9], BANK[$7F]
 	INCBIN "art/overworld/sheet_93.lz" ; cyrus
 SECTION "OWSheet55", ROMX[$5800], BANK[$78]
 	INCBIN "art/overworld/sheet_94.lz" ; dahlia
@@ -522,7 +522,7 @@ SECTION "OWSheet69", ROMX[$68A9], BANK[$78]
 	INCBIN "art/overworld/sheet_108.lz" ; ingo
 SECTION "OWSheet70", ROMX[$69C8], BANK[$78]
 	INCBIN "art/overworld/sheet_109.lz" ; iono
-SECTION "OWSheet71", ROMX[$7EF5], BANK[$7F]
+SECTION "OWSheet71", ROMX[$7EF6], BANK[$7F]
 	INCBIN "art/overworld/sheet_110.lz" ; irida
 SECTION "OWSheet72", ROMX[$6AEB], BANK[$78]
 	INCBIN "art/overworld/sheet_111.lz" ; juan
@@ -586,23 +586,23 @@ SECTION "OWSheet101", ROMX[$6652], BANK[$7E]
 	INCBIN "art/overworld/sheet_140.lz" ; spenser
 SECTION "OWSheet102", ROMX[$676F], BANK[$7E]
 	INCBIN "art/overworld/sheet_141.lz" ; steven
-SECTION "OWSheet103", ROMX[$68AA], BANK[$7E]
+SECTION "OWSheet103", ROMX[$6898], BANK[$7E]
 	INCBIN "art/overworld/sheet_142.lz" ; tate
-SECTION "OWSheet104", ROMX[$69D5], BANK[$7E]
+SECTION "OWSheet104", ROMX[$69C3], BANK[$7E]
 	INCBIN "art/overworld/sheet_143.lz" ; valerie
-SECTION "OWSheet105", ROMX[$6AF3], BANK[$7E]
+SECTION "OWSheet105", ROMX[$6AE1], BANK[$7E]
 	INCBIN "art/overworld/sheet_144.lz" ; volkner
-SECTION "OWSheet106", ROMX[$6C1B], BANK[$7E]
+SECTION "OWSheet106", ROMX[$6C09], BANK[$7E]
 	INCBIN "art/overworld/sheet_145.lz" ; volo
-SECTION "OWSheet107", ROMX[$6D7D], BANK[$7E]
+SECTION "OWSheet107", ROMX[$6D6B], BANK[$7E]
 	INCBIN "art/overworld/sheet_146.lz" ; wallace
-SECTION "OWSheet108", ROMX[$6EC1], BANK[$7E]
+SECTION "OWSheet108", ROMX[$6EAF], BANK[$7E]
 	INCBIN "art/overworld/sheet_147.lz" ; wally
-SECTION "OWSheet109", ROMX[$6FE9], BANK[$7E]
+SECTION "OWSheet109", ROMX[$6FD7], BANK[$7E]
 	INCBIN "art/overworld/sheet_148.lz" ; wattson
-SECTION "OWSheet110", ROMX[$70F2], BANK[$7E]
+SECTION "OWSheet110", ROMX[$70E0], BANK[$7E]
 	INCBIN "art/overworld/sheet_149.lz" ; winona
-SECTION "OWSheet111", ROMX[$7215], BANK[$7E]
+SECTION "OWSheet111", ROMX[$7203], BANK[$7E]
 	INCBIN "art/overworld/sheet_150.lz" ; zisu
-SECTION "OWSheet112", ROMX[$731E], BANK[$7E]
+SECTION "OWSheet112", ROMX[$730C], BANK[$7E]
 	INCBIN "art/overworld/sheet_151.lz" ; zoey

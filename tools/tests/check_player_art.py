@@ -127,7 +127,7 @@ def main():
             if got != want:
                 bad[what].append(n)
         pal = lambda f: list(struct.unpack("<4H", (ROOT / f).read_bytes())[1:3])
-        if (r["back_col"], r["front_col"], r["icon"]) != (pal(f"art/player/{c}_back.pal"), pal(f"art/portraits/{c}.pal"), [P.SKIN, P.OBJ[man[c]["palette"]]]):
+        if (r["back_col"], r["front_col"], r["icon"]) != (pal(f"art/player/{c}_back.pal"), pal(f"art/portraits/{c}.pal"), list(P.icon_colours(man[c]))):
             bad["colours"].append(n)
         m = rom[off(*S["PAMasks"]) + 24 * r["set"]:][:24]
         if list(struct.unpack(">12H", m)) != P.hair_masks(P.grids((ROOT / f"art/overworld/{c}.2bpp").read_bytes())):

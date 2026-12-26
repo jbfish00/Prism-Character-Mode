@@ -13,7 +13,7 @@
 ;     a sprite's data/palette goes through GetSprite (the home palette helper 00:20A4 farcalls 05:417F).
 ;  3. SpawnPlayer (0B:6B72): the player's map object palette is $80 (OBJ palette 0, Prism's outfit colours);
 ;     with a sheet it becomes (palette << 4), one of the NPC palettes 1-7 (blue, green, brown, red, silver,
-;     yellow, purple). The follower-Pokemon branch (bit 1 of $D84C) is unchanged.
+;     yellow, purple). Palette 0 (2026-12-26) = the character's own skin + colour in OBJ palette 0 (src/player_art.asm). The follower-Pokemon branch (bit 1 of $D84C) is unchanged.
 
 DEF wPlayerState    EQU $D9A0
 DEF wPlayerSpriteFl EQU $D84C
@@ -92,6 +92,9 @@ CM_PlayerPalHook:
 	ret
 .cm:
 	swap a
+	jr nz, .npc
+	ld a, $80                         ; 0 = colours of its own: OBJ palette 0, filled by CM_OWSkin / CM_OWCloth
+.npc:
 	cp a
 	ret
 

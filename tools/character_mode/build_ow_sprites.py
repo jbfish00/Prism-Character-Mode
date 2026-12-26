@@ -18,7 +18,7 @@ player's own, set by Prism's outfit code). The donors' palette names are mapped 
 
 Writes art/overworld/<id>.2bpp (24 tiles, uncompressed, what the game decompresses to), manifest.json
 {id: {name, sprite, source, palette, kind}}, contact.png, and tools/character_mode/ow_sprites.asm:
-  * OWArtTable (bank 118 $7400): per character id db bank (0 = none), dw LZ address, db palette (1..7)
+  * OWArtTable (bank 118 $7400): per character id db bank (0 = none), dw LZ address, db palette (1..7; 0 = colours of its own in OBJ palette 0)
   * the LZ sheets (pokecrystal LZ, tools/gblz.py; every one round-trips) deduplicated, packed into bank $7F
     and then the free tail of bank $78.
 """
@@ -49,7 +49,7 @@ DONORS = [
 # donor palette name -> Prism OBJ palette
 PAL = {"RED": 4, "PINK": 4, "ORANGE": 4, "BLUE": 1, "TEAL": 1, "AZURE": 1, "GREEN": 2, "BROWN": 3, "TAN": 3,
        "BLACK": 3, "GRAY": 5, "SILVER": 5, "WHITE": 5, "EMOTE": 5, "YELLOW": 6, "PURPLE": 7}
-PNAME = {1: "blue", 2: "green", 3: "brown", 4: "red", 5: "silver", 6: "yellow", 7: "purple"}
+PNAME = {0: "own", 1: "blue", 2: "green", 3: "brown", 4: "red", 5: "silver", 6: "yellow", 7: "purple"}
 P = {v: k for k, v in PNAME.items()}
 
 # the character's own sprite under another file name
@@ -169,6 +169,8 @@ def main():
             assert not standing, name
             (OUT / f"{cid}.2bpp").write_bytes(raw)
             man[cid] = {"name": name, "sprite": e["file"][:-4], "source": "cm2026 " + e["how"], "palette": e["palette"], "kind": "redraw 2026-12-26" if "2026-12-26" in e["how"] else "sprite round 2026-12-22"}
+            if e["palette"] == "own":            # skin and main colour of its own (5 bits per channel); "near" = the nearest NPC palette
+                man[cid].update(colours=e["colours"], near=e["near"])
             continue
         st = STAND_IN.get(name)
         own = ALIAS.get(name, key(name))
@@ -226,8 +228,8 @@ def main():
     sheet = Image.new("RGB", (8 + 6 * 18, 18 * len(man)), (60, 60, 60))
     for r, cid in enumerate(sorted(man)):
         raw = (OUT / f"{cid}.2bpp").read_bytes()
-        c2 = cols[P[man[cid]["palette"]]]
-        pal = [(232, 248, 232), (248, 152, 80), tuple(v * 8 for v in c2), (0, 0, 0)]
+        c1, c2 = man[cid].get("colours") or ((31, 19, 10), cols[P[man[cid]["palette"]]])
+        pal = [(232, 248, 232), tuple(v * 8 for v in c1), tuple(v * 8 for v in c2), (0, 0, 0)]
         for f in range(6):
             im = Image.new("RGB", (16, 16))
             for t in range(4):

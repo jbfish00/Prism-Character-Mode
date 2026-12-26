@@ -90,6 +90,9 @@ SECTION "PAHookIcon", ROM0[$22BC]
 SECTION "PABank5Stub", ROMX[$7F80], BANK[5]
 CM_LoadSheetStub:
 	call $0D25
+	ldh a, [hUsedSprite + 1]          ; its place in VRAM: 0 = the player, not another person with one of these ids
+	and a
+	ret nz
 	ldh a, [hUsedSprite]
 	cp 2
 	jr z, .player

@@ -34,6 +34,11 @@ OBJ = {k: r | g << 5 | b << 10 for k, (r, g, b) in dict(blue=(10, 9, 31), green=
                                                        silver=(14, 14, 10), yellow=(31, 28, 0), purple=(26, 0, 26)).items()}
 
 
+def icon_colours(e):
+    """colours 1 and 2 of the walking sheet: the character's own (palette "own"), else Prism's NPC palette"""
+    return tuple(r | g << 5 | b << 10 for r, g, b in e["colours"]) if e["palette"] == "own" else (SKIN, OBJ[e["palette"]])
+
+
 def key(n):
     return n.lower().replace(" ", "_").replace(".", "").replace("'", "")
 
@@ -209,7 +214,7 @@ def main():
     L.append("PARows::")
     for c, b, a, pb, pa, col, front, s in rows:
         L += ["\tdb $%02X" % b, "\tdw $%04X" % a, "\tdb $%02X" % pb, "\tdw $%04X" % pa,
-              "\tdw $%04X, $%04X, $%04X, $%04X" % (*col, *front), "\tdw $%04X, $%04X" % (SKIN, OBJ[man[c]["palette"]]), "\tdb %d ; %s" % (s, man[c]["name"])]
+              "\tdw $%04X, $%04X, $%04X, $%04X" % (*col, *front), "\tdw $%04X, $%04X" % icon_colours(man[c]), "\tdb %d ; %s" % (s, man[c]["name"])]
     L.append("PAMasks:: ; per set: front, back, side; rows 9-12")
     L += ["\tdb " + ", ".join(big(v) for v in m) for m in sets]
     for lab, t in (("PAFishArms", fish), ("PALiftArms", lift)):

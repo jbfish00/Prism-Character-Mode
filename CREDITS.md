@@ -126,7 +126,7 @@ player frames (Koolboyman and the Prism team) with the character's head, put tog
 | Zisu | made by us (hand-drawn head, hair, clothes) on the base named | Misty's back by mid117; face from Cheryl's Platinum back |
 | Zoey | made by us (hand-drawn head, hair, clothes) on the base named | Buck's Pokemon Platinum battle back (Nintendo / Game Freak); face from Marley's Platinum back |
 
-### Walking sprites redrawn, 64
+### Walking sprites redrawn, 66
 
 | character | from the sheet | artist of that sheet | palette |
 |---|---|---|---|
@@ -135,8 +135,8 @@ player frames (Koolboyman and the Prism team) with the character's head, put tog
 | Archie | `archie` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_archie.4bpp` | blue |
 | Ash | `ash` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_ash.4bpp` | red |
 | Bede | `bede` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_bede.4bpp` | purple |
-| Beni | `gen_beni` | made for this project on a Gen 3 walking sheet (Game Freak) | silver |
-| Bertha | `bertha` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_bertha.4bpp` | silver |
+| Beni | `gen_beni` | made for this project on a Gen 3 walking sheet (Game Freak) | own |
+| Bertha | `bertha` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_bertha.4bpp` | own |
 | Birch | `birch` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_birch.4bpp` | brown |
 | Brandon | `brandon` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_brandon.4bpp` | brown |
 | Brawly | `brawly` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_brawly.4bpp` | blue |
@@ -154,18 +154,19 @@ player frames (Koolboyman and the Prism team) with the character's head, put tog
 | Gladion | `gladion` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_gladion.4bpp` | yellow |
 | Goh | `gen_goh` | Zender1752 | brown |
 | Greta | `greta` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_greta.4bpp` | yellow |
-| Hau | `hau` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_hau.4bpp` | green |
+| Hau | `hau` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_hau.4bpp` | own |
 | Hilbert | `gen_hilbert` | Game Freak | red |
 | Hilda | `hilda` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_hilda.4bpp` | red |
-| Hop | `hop` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_hop.4bpp` | purple |
+| Hop | `hop` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_hop.4bpp` | own |
 | Iono | `iono` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_iono.4bpp` | purple |
 | Irida | `gen_irida` | made for this project on a Gen 3 walking sheet (Game Freak) | red |
 | Jupiter | `jupiter` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_jupiter.4bpp` | purple |
-| Kabu | `kabu` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_kabu.4bpp` | silver |
-| Karen | `karen` | Game Freak | silver |
+| Kabu | `kabu` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_kabu.4bpp` | own |
+| Karen | `karen` | Game Freak | own |
 | Korrina | `korrina` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_korrina.4bpp` | yellow |
 | Lana | `gen_lana_anime` | R.O.W.E. team | blue |
 | Liza | `liza` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_liza.4bpp` | blue |
+| Lt. Surge | `lt_surge` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_lt_surge.4bpp` | yellow |
 | Lucy | `lucy` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_lucy.4bpp` | red |
 | Lusamine | `lusamine` | Zender1752 | yellow |
 | Marnie | `marnie` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_marnie.4bpp` | red |
@@ -179,12 +180,13 @@ player frames (Koolboyman and the Prism team) with the character's head, put tog
 | Ritchie | `gen_ritchie` | made for this project on a Gen 3 walking sheet (Game Freak) | blue |
 | Roark | `roark` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_roark.4bpp` | red |
 | Roxanne | `roxanne` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_roxanne.4bpp` | brown |
-| Samson Oak | `gen_samson_oak` | ours | silver |
+| Samson Oak | `gen_samson_oak` | ours | own |
 | Selene | `selene` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_selene.4bpp` | red |
 | Serena | `serena` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_serena.4bpp` | red |
-| Shauna | `shauna` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_shauna.4bpp` | brown |
+| Shauna | `shauna` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_shauna.4bpp` | own |
 | Shauntal | `shauntal` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_shauntal.4bpp` | purple |
 | Spenser | `spenser` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_donor_spenser.4bpp` | green |
+| Steven | `steven` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_steven.4bpp` | own |
 | Sycamore | `gen_sycamore` | Zender1752 | blue |
 | Tate | `tate` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_tate.4bpp` | blue |
 | Volkner | `volkner` | R.O.W.E. Character Mode set (its CREDITS_CHARACTER_MODE.md), `cm_volkner.4bpp` | yellow |

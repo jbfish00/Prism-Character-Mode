@@ -6,9 +6,22 @@
  },
  "Karen": {
   "file": "karen.png",
-  "palette": "silver",
+  "palette": "own",
   "how": "made:karen.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/karen.png of Radical Red Character Mode; sprite round 2026-12-22: Game Freak)",
-  "was": "pick:sandra"
+  "was": "pick:sandra",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    17,
+    20,
+    25
+   ]
+  ],
+  "near": "blue"
  },
  "Will": {
   "file": "will.png",
@@ -134,9 +147,22 @@
  },
  "Hau": {
   "file": "hau.png",
-  "palette": "green",
+  "palette": "own",
   "how": "made:hau.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/hau.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_hau.4bpp)",
-  "was": "pick:thorton"
+  "was": "pick:thorton",
+  "colours": [
+   [
+    26,
+    16,
+    9
+   ],
+   [
+    7,
+    23,
+    3
+   ]
+  ],
+  "near": "green"
  },
  "Hilbert": {
   "file": "hilbert.png",
@@ -146,14 +172,40 @@
  },
  "Hop": {
   "file": "hop.png",
-  "palette": "purple",
+  "palette": "own",
   "how": "made:hop.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/hop.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_hop.4bpp)",
-  "was": "pick:petrel"
+  "was": "pick:petrel",
+  "colours": [
+   [
+    20,
+    13,
+    7
+   ],
+   [
+    17,
+    9,
+    24
+   ]
+  ],
+  "near": "purple"
  },
  "Ingo": {
   "file": "ingo.png",
-  "palette": "silver",
-  "how": "made:officer+gentleman"
+  "palette": "own",
+  "how": "made:officer+gentleman",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    11,
+    14,
+    21
+   ]
+  ],
+  "near": "blue"
  },
  "Iono": {
   "file": "iono.png",
@@ -180,8 +232,21 @@
  },
  "Kiawe": {
   "file": "kiawe.png",
-  "palette": "red",
-  "how": "made:mejimi+beach_guy"
+  "palette": "own",
+  "how": "made:mejimi+beach_guy",
+  "colours": [
+   [
+    20,
+    13,
+    7
+   ],
+   [
+    31,
+    7,
+    0
+   ]
+  ],
+  "near": "red"
  },
  "Korrina": {
   "file": "korrina.png",
@@ -191,8 +256,21 @@
  },
  "Kukui": {
   "file": "kukui.png",
-  "palette": "green",
-  "how": "made:kukui+beach_guy"
+  "palette": "own",
+  "how": "made:kukui+beach_guy",
+  "colours": [
+   [
+    26,
+    16,
+    9
+   ],
+   [
+    7,
+    23,
+    3
+   ]
+  ],
+  "near": "green"
  },
  "Lana": {
   "file": "lana.png",
@@ -282,9 +360,22 @@
  },
  "Shauna": {
   "file": "shauna.png",
-  "palette": "brown",
+  "palette": "own",
   "how": "made:shauna.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/shauna.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_shauna.4bpp)",
-  "was": "pick:mary"
+  "was": "pick:mary",
+  "colours": [
+   [
+    26,
+    16,
+    9
+   ],
+   [
+    15,
+    10,
+    3
+   ]
+  ],
+  "near": "brown"
  },
  "Tate": {
   "file": "tate.png",
@@ -359,9 +450,22 @@
  },
  "Samson Oak": {
   "file": "samson_oak.png",
-  "palette": "silver",
+  "palette": "own",
   "how": "made:gen_samson_oak.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_samson_oak.png of Radical Red Character Mode; sprite round 2026-12-22: ours)",
-  "was": "stand-in:polishedcrystal oak"
+  "was": "stand-in:polishedcrystal oak",
+  "colours": [
+   [
+    20,
+    13,
+    7
+   ],
+   [
+    28,
+    28,
+    28
+   ]
+  ],
+  "near": "brown"
  },
  "Sycamore": {
   "file": "sycamore.png",
@@ -377,15 +481,41 @@
  },
  "Beni": {
   "file": "beni.png",
-  "palette": "silver",
+  "palette": "own",
   "how": "made:gen_beni.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_beni.png of Radical Red Character Mode; generated)",
-  "was": "stand-in:crystal-inheritance ninja"
+  "was": "stand-in:crystal-inheritance ninja",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    20,
+    24,
+    29
+   ]
+  ],
+  "near": "blue"
  },
  "Bertha": {
   "file": "bertha.png",
-  "palette": "silver",
+  "palette": "own",
   "how": "made:bertha.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/bertha.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_bertha.4bpp)",
-  "was": "stand-in:polishedcrystal granny"
+  "was": "stand-in:polishedcrystal granny",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    22,
+    20,
+    27
+   ]
+  ],
+  "near": "blue"
  },
  "Elio": {
   "file": "elio.png",
@@ -401,9 +531,22 @@
  },
  "Kabu": {
   "file": "kabu.png",
-  "palette": "silver",
+  "palette": "own",
   "how": "made:kabu.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/kabu.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_kabu.4bpp)",
-  "was": "stand-in:polishedcrystal veteran_m"
+  "was": "stand-in:polishedcrystal veteran_m",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    20,
+    19,
+    19
+   ]
+  ],
+  "near": "brown"
  },
  "Liza": {
   "file": "liza.png",
@@ -452,5 +595,30 @@
   "palette": "yellow",
   "how": "made:wattson.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/wattson.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_wattson.4bpp)",
   "was": "stand-in:polishedcrystal pokefan_m"
+ },
+ "Steven": {
+  "file": "steven.png",
+  "palette": "own",
+  "how": "made:steven.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/steven.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_steven.4bpp)",
+  "was": "polishedcrystal steven",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    21,
+    27,
+    28
+   ]
+  ],
+  "near": "blue"
+ },
+ "Lt. Surge": {
+  "file": "lt_surge.png",
+  "palette": "yellow",
+  "how": "made:lt_surge.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/lt_surge.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_lt_surge.4bpp)",
+  "was": "polishedcrystal lt_surge"
  }
 }

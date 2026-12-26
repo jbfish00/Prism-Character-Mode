@@ -28,9 +28,9 @@ if python3 -I tools/tests/check_legacy_effects.py >/tmp/prism_test.$$ 2>&1; then
 # Solo Mode (2026-12-06): the CM_NO_SOLO build is the previous release, the Solo build differs only at the two StartBattle hooks + banks 118/119
 printf '%-45s ' "Solo Mode (2026-12-06)"
 if python3 -I tools/tests/check_solo.py >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi
-# Solo gifts tier (2026-12-08): the CM_NO_SOLOGIFTS build is the previous release (cfc38b14 with the base Flail / Reversal bands since 2026-12-21, 6 bytes = c371395e; 229e94ad with the 2026-12-23 art, a79b193e with the 2026-12-26 player art) and the shipping build differs from it
+# Solo gifts tier (2026-12-08): the CM_NO_SOLOGIFTS build is the previous release (cfc38b14 with the base Flail / Reversal bands since 2026-12-21, 6 bytes = c371395e; 229e94ad with the 2026-12-23 art, a79b193e with the 2026-12-26 player art, e1ec0400 with the own colours) and the shipping build differs from it
 printf '%-45s ' "Solo gifts tier control (2026-12-08)"
-if [ "$(sha1sum < build/prism_cm_nosologifts.gbc | cut -c1-8)" = a79b193e ] && ! cmp -s build/prism_cm.gbc build/prism_cm_nosologifts.gbc; then echo PASS; else echo FAIL; rc=1; fi
+if [ "$(sha1sum < build/prism_cm_nosologifts.gbc | cut -c1-8)" = e1ec0400 ] && ! cmp -s build/prism_cm.gbc build/prism_cm_nosologifts.gbc; then echo PASS; else echo FAIL; rc=1; fi
 # the character in every picture of the player (2026-12-26): sites, tables, art and masks on the ROM bytes
 printf '%-45s ' "player art, static (2026-12-26)"
 if python3 -I tools/tests/check_player_art.py >/tmp/prism_test.$$ 2>&1; then echo PASS; else echo FAIL; tail -5 /tmp/prism_test.$$; rc=1; fi

@@ -136,8 +136,21 @@
   "name": "Karen",
   "sprite": "karen",
   "source": "cm2026 made:karen.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/karen.png of Radical Red Character Mode; sprite round 2026-12-22: Game Freak)",
-  "palette": "silver",
-  "kind": "redraw 2026-12-26"
+  "palette": "own",
+  "kind": "redraw 2026-12-26",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    17,
+    20,
+    25
+   ]
+  ],
+  "near": "blue"
  },
  "37": {
   "name": "Koga",
@@ -169,10 +182,10 @@
  },
  "46": {
   "name": "Lt. Surge",
-  "sprite": "surge",
-  "source": "polishedcrystal",
-  "palette": "brown",
-  "kind": "own"
+  "sprite": "lt_surge",
+  "source": "cm2026 made:lt_surge.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/lt_surge.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_lt_surge.4bpp)",
+  "palette": "yellow",
+  "kind": "redraw 2026-12-26"
  },
  "47": {
   "name": "Lyra",
@@ -227,8 +240,21 @@
   "name": "Samson Oak",
   "sprite": "samson_oak",
   "source": "cm2026 made:gen_samson_oak.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_samson_oak.png of Radical Red Character Mode; sprite round 2026-12-22: ours)",
-  "palette": "silver",
-  "kind": "redraw 2026-12-26"
+  "palette": "own",
+  "kind": "redraw 2026-12-26",
+  "colours": [
+   [
+    20,
+    13,
+    7
+   ],
+   [
+    28,
+    28,
+    28
+   ]
+  ],
+  "near": "brown"
  },
  "67": {
   "name": "Silver",
@@ -297,15 +323,41 @@
   "name": "Beni",
   "sprite": "beni",
   "source": "cm2026 made:gen_beni.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/gen_beni.png of Radical Red Character Mode; generated)",
-  "palette": "silver",
-  "kind": "redraw 2026-12-26"
+  "palette": "own",
+  "kind": "redraw 2026-12-26",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    20,
+    24,
+    29
+   ]
+  ],
+  "near": "blue"
  },
  "82": {
   "name": "Bertha",
   "sprite": "bertha",
   "source": "cm2026 made:bertha.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/bertha.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_bertha.4bpp)",
-  "palette": "silver",
-  "kind": "redraw 2026-12-26"
+  "palette": "own",
+  "kind": "redraw 2026-12-26",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    22,
+    20,
+    27
+   ]
+  ],
+  "near": "blue"
  },
  "83": {
   "name": "Brandon",
@@ -458,8 +510,21 @@
   "name": "Hau",
   "sprite": "hau",
   "source": "cm2026 made:hau.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/hau.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_hau.4bpp)",
-  "palette": "green",
-  "kind": "redraw 2026-12-26"
+  "palette": "own",
+  "kind": "redraw 2026-12-26",
+  "colours": [
+   [
+    26,
+    16,
+    9
+   ],
+   [
+    7,
+    23,
+    3
+   ]
+  ],
+  "near": "green"
  },
  "105": {
   "name": "Hilbert",
@@ -479,15 +544,41 @@
   "name": "Hop",
   "sprite": "hop",
   "source": "cm2026 made:hop.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/hop.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_hop.4bpp)",
-  "palette": "purple",
-  "kind": "redraw 2026-12-26"
+  "palette": "own",
+  "kind": "redraw 2026-12-26",
+  "colours": [
+   [
+    20,
+    13,
+    7
+   ],
+   [
+    17,
+    9,
+    24
+   ]
+  ],
+  "near": "purple"
  },
  "108": {
   "name": "Ingo",
   "sprite": "ingo",
   "source": "cm2026 made:officer+gentleman",
-  "palette": "silver",
-  "kind": "sprite round 2026-12-22"
+  "palette": "own",
+  "kind": "sprite round 2026-12-22",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    11,
+    14,
+    21
+   ]
+  ],
+  "near": "blue"
  },
  "109": {
   "name": "Iono",
@@ -521,15 +612,41 @@
   "name": "Kabu",
   "sprite": "kabu",
   "source": "cm2026 made:kabu.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/kabu.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_kabu.4bpp)",
-  "palette": "silver",
-  "kind": "redraw 2026-12-26"
+  "palette": "own",
+  "kind": "redraw 2026-12-26",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    20,
+    19,
+    19
+   ]
+  ],
+  "near": "brown"
  },
  "114": {
   "name": "Kiawe",
   "sprite": "kiawe",
   "source": "cm2026 made:mejimi+beach_guy",
-  "palette": "red",
-  "kind": "sprite round 2026-12-22"
+  "palette": "own",
+  "kind": "sprite round 2026-12-22",
+  "colours": [
+   [
+    20,
+    13,
+    7
+   ],
+   [
+    31,
+    7,
+    0
+   ]
+  ],
+  "near": "red"
  },
  "115": {
   "name": "Korrina",
@@ -542,8 +659,21 @@
   "name": "Kukui",
   "sprite": "kukui",
   "source": "cm2026 made:kukui+beach_guy",
-  "palette": "green",
-  "kind": "sprite round 2026-12-22"
+  "palette": "own",
+  "kind": "sprite round 2026-12-22",
+  "colours": [
+   [
+    26,
+    16,
+    9
+   ],
+   [
+    7,
+    23,
+    3
+   ]
+  ],
+  "near": "green"
  },
  "117": {
   "name": "Lana",
@@ -696,8 +826,21 @@
   "name": "Shauna",
   "sprite": "shauna",
   "source": "cm2026 made:shauna.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/shauna.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_donor_shauna.4bpp)",
-  "palette": "brown",
-  "kind": "redraw 2026-12-26"
+  "palette": "own",
+  "kind": "redraw 2026-12-26",
+  "colours": [
+   [
+    26,
+    16,
+    9
+   ],
+   [
+    15,
+    10,
+    3
+   ]
+  ],
+  "near": "brown"
  },
  "139": {
   "name": "Shauntal",
@@ -716,9 +859,22 @@
  "141": {
   "name": "Steven",
   "sprite": "steven",
-  "source": "polishedcrystal",
-  "palette": "purple",
-  "kind": "own"
+  "source": "cm2026 made:steven.png 2026-12-26 (GBC redraw of the GBA walking sheet sprites/ow_player/steven.png of Radical Red Character Mode; graphics/object_events/pics/people/cm_steven.4bpp)",
+  "palette": "own",
+  "kind": "redraw 2026-12-26",
+  "colours": [
+   [
+    31,
+    19,
+    10
+   ],
+   [
+    21,
+    27,
+    28
+   ]
+  ],
+  "near": "blue"
  },
  "142": {
   "name": "Tate",

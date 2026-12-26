@@ -31,7 +31,7 @@ You need your own copy of the hack; this project only gives you a patch.
 | Your file | `Pokemon Prism (v0.95 build 254 Hotfix 5).gbc` |
 | Its sha1 | `752076692ae3387cf426ce5f51a98c6b60e8df6a` (crc32 `2e883c15`) |
 | Patch | `prism_cm.bps` |
-| Patched file's sha1 | `e49ebda9b8f686193a19cba1fbf5a24dd0acfd30` |
+| Patched file's sha1 | `9ce65abb6fb44ce382f28ab5b27af338253b182c` |
 
 1. Check that you have exactly this version of Prism. Other versions will not work.
 2. Apply the patch with a program that supports BPS files, such as Floating IPS or Rom Patcher JS.

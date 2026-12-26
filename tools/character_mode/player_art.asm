@@ -150,7 +150,7 @@ PARows::
 	db $79
 	dw $5BCC
 	dw $4AFF, $560B, $3EBF, $6E8F
-	dw $2A7F, $29CE
+	dw $2A7F, $6691
 	db 6 ; Karen
 	db $7C
 	dw $58E1
@@ -185,8 +185,8 @@ PARows::
 	db $79
 	dw $63D4
 	dw $4AFF, $3B5C, $3A39, $29C9
-	dw $2A7F, $0D4F
-	db 1 ; Lt. Surge
+	dw $2A7F, $039F
+	db 4 ; Lt. Surge
 	db $7C
 	dw $5EE3
 	db $79
@@ -241,129 +241,129 @@ PARows::
 	db $79
 	dw $6EA6
 	dw $2170, $635A, $530C, $2171
-	dw $2A7F, $29CE
+	dw $1DB4, $739C
 	db 1 ; Samson Oak
 	db $7C
-	dw $684F
+	dw $6850
 	db $79
 	dw $700B
 	dw $4AFF, $00D9, $325D, $30BB
 	dw $2A7F, $00FF
 	db 10 ; Silver
 	db $7C
-	dw $6958
+	dw $6959
 	db $79
 	dw $715B
 	dw $4AFF, $354B, $5B3F, $456B
 	dw $2A7F, $7D2A
 	db 1 ; Sycamore
 	db $7C
-	dw $6AC0
+	dw $6AC1
 	db $79
 	dw $72F8
 	dw $4AFF, $413A, $4ABF, $2D3A
 	dw $2A7F, $00FF
 	db 11 ; Whitney
 	db $7C
-	dw $6BF3
+	dw $6BF4
 	db $79
 	dw $7459
 	dw $4AFF, $490F, $231F, $2476
 	dw $2A7F, $00FF
 	db 1 ; Will
 	db $7C
-	dw $6D5B
+	dw $6D5C
 	db $79
 	dw $75D0
 	dw $4AFF, $65B3, $558E, $2529
 	dw $2A7F, $681A
 	db 9 ; Acerola
 	db $7C
-	dw $6E84
+	dw $6E85
 	db $79
 	dw $7711
 	dw $4AFF, $3526, $5B3F, $6143
 	dw $2A7F, $7D2A
 	db 12 ; Adaman
 	db $7C
-	dw $6FF7
+	dw $6FF8
 	db $79
 	dw $7861
 	dw $4AFF, $6E99, $46BD, $6996
 	dw $2A7F, $681A
 	db 1 ; Anabel
 	db $7C
-	dw $7123
+	dw $7124
 	db $79
 	dw $79B3
 	dw $2DD2, $6E86, $635F, $3949
 	dw $2A7F, $7D2A
 	db 1 ; Archie
 	db $7C
-	dw $7262
+	dw $7263
 	db $79
 	dw $7B17
 	dw $4AFF, $62FA, $6B7F, $49B4
 	dw $2A7F, $681A
 	db 13 ; Bede
 	db $7C
-	dw $73AE
+	dw $73AF
 	db $79
 	dw $7C56
 	dw $4AFF, $5568, $5B3F, $6606
-	dw $2A7F, $29CE
+	dw $2A7F, $7714
 	db 1 ; Beni
 	db $7C
-	dw $7537
+	dw $7538
 	db $79
 	dw $7DA1
 	dw $4AFF, $6B39, $5B3F, $294A
-	dw $2A7F, $29CE
+	dw $2A7F, $6E96
 	db 14 ; Bertha
 	db $7C
-	dw $7688
+	dw $7689
 	db $7A
 	dw $4000
 	dw $4AFF, $29B0, $4AFE, $166C
 	dw $2A7F, $0D4F
 	db 1 ; Brandon
 	db $7C
-	dw $77EA
+	dw $77EB
 	db $7A
 	dw $416A
 	dw $4AFF, $736D, $1E1E, $59C9
 	dw $2A7F, $7D2A
 	db 15 ; Brawly
 	db $7C
-	dw $7955
+	dw $7956
 	db $7A
 	dw $4320
 	dw $4AFF, $34E5, $4AFE, $1D1A
 	dw $2A7F, $0EE7
 	db 1 ; Brendan
 	db $7C
-	dw $7AB5
+	dw $7AB6
 	db $7A
 	dw $4446
 	dw $4AFF, $49D6, $4A34, $1D2C
 	dw $2A7F, $0D4F
 	db 1 ; Byron
 	db $7C
-	dw $7C04
+	dw $7C05
 	db $7A
 	dw $45E6
 	dw $4AFF, $2A19, $329E, $453C
 	dw $2A7F, $00FF
 	db 16 ; Caitlin
 	db $7C
-	dw $7D0B
+	dw $7D0C
 	db $7A
 	dw $471F
 	dw $4AFF, $38E6, $2D95, $3D6A
 	dw $2A7F, $00FF
 	db 1 ; Calem
 	db $7C
-	dw $7E2F
+	dw $7E30
 	db $7A
 	dw $483A
 	dw $4AFF, $354C, $5B3F, $5E04
@@ -472,7 +472,7 @@ PARows::
 	db $7A
 	dw $5CAB
 	dw $29D6, $21AA, $2E57, $0D09
-	dw $2A7F, $0EE7
+	dw $261A, $0EE7
 	db 1 ; Hau
 	db $7D
 	dw $524E
@@ -493,14 +493,14 @@ PARows::
 	db $7A
 	dw $607B
 	dw $4AFF, $34A7, $29B3, $4549
-	dw $2A7F, $681A
+	dw $1DB4, $6131
 	db 1 ; Hop
 	db $7D
 	dw $55F3
 	db $7A
 	dw $6209
 	dw $4AFF, $354A, $3E14, $2D08
-	dw $2A7F, $29CE
+	dw $2A7F, $55CB
 	db 1 ; Ingo
 	db $7D
 	dw $5731
@@ -535,192 +535,192 @@ PARows::
 	db $7A
 	dw $6AA1
 	dw $4AFF, $56B6, $3614, $0CB7
-	dw $2A7F, $29CE
+	dw $2A7F, $4E74
 	db 1 ; Kabu
 	db $7D
-	dw $5D7E
+	dw $5D7B
 	db $7A
 	dw $6BBE
 	dw $1D4E, $191C, $195B, $294F
-	dw $2A7F, $00FF
+	dw $1DB4, $00FF
 	db 1 ; Kiawe
 	db $7D
-	dw $5ECF
+	dw $5ECC
 	db $7A
 	dw $6D16
 	dw $4AFF, $4BDF, $471C, $1CD5
 	dw $2A7F, $039F
 	db 26 ; Korrina
 	db $7D
-	dw $6053
+	dw $6050
 	db $7A
 	dw $6EC6
 	dw $29D6, $18CD, $3239, $21E7
-	dw $2A7F, $0EE7
+	dw $261A, $0EE7
 	db 1 ; Kukui
 	db $7D
-	dw $6170
+	dw $616D
 	db $7A
 	dw $7002
 	dw $4AFF, $6204, $5B1D, $51A3
 	dw $2A7F, $7D2A
 	db 4 ; Lana
 	db $7D
-	dw $62CC
+	dw $62C9
 	db $7A
 	dw $7143
 	dw $4AFF, $624B, $5B3F, $626B
 	dw $2A7F, $7D2A
 	db 1 ; Liza
 	db $7D
-	dw $6404
+	dw $6401
 	db $7A
 	dw $72C5
 	dw $4AFF, $399C, $4F1F, $20DB
 	dw $2A7F, $00FF
 	db 1 ; Lucas
 	db $7D
-	dw $6584
+	dw $6581
 	db $7A
 	dw $7406
 	dw $4AFF, $6E52, $65EF, $30D7
 	dw $2A7F, $681A
 	db 10 ; Lucian
 	db $7D
-	dw $66AB
+	dw $66A8
 	db $7A
 	dw $7511
 	dw $4AFF, $35AD, $635F, $4D53
 	dw $2A7F, $00FF
 	db 1 ; Lucy
 	db $7D
-	dw $67E8
+	dw $67E5
 	db $7A
 	dw $7643
 	dw $4AFF, $53DF, $2EBB, $4A11
 	dw $2A7F, $039F
 	db 27 ; Lusamine
 	db $7D
-	dw $68C9
+	dw $68C6
 	db $7A
 	dw $77C6
 	dw $4AFF, $358C, $6B7E, $2558
 	dw $2A7F, $00FF
 	db 1 ; Marnie
 	db $7D
-	dw $6A14
+	dw $6A11
 	db $7A
 	dw $78D1
 	dw $4AFF, $211F, $5B3F, $20FD
 	dw $2A7F, $00FF
 	db 28 ; Mars
 	db $7D
-	dw $6B12
+	dw $6B0F
 	db $7A
 	dw $7A04
 	dw $4AFF, $1474, $635F, $1458
 	dw $2A7F, $00FF
 	db 29 ; Maxie
 	db $7D
-	dw $6C75
+	dw $6C72
 	db $7A
 	dw $7B24
 	dw $4AFF, $2970, $1CFE, $31D4
 	dw $2A7F, $0EE7
 	db 1 ; May
 	db $7D
-	dw $6DF8
+	dw $6DF5
 	db $7A
 	dw $7C67
 	dw $4AFF, $4D5D, $365E, $309B
 	dw $2A7F, $00FF
 	db 1 ; Maylene
 	db $7D
-	dw $6F4B
+	dw $6F48
 	db $7A
 	dw $7DEC
 	dw $4AFF, $328F, $4F1E, $226A
 	dw $2A7F, $0EE7
 	db 30 ; N
 	db $7D
-	dw $708A
+	dw $7087
 	db $7B
 	dw $4000
 	dw $4AFF, $253B, $4AFE, $20FA
 	dw $2A7F, $00FF
 	db 1 ; Noland
 	db $7D
-	dw $71D6
+	dw $71D3
 	db $7B
 	dw $4132
 	dw $4AFF, $418F, $4A7A, $350D
 	dw $2A7F, $681A
 	db 31 ; Paul
 	db $7D
-	dw $7315
+	dw $7312
 	db $7B
 	dw $4251
 	dw $4AFF, $7B33, $31AE, $18B4
 	dw $2A7F, $00FF
 	db 32 ; Penny
 	db $7D
-	dw $744C
+	dw $7449
 	db $7B
 	dw $43A2
 	dw $3638, $30D9, $3E9D, $71A5
 	dw $2A7F, $00FF
 	db 2 ; Phoebe
 	db $7D
-	dw $75B0
+	dw $75AD
 	db $7B
 	dw $44E0
 	dw $4AFF, $0CD8, $21DD, $2D4E
 	dw $2A7F, $00FF
 	db 33 ; Roark
 	db $7D
-	dw $76F0
+	dw $76ED
 	db $7B
 	dw $468F
 	dw $4AFF, $1D4D, $395E, $59A8
 	dw $2A7F, $0D4F
 	db 34 ; Roxanne
 	db $7D
-	dw $789F
+	dw $789C
 	db $7B
 	dw $47CE
 	dw $4AFF, $51A8, $42BE, $418A
 	dw $2A7F, $7D2A
 	db 1 ; Saturn
 	db $7D
-	dw $79E7
+	dw $79E4
 	db $7B
 	dw $4931
 	dw $4AFF, $319B, $4B3F, $210B
 	dw $2A7F, $00FF
 	db 1 ; Selene
 	db $7D
-	dw $7AF9
+	dw $7AF6
 	db $7B
 	dw $4A84
 	dw $4AFF, $20F9, $3EDD, $1D18
 	dw $2A7F, $00FF
 	db 1 ; Serena
 	db $7D
-	dw $7C17
+	dw $7C14
 	db $7B
 	dw $4BAF
 	dw $4AFF, $2DB1, $4D7B, $31F4
-	dw $2A7F, $0D4F
+	dw $261A, $0D4F
 	db 1 ; Shauna
 	db $7D
-	dw $7DB0
+	dw $7DAD
 	db $7B
 	dw $4D2F
 	dw $4AFF, $492B, $2538, $450A
 	dw $2A7F, $681A
 	db 1 ; Shauntal
 	db $7D
-	dw $7EC3
+	dw $7EC0
 	db $7B
 	dw $4E43
 	dw $3659, $65E8, $32FC, $51AC
@@ -731,8 +731,8 @@ PARows::
 	db $7B
 	dw $4FEC
 	dw $4AFF, $6F15, $42BD, $45AA
-	dw $2A7F, $681A
-	db 1 ; Steven
+	dw $2A7F, $7375
+	db 35 ; Steven
 	db $7B
 	dw $7145
 	db $7B
@@ -746,7 +746,7 @@ PARows::
 	dw $52AD
 	dw $4AFF, $625E, $42DF, $4C9A
 	dw $2A7F, $00FF
-	db 35 ; Valerie
+	db 36 ; Valerie
 	db $7B
 	dw $7387
 	db $7B
@@ -760,7 +760,7 @@ PARows::
 	dw $560C
 	dw $4AFF, $435F, $5B9E, $290F
 	dw $2A7F, $039F
-	db 36 ; Volo
+	db 37 ; Volo
 	db $7B
 	dw $7560
 	db $7B
@@ -774,7 +774,7 @@ PARows::
 	dw $59C2
 	dw $4AFF, $22D2, $67BF, $02A8
 	dw $2A7F, $0EE7
-	db 37 ; Wally
+	db 38 ; Wally
 	db $7B
 	dw $77D2
 	db $7B
@@ -795,14 +795,14 @@ PARows::
 	dw $5DDD
 	dw $4AFF, $211A, $639F, $211B
 	dw $2A7F, $00FF
-	db 38 ; Zisu
+	db 39 ; Zisu
 	db $7B
 	dw $7B7D
 	db $7B
 	dw $5F5E
 	dw $4AFF, $08DF, $269F, $14F8
 	dw $2A7F, $00FF
-	db 39 ; Zoey
+	db 40 ; Zoey
 PAMasks:: ; per set: front, back, side; rows 9-12
 	db $FF, $FF, $00, $00, $00, $00, $00, $00, $7F, $FE, $7F, $FE, $00, $00, $00, $00, $00, $7E, $00, $00, $00, $00, $00, $00
 	db $FF, $FF, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00
@@ -839,6 +839,7 @@ PAMasks:: ; per set: front, back, side; rows 9-12
 	db $FF, $FF, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $3A, $00, $00, $00, $00, $00, $00
 	db $FF, $FF, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $7C, $00, $7C, $00, $7C, $00, $00
 	db $FF, $FF, $00, $00, $00, $00, $00, $00, $7F, $FF, $7F, $FE, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00
+	db $FF, $FF, $00, $00, $00, $00, $00, $00, $1F, $F8, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00
 	db $FF, $FF, $70, $0E, $60, $06, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00
 	db $FF, $FF, $70, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00, $00
 	db $FF, $FF, $00, $00, $00, $00, $00, $00, $3F, $FC, $1F, $F8, $00, $00, $00, $00, $00, $78, $00, $00, $00, $00, $00, $00
@@ -922,41 +923,41 @@ SECTION "PABack31", ROMX[$658F], BANK[$7C]
 	INCBIN "art/player/64_back.lz" ; Sabrina
 SECTION "PABack32", ROMX[$66C6], BANK[$7C]
 	INCBIN "art/player/65_back.lz" ; Samson Oak
-SECTION "PABack33", ROMX[$684F], BANK[$7C]
+SECTION "PABack33", ROMX[$6850], BANK[$7C]
 	INCBIN "art/player/67_back.lz" ; Silver
-SECTION "PABack34", ROMX[$6958], BANK[$7C]
+SECTION "PABack34", ROMX[$6959], BANK[$7C]
 	INCBIN "art/player/71_back.lz" ; Sycamore
-SECTION "PABack35", ROMX[$6AC0], BANK[$7C]
+SECTION "PABack35", ROMX[$6AC1], BANK[$7C]
 	INCBIN "art/player/73_back.lz" ; Whitney
-SECTION "PABack36", ROMX[$6BF3], BANK[$7C]
+SECTION "PABack36", ROMX[$6BF4], BANK[$7C]
 	INCBIN "art/player/74_back.lz" ; Will
-SECTION "PABack37", ROMX[$6D5B], BANK[$7C]
+SECTION "PABack37", ROMX[$6D5C], BANK[$7C]
 	INCBIN "art/player/76_back.lz" ; Acerola
-SECTION "PABack38", ROMX[$6E84], BANK[$7C]
+SECTION "PABack38", ROMX[$6E85], BANK[$7C]
 	INCBIN "art/player/77_back.lz" ; Adaman
-SECTION "PABack39", ROMX[$6FF7], BANK[$7C]
+SECTION "PABack39", ROMX[$6FF8], BANK[$7C]
 	INCBIN "art/player/78_back.lz" ; Anabel
-SECTION "PABack40", ROMX[$7123], BANK[$7C]
+SECTION "PABack40", ROMX[$7124], BANK[$7C]
 	INCBIN "art/player/79_back.lz" ; Archie
-SECTION "PABack41", ROMX[$7262], BANK[$7C]
+SECTION "PABack41", ROMX[$7263], BANK[$7C]
 	INCBIN "art/player/80_back.lz" ; Bede
-SECTION "PABack42", ROMX[$73AE], BANK[$7C]
+SECTION "PABack42", ROMX[$73AF], BANK[$7C]
 	INCBIN "art/player/81_back.lz" ; Beni
-SECTION "PABack43", ROMX[$7537], BANK[$7C]
+SECTION "PABack43", ROMX[$7538], BANK[$7C]
 	INCBIN "art/player/82_back.lz" ; Bertha
-SECTION "PABack44", ROMX[$7688], BANK[$7C]
+SECTION "PABack44", ROMX[$7689], BANK[$7C]
 	INCBIN "art/player/83_back.lz" ; Brandon
-SECTION "PABack45", ROMX[$77EA], BANK[$7C]
+SECTION "PABack45", ROMX[$77EB], BANK[$7C]
 	INCBIN "art/player/84_back.lz" ; Brawly
-SECTION "PABack46", ROMX[$7955], BANK[$7C]
+SECTION "PABack46", ROMX[$7956], BANK[$7C]
 	INCBIN "art/player/85_back.lz" ; Brendan
-SECTION "PABack47", ROMX[$7AB5], BANK[$7C]
+SECTION "PABack47", ROMX[$7AB6], BANK[$7C]
 	INCBIN "art/player/86_back.lz" ; Byron
-SECTION "PABack48", ROMX[$7C04], BANK[$7C]
+SECTION "PABack48", ROMX[$7C05], BANK[$7C]
 	INCBIN "art/player/87_back.lz" ; Caitlin
-SECTION "PABack49", ROMX[$7D0B], BANK[$7C]
+SECTION "PABack49", ROMX[$7D0C], BANK[$7C]
 	INCBIN "art/player/88_back.lz" ; Calem
-SECTION "PABack50", ROMX[$7E2F], BANK[$7C]
+SECTION "PABack50", ROMX[$7E30], BANK[$7C]
 	INCBIN "art/player/89_back.lz" ; Candice
 SECTION "PABack51", ROMX[$4000], BANK[$7D]
 	INCBIN "art/player/90_back.lz" ; Chloe
@@ -1006,59 +1007,59 @@ SECTION "PABack73", ROMX[$5AF6], BANK[$7D]
 	INCBIN "art/player/112_back.lz" ; Jupiter
 SECTION "PABack74", ROMX[$5C1B], BANK[$7D]
 	INCBIN "art/player/113_back.lz" ; Kabu
-SECTION "PABack75", ROMX[$5D7E], BANK[$7D]
+SECTION "PABack75", ROMX[$5D7B], BANK[$7D]
 	INCBIN "art/player/114_back.lz" ; Kiawe
-SECTION "PABack76", ROMX[$5ECF], BANK[$7D]
+SECTION "PABack76", ROMX[$5ECC], BANK[$7D]
 	INCBIN "art/player/115_back.lz" ; Korrina
-SECTION "PABack77", ROMX[$6053], BANK[$7D]
+SECTION "PABack77", ROMX[$6050], BANK[$7D]
 	INCBIN "art/player/116_back.lz" ; Kukui
-SECTION "PABack78", ROMX[$6170], BANK[$7D]
+SECTION "PABack78", ROMX[$616D], BANK[$7D]
 	INCBIN "art/player/117_back.lz" ; Lana
-SECTION "PABack79", ROMX[$62CC], BANK[$7D]
+SECTION "PABack79", ROMX[$62C9], BANK[$7D]
 	INCBIN "art/player/118_back.lz" ; Liza
-SECTION "PABack80", ROMX[$6404], BANK[$7D]
+SECTION "PABack80", ROMX[$6401], BANK[$7D]
 	INCBIN "art/player/119_back.lz" ; Lucas
-SECTION "PABack81", ROMX[$6584], BANK[$7D]
+SECTION "PABack81", ROMX[$6581], BANK[$7D]
 	INCBIN "art/player/120_back.lz" ; Lucian
-SECTION "PABack82", ROMX[$66AB], BANK[$7D]
+SECTION "PABack82", ROMX[$66A8], BANK[$7D]
 	INCBIN "art/player/121_back.lz" ; Lucy
-SECTION "PABack83", ROMX[$67E8], BANK[$7D]
+SECTION "PABack83", ROMX[$67E5], BANK[$7D]
 	INCBIN "art/player/122_back.lz" ; Lusamine
-SECTION "PABack84", ROMX[$68C9], BANK[$7D]
+SECTION "PABack84", ROMX[$68C6], BANK[$7D]
 	INCBIN "art/player/123_back.lz" ; Marnie
-SECTION "PABack85", ROMX[$6A14], BANK[$7D]
+SECTION "PABack85", ROMX[$6A11], BANK[$7D]
 	INCBIN "art/player/124_back.lz" ; Mars
-SECTION "PABack86", ROMX[$6B12], BANK[$7D]
+SECTION "PABack86", ROMX[$6B0F], BANK[$7D]
 	INCBIN "art/player/125_back.lz" ; Maxie
-SECTION "PABack87", ROMX[$6C75], BANK[$7D]
+SECTION "PABack87", ROMX[$6C72], BANK[$7D]
 	INCBIN "art/player/126_back.lz" ; May
-SECTION "PABack88", ROMX[$6DF8], BANK[$7D]
+SECTION "PABack88", ROMX[$6DF5], BANK[$7D]
 	INCBIN "art/player/127_back.lz" ; Maylene
-SECTION "PABack89", ROMX[$6F4B], BANK[$7D]
+SECTION "PABack89", ROMX[$6F48], BANK[$7D]
 	INCBIN "art/player/128_back.lz" ; N
-SECTION "PABack90", ROMX[$708A], BANK[$7D]
+SECTION "PABack90", ROMX[$7087], BANK[$7D]
 	INCBIN "art/player/129_back.lz" ; Noland
-SECTION "PABack91", ROMX[$71D6], BANK[$7D]
+SECTION "PABack91", ROMX[$71D3], BANK[$7D]
 	INCBIN "art/player/130_back.lz" ; Paul
-SECTION "PABack92", ROMX[$7315], BANK[$7D]
+SECTION "PABack92", ROMX[$7312], BANK[$7D]
 	INCBIN "art/player/131_back.lz" ; Penny
-SECTION "PABack93", ROMX[$744C], BANK[$7D]
+SECTION "PABack93", ROMX[$7449], BANK[$7D]
 	INCBIN "art/player/132_back.lz" ; Phoebe
-SECTION "PABack94", ROMX[$75B0], BANK[$7D]
+SECTION "PABack94", ROMX[$75AD], BANK[$7D]
 	INCBIN "art/player/133_back.lz" ; Roark
-SECTION "PABack95", ROMX[$76F0], BANK[$7D]
+SECTION "PABack95", ROMX[$76ED], BANK[$7D]
 	INCBIN "art/player/134_back.lz" ; Roxanne
-SECTION "PABack96", ROMX[$789F], BANK[$7D]
+SECTION "PABack96", ROMX[$789C], BANK[$7D]
 	INCBIN "art/player/135_back.lz" ; Saturn
-SECTION "PABack97", ROMX[$79E7], BANK[$7D]
+SECTION "PABack97", ROMX[$79E4], BANK[$7D]
 	INCBIN "art/player/136_back.lz" ; Selene
-SECTION "PABack98", ROMX[$7AF9], BANK[$7D]
+SECTION "PABack98", ROMX[$7AF6], BANK[$7D]
 	INCBIN "art/player/137_back.lz" ; Serena
-SECTION "PABack99", ROMX[$7C17], BANK[$7D]
+SECTION "PABack99", ROMX[$7C14], BANK[$7D]
 	INCBIN "art/player/138_back.lz" ; Shauna
-SECTION "PABack100", ROMX[$7DB0], BANK[$7D]
+SECTION "PABack100", ROMX[$7DAD], BANK[$7D]
 	INCBIN "art/player/139_back.lz" ; Shauntal
-SECTION "PABack101", ROMX[$7EC3], BANK[$7D]
+SECTION "PABack101", ROMX[$7EC0], BANK[$7D]
 	INCBIN "art/player/140_back.lz" ; Spenser
 SECTION "PABack102", ROMX[$7000], BANK[$7B]
 	INCBIN "art/player/141_back.lz" ; Steven

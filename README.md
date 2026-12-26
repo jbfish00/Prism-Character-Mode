@@ -5,11 +5,11 @@
 
 - **[Player guide](docs/PLAYER_GUIDE.md)**: install or update, turn each feature on, and where to find everything in the game
 - **[Everything that changed](docs/changes/README.md)** from the original hack: [moves](docs/changes/MOVES.md) · [abilities](docs/changes/ABILITIES.md) · [Pokémon](docs/changes/POKEMON.md) · [evolutions](docs/changes/EVOLUTIONS.md) · [TMs, tutors and egg moves](docs/changes/TMS_AND_EGG_MOVES.md)
-- **Current release:** `prism_cm.bps`; the patched ROM's sha1 is `e49ebda9b8f686193a19cba1fbf5a24dd0acfd30`. Build lines further down this page are a history of older releases.
+- **Current release:** `prism_cm.bps`; the patched ROM's sha1 is `9ce65abb6fb44ce382f28ab5b27af338253b182c`. Build lines further down this page are a history of older releases.
 
 <!-- player-docs:end -->
 
-- **2026-12-26, your character on every screen:** you now also ride the bike, surf, fish and use field moves as your character, and it is your character who throws the ball from behind when a battle starts, on the trainer card, in the intro, on the Town Map and in the Hall of Fame. 64 walking sprites were redrawn, so all 113 characters walk as themselves.
+- **2026-12-26, your character on every screen:** you now also ride the bike, surf, fish and use field moves as your character, and it is your character who throws the ball from behind when a battle starts, on the trainer card, in the intro, on the Town Map and in the Hall of Fame. 66 walking sprites were redrawn, so all 113 characters walk as themselves. Later the same day: characters whose sprite had no skin colour walk in colours of their own, Ash and Lt. Surge were redrawn, and Steven has his light silver-blue hair.
 - **2026-12-23, new and better character art:** every character you can pick now has a trainer picture and a walking sprite, and the weaker ones were redrawn or replaced (artists in `CREDITS.md`).
 
 A port of the "Character Mode" feature to [Pokémon Prism](https://www.pokecommunity.com/threads/pok%C3%A9mon-prism.365538/)
@@ -31,7 +31,7 @@ means a completely different CPU (SM83, not ARM), a pure RGBDS-assembly codebase
 
 1. Apply `build/prism_cm.bps` (made by `tools/make_patch.sh`) to your own copy of
    *Pokemon Prism v0.95 build 254 Hotfix 5* (sha1 in `rom.sha1`). Do not share the patched ROM.
-   Current build (2026-12-26): patched ROM sha1 `e49ebda9…`, `prism_cm.bps` sha1 `2d73b7ae…`.
+   Current build (2026-12-26): patched ROM sha1 `9ce65abb…`, `prism_cm.bps` sha1 `7d1534ae…`.
    New 2026-11-25 (move behaviour, batch 1): Dragon Pulse and Dark Pulse never miss; Disable lasts 4-7 turns and Encore
    4-8; Protect and Endure never drop below 1/8 odds when chained; Wrap, Fire Spin and the other binding moves
    last 4-5 turns; Roar and Whirlwind work on higher-level wild Pokémon.

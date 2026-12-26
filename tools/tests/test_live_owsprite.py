@@ -19,7 +19,7 @@ sys.path.insert(0, "tools/tests")
 from cmlib import CM
 from test_live_obstacles import warp
 
-PALS = {"blue": 1, "green": 2, "brown": 3, "red": 4, "silver": 5, "yellow": 6, "purple": 7}
+PALS = {"own": 0, "blue": 1, "green": 2, "brown": 3, "red": 4, "silver": 5, "yellow": 6, "purple": 7}
 MAP = (30, 6, 10, 10)
 
 
@@ -35,6 +35,12 @@ def setup(cm, cid, outfit=0, state=0):
     warp(cm, *MAP)
     m = cm.pb.memory
     return m, [m[0xFE00 + i] for i in range(16)]
+
+
+def obj0(m):
+    """colours 1 and 2 of OBJ palette 0 as Prism builds them (WRAM bank 5 $D040), 5 bits per channel"""
+    v = [m[5, 0xD040 + i] | m[5, 0xD041 + i] << 8 for i in (2, 4)]
+    return [[c & 31, c >> 5 & 31, c >> 10 & 31] for c in v]
 
 
 def main():
@@ -72,6 +78,20 @@ def main():
         check(vram_sheet(m) == sheets[want] and any(0x80 <= t < 0x8C for t in walk),
               f"{man[cid]['name']}: walking up draws a walking frame from the sheet's $8800 half")
 
+    # colours of their own (2026-12-26): OBJ palette 0 = the character's skin and colour after Prism's time-of-day shading (the saves
+    # are at night). The shading is the same for everybody, so over all characters each channel must be one rising function.
+    m, oam = setup(cm, None)
+    stock, shade = obj0(m), [{}, {}, {}]
+    mine = [c for c in ids if man[c]["palette"] == "own"]
+    for k, cid in enumerate(mine):
+        m, oam = setup(cm, cid)
+        want, got = man[cid if not tamper else mine[k - 1]]["colours"], obj0(m)
+        if "--shots" in sys.argv:
+            cm.pb.screen.image.convert("RGB").save(f"/tmp/prism_own_{cid}.png")
+        fits = all(shade[c].setdefault(w[c], g[c]) == g[c] and all((a <= w[c]) == (b <= g[c]) or b == g[c] for a, b in shade[c].items())
+                   for w, g in zip(want, got) for c in range(3))
+        check(vram_sheet(m) == sheets[cid] and oam[3] & 7 == 0 and got != stock and fits, f"{man[cid]['name']}: OBJ palette 0 shows its own colours {want} as {got}")
+    check(len(mine) >= 12 and all(len(s) >= 6 for s in shade), "the shading was measured on %s different values per channel" % [len(s) for s in shade])
     m, oam = setup(cm, own, outfit=1)
     check(cm.rb(0xD4D6) == 1 and vram_sheet(m) == sheets[own], "outfit 1 + CM on: sprite 1, the character's sheet")
     m, oam = setup(cm, own, outfit=1, state=1)
